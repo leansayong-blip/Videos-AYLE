@@ -21,11 +21,16 @@ Regles :
 
 - 29/11 11:00 : Histoire Vraie v53 « L'espion qui avait prevenu pour Pearl Harbor » (Kling, isAiGenerated) (post 146d8e14, publication 59c235ef-1d9d-4ee0-a3af-9bd2c81a5cfe) - PROGRAMME (deplace le 27/11 depuis 12:00)
 
+- 29/11 19:00 : We The People Weekly France n°1 v57 (post e51f1df0, publication 15790756-4271-4ed4-a947-084c86da4a02) - PROGRAMME (28/11)
+
 - 30/11 05:00 : Biblique v54 « Fatigue des le matin ? » Lamentations 3:22-23 (post a0374e7d, publication 9ac9d678-f8a9-4a2f-b2e6-73efcbf2d68d) - PROGRAMME (27/11)
+- 01/12 05:00 : L'histoire de Liam, episode 2 v58 « Nous sommes plusieurs » (Kling, isAiGenerated) (post 1468102f, publication 70200e83-4bac-4657-a68e-25141df058cd) - PROGRAMME (28/11, apres la sortie Instagram du 30/11 05:55)
 - 01/12 11:00 : Histoire Vraie v55 « Le cadavre qui a trompe Hitler » (Kling, isAiGenerated) (post bf30c5fa, publication 34144d83-e75a-4a66-b966-3f9f79e7bdec) - PROGRAMME (27/11)
 
+- 02/12 05:00 : Biblique Kling v56 « Tu attends une promesse ? » Genese 15:5 (isAiGenerated) (post c7486554, publication 4f418c98-42b9-4684-a85a-4f7d2bc2f38e) - PROGRAMME (28/11)
+
 ## Creneaux reserves / prochain creneau libre
-- 29/11 19:00 : RESERVE « We The People Weekly France » n°1 (produite le 28/11).
 - 30/11 13:00 : RESERVE video americaine « We The People Weekly » n°1 (lundi, anglais).
-- 01/12 05:00 : RESERVE episode 2 de Liam (jamais avant sa sortie Instagram du 30/11 05:55).
-- PROCHAIN CRENEAU LIBRE : 02/12 05:00, puis 02/12 11:00, 03/12 05:00, ... dans l'ordre de production.
+- 06/12 19:00 : RESERVE « We The People Weekly France » n°2.
+- 07/12 13:00 : RESERVE video americaine n°2. Episode 3 de Liam : prochain creneau libre apres sa sortie Instagram du 07/12 05:55.
+- PROCHAIN CRENEAU LIBRE : 02/12 11:00, puis 03/12 05:00, 03/12 11:00, ... dans l'ordre de production.

@@ -23,8 +23,13 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 27/11 21:45 (demande de Leans) : 3 envois Ayle&Co Apocalypse 21:4, Elie, Humour « connait le chemin ». ATTENTION : partis sans publishAt, publics tous les 3 a 21:36 (constate le 27/11 22:05), pas a 22:00/23:00/23:45. Quota du 27 utilise.
 - 28/11 09:08 : 3 envois programmes (quota du 28 utilise), creneaux fixes 17:00/03:00/09:00 de la tache (et non 09:30/13:00 de la consigne du 27/11) : v54 Lamentations 3:22-23 TheOne 28/11 17:00 (PT-jbQ7f6Pk), v55 Mincemeat TheOne 29/11 03:00 (tufGrFNh9Vc), Humour « Moi lundi vs moi vendredi » Ayle&Co 29/11 09:00 (HwCc8dXqGSA, publication 020bb54d-a544-4c79-8de7-574fe69720a4). Prives jusqu'a l'heure (introuvables publiquement a 09:09).
 
+- 28/11 14:47 : 3 videos ajoutees en brouillon (aucun envoi YouTube par cette tache).
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(vide)
+1. Dimanche 29/11 19:00 : We The People Weekly France n°1 v57 TheOne (post e51f1df0-02d4-4d26-a1e2-faf6bd4b96f9, publication e0f39c65-6099-4ade-87a6-7de46ef9176d)
+2. Lundi 30/11 05:55 : Liam ep2 v58 TheOne (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication 8366dcce-a1bf-4a62-a9ba-1d2cdae0d6e7)
+3. Lundi 30/11 09:00 : Biblique Kling v56 Abraham Genese 15:5 TheOne (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication cf6f4319-7bcd-4ac0-b43f-f3d2c9301be6)
+(Envois du dimanche 09:05 : 1, 2 et 3 ci-dessus, pas de 17:00 ce dimanche.)
 
 ## File A : retard TheOne
 (vide)
@@ -40,4 +45,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 12. Histoire Vraie v53 Popov (post 146d8e14-6e8f-4af5-9d19-dfeeb9d01d1f, publication f553b315-dc25-4e20-b416-25b4fb4a4431)
 13. Biblique v54 Lamentations 3:22-23 (post a0374e7d-dafa-4834-8f8d-386f7b4677d3, publication 20dbb4be-0994-445b-a895-cae61f632a84)
 14. Histoire Vraie v55 Mincemeat (post bf30c5fa-d413-4de3-a1da-1082b0e3bc58, publication fe1d3b01-f99e-48a0-b284-db62321ddc07)
+15. We The People Weekly France n°1 v57 (post e51f1df0-02d4-4d26-a1e2-faf6bd4b96f9, publication a14e5e0d-54e4-4043-b97e-2bfc9a722ff5)
+16. Liam ep2 v58 (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication ee6c02cb-0047-4b08-b6b2-a81bb3078224)
+17. Biblique Kling v56 Abraham (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication 8c5d8c83-e7df-43b2-b66d-0ea7a9901387)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
