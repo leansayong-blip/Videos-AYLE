@@ -243,3 +243,8 @@ Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; Y
 - Production : par la tache de 14:47 du SAMEDI (avec les videos du dimanche et l'episode de Liam), actualites de la semaine jusqu'au samedi.
 - YouTube le dimanche : la tache de 09:05 du dimanche envoie dimanche 19:00 (France), lundi 05:55 (Liam), lundi 09:00 (pas de 17:00 ce dimanche-la).
 - Budget ElevenLabs : ~1 300 credits par edition ; priorite derriere Liam et la video americaine, devant la rotation 16:00.
+
+## NOTES TECHNIQUES DU 28/11
+- generic_build.py accepte maintenant une scene video : si src/<nom>.mp4 existe, la scene est le clip (sans son, etalonne, sous-titres et logo par-dessus). Clip Kling : seg 4,6 + fondu 0,4 = 5 s. Plus besoin d'overlay compose : vidIQ ne sert qu'a recuperer le clip (vidiq_video_upload de l'URL Kling, puis compose 1 scene 5 s = 2 credits, telechargement assets.vidiq.com).
+- La session n'a que 2 CPU et 8 Go : ne JAMAIS lancer deux rendus generic_build longs en parallele (OOM du rendu France le 28/11). Une video de 75 s prend ~12 min de rendu final.
+- check_langue.py : passer la duree en 2e argument pour les videos de plus de 60 s (ex. 85).

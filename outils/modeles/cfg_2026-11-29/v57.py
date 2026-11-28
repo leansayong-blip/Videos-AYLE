@@ -2,8 +2,8 @@ D="/home/claude/work/v57"; VO=0.3; END=73.5
 GRADE=("colorbalance=rs=0.01:gs=0.0:bs=0.02,eq=contrast=1.08:saturation=1.0:brightness=0.0,vignette=PI/5.5,noise=alls=3:allf=t")
 SCENES=[("f0","sen",1.00,1.08,3.7,None,0,",eq=gamma=1.05","c"),
 ("f1","eif",1.00,1.12,2.9,"fade",0.3,"","c"),
-("f2","asm",1.00,1.12,6.0,"fade",0.4,"","c"),
-("f3","sta",1.12,1.00,3.4,"fade",0.4,"","c"),
+("f2","sta",1.00,1.12,6.0,"fade",0.4,"","c"),
+("f3","sen",1.35,1.20,3.4,"fade",0.4,"","b"),
 ("f4","b10",1.00,1.15,3.2,"fade",0.3,"","c"),
 ("f5","rue",1.00,1.12,5.2,"fade",0.4,"","c"),
 ("f6","tro",1.12,1.00,6.2,"fade",0.4,"","c"),
@@ -12,7 +12,7 @@ SCENES=[("f0","sen",1.00,1.08,3.7,None,0,",eq=gamma=1.05","c"),
 ("f9","cou",1.00,1.12,5.2,"fade",0.4,"","c"),
 ("f10","pie",1.00,1.18,6.6,"fade",0.4,"","c"),
 ("f11","jar",1.12,1.00,5.6,"fade",0.4,"","c"),
-("f12","asm",1.25,1.10,6.0,"fade",0.4,"","c"),
+("f12","eif",1.35,1.15,6.0,"fade",0.4,"","c"),
 ("f13","sen",1.20,1.05,None,"fade",0.5,"","t")]
 COVER=("Ce qui change\nen *France\ncette semaine",3.0,dict(size=100,y=860,maxw=960))
 HOOKS=[("WE THE PEOPLE WEEKLY · FRANCE",0.0,3.4,dict(size=44,y=1240,stroke=5,maxw=960)),
