@@ -31,7 +31,11 @@ for i, (nm, src, z0, z1, seg, tr, td, ex, anc) in enumerate(S):
     ys = {"c": "ih/2-(ih/zoom/2)", "t": "ih*0.05", "b": "ih-(ih/zoom)-ih*0.03"}[anc]
     vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
           f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw/2-(iw/zoom/2)':y='{ys}':d={n}:s={W}x{H}:fps={FPS},{GRADE}{ex},format=yuv420p")
-    run(["ffmpeg", "-nostdin", "-y", "-loop", "1", "-i", f"{M}/{src}.jpg", "-vf", vf, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", tmp])
+    if os.path.exists(f"{M}/{src}.mp4"):  # scene video (clip Kling, son jamais utilise)
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=2,{GRADE}{ex},format=yuv420p")
+        run(["ffmpeg", "-nostdin", "-y", "-ss", str(z0 if z0 > 1.5 else 0), "-i", f"{M}/{src}.mp4", "-an", "-vf", vf, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", tmp])
+    else:
+        run(["ffmpeg", "-nostdin", "-y", "-loop", "1", "-i", f"{M}/{src}.jpg", "-vf", vf, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", tmp])
     os.replace(tmp, out)
 
 YEL = (255, 214, 64)

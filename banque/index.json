@@ -4146,5 +4146,411 @@
     "publication": "2026-11-28"
    }
   ]
+ },
+ {
+  "id": "ufT32_VFS-I",
+  "fichier": "banque/photos/ufT32_VFS-I.jpg",
+  "photographe": "Valentin Lacoste",
+  "username": "valentinlacoste",
+  "theme": "Liam",
+  "description": "technicien de dos réparant une baie de serveurs",
+  "tags": [
+   "serveurs",
+   "technicien",
+   "data center",
+   "ia",
+   "technologie"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "cFFEeHNZEqw",
+  "fichier": "banque/photos/cFFEeHNZEqw.jpg",
+  "photographe": "Kevin Canlas",
+  "username": "kvncnls",
+  "theme": "Liam",
+  "description": "écran de code dans le noir, carnet et lunettes",
+  "tags": [
+   "code",
+   "écran",
+   "ordinateur",
+   "nuit",
+   "programmation"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "8OnkIkFBBtM",
+  "fichier": "banque/photos/8OnkIkFBBtM.jpg",
+  "photographe": "Mohammad Rahmani",
+  "username": "afgprogrammer",
+  "theme": "Liam",
+  "description": "écran de code éclairé en bleu violet",
+  "tags": [
+   "code",
+   "écran",
+   "ordinateur",
+   "bleu",
+   "ia"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "yPBgHCsKdWE",
+  "fichier": "banque/photos/yPBgHCsKdWE.jpg",
+  "photographe": "Markus Spiske",
+  "username": "markusspiske",
+  "theme": "Liam",
+  "description": "code source flou sur fond sombre",
+  "tags": [
+   "code",
+   "écran",
+   "programme",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "EQvLPcsy1QE",
+  "fichier": "banque/photos/EQvLPcsy1QE.jpg",
+  "photographe": "Maxim",
+  "username": "maxim_",
+  "theme": "Liam",
+  "description": "couloir très sombre avec une lumière au bout",
+  "tags": [
+   "couloir",
+   "nuit",
+   "sombre",
+   "bureau",
+   "mystère"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
+ },
+ {
+  "id": "wlHPKAnctyM",
+  "fichier": "banque/photos/wlHPKAnctyM.jpg",
+  "photographe": "Bernd Dittrich",
+  "username": "hdbernd",
+  "theme": "Liam",
+  "description": "long couloir de bureau vide avec portes",
+  "tags": [
+   "couloir",
+   "bureau",
+   "vide",
+   "portes"
+  ],
+  "largeur": 1620,
+  "hauteur": 2114,
+  "utilisations": []
+ },
+ {
+  "id": "YmofZ2WQ4SE",
+  "fichier": "banque/photos/YmofZ2WQ4SE.jpg",
+  "photographe": "Julia Taubitz",
+  "username": "justmejuliee",
+  "theme": "Liam",
+  "description": "couloir en béton froid avec portes vitrées",
+  "tags": [
+   "couloir",
+   "béton",
+   "laboratoire",
+   "froid"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "KCEwOduK8ck",
+  "fichier": "banque/photos/KCEwOduK8ck.jpg",
+  "photographe": "David Billings",
+  "username": "dav_billings",
+  "theme": "Biblique",
+  "description": "dunes du désert sous la voie lactée (bonne couverture)",
+  "tags": [
+   "désert",
+   "étoiles",
+   "nuit",
+   "voie lactée",
+   "ciel",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "rpVQJbZMw8o",
+  "fichier": "banque/photos/rpVQJbZMw8o.jpg",
+  "photographe": "Khamkéo",
+  "username": "mahkeo",
+  "theme": "Biblique",
+  "description": "silhouette minuscule sous la voie lactée",
+  "tags": [
+   "étoiles",
+   "ciel",
+   "nuit",
+   "silhouette",
+   "voie lactée",
+   "espoir"
+  ],
+  "largeur": 1620,
+  "hauteur": 2429,
+  "utilisations": []
+ },
+ {
+  "id": "VxaZjhobxFw",
+  "fichier": "banque/photos/VxaZjhobxFw.jpg",
+  "photographe": "Kyle Goetsch",
+  "username": "kyleincpt",
+  "theme": "Biblique",
+  "description": "voie lactée au-dessus d'un rocher",
+  "tags": [
+   "étoiles",
+   "ciel",
+   "nuit",
+   "voie lactée",
+   "rocher"
+  ],
+  "largeur": 1620,
+  "hauteur": 2423,
+  "utilisations": []
+ },
+ {
+  "id": "_Ct3Zs37XSY",
+  "fichier": "banque/photos/_Ct3Zs37XSY.jpg",
+  "photographe": "Chirayu Sharma",
+  "username": "chirvisuals",
+  "theme": "Biblique",
+  "description": "désert bleu nuit sous les étoiles",
+  "tags": [
+   "désert",
+   "étoiles",
+   "nuit",
+   "dunes"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
+ },
+ {
+  "id": "1orbqCLTmsQ",
+  "fichier": "banque/photos/1orbqCLTmsQ.jpg",
+  "photographe": "Jacques Dillies",
+  "username": "jacques_dillies",
+  "theme": "France",
+  "description": "façade de l'Assemblée nationale (voiture en bas, à recadrer)",
+  "tags": [
+   "assemblée nationale",
+   "paris",
+   "parlement",
+   "politique",
+   "france"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": []
+ },
+ {
+  "id": "v4w9IgoTNHI",
+  "fichier": "banque/photos/v4w9IgoTNHI.jpg",
+  "photographe": "Eliott Goutard",
+  "username": "eliott_goutard",
+  "theme": "France",
+  "description": "Palais du Luxembourg, siège du Sénat (bonne couverture)",
+  "tags": [
+   "sénat",
+   "palais du luxembourg",
+   "paris",
+   "politique",
+   "france",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "nI2LzU3zzi4",
+  "fichier": "banque/photos/nI2LzU3zzi4.jpg",
+  "photographe": "Eliott Goutard",
+  "username": "eliott_goutard",
+  "theme": "France",
+  "description": "statue devant le Palais du Luxembourg",
+  "tags": [
+   "sénat",
+   "statue",
+   "paris",
+   "luxembourg"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "dlKka1syig8",
+  "fichier": "banque/photos/dlKka1syig8.jpg",
+  "photographe": "Eliott Goutard",
+  "username": "eliott_goutard",
+  "theme": "France",
+  "description": "statue et bassin du jardin du Luxembourg",
+  "tags": [
+   "statue",
+   "jardin",
+   "paris",
+   "luxembourg"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "pl_HXNkyFmw",
+  "fichier": "banque/photos/pl_HXNkyFmw.jpg",
+  "photographe": "Markus Spiske",
+  "username": "markusspiske",
+  "theme": "France",
+  "description": "billets en euros en gros plan",
+  "tags": [
+   "euros",
+   "billets",
+   "argent",
+   "budget",
+   "salaire"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "SXnfy2nnPUE",
+  "fichier": "banque/photos/SXnfy2nnPUE.jpg",
+  "photographe": "Markus Spiske",
+  "username": "markusspiske",
+  "theme": "France",
+  "description": "billets de 10 à 100 euros sur fond noir",
+  "tags": [
+   "euros",
+   "billets",
+   "argent",
+   "budget"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "sfeFfkyt-Lg",
+  "fichier": "banque/photos/sfeFfkyt-Lg.jpg",
+  "photographe": "AltumCode",
+  "username": "altumcode",
+  "theme": "France",
+  "description": "liasses de billets de 50 euros",
+  "tags": [
+   "euros",
+   "billets",
+   "argent",
+   "impôts"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "-6Qs-Quo-0I",
+  "fichier": "banque/photos/-6Qs-Quo-0I.jpg",
+  "photographe": "Immo Wegmann",
+  "username": "tinkerman",
+  "theme": "France",
+  "description": "pièce de 2 euros en gros plan",
+  "tags": [
+   "euro",
+   "pièce",
+   "argent",
+   "monnaie"
+  ],
+  "largeur": 1620,
+  "hauteur": 2446,
+  "utilisations": []
+ },
+ {
+  "id": "DXuxHw3S5ak",
+  "fichier": "banque/photos/DXuxHw3S5ak.jpg",
+  "photographe": "Earth",
+  "username": "earth",
+  "theme": "France",
+  "description": "rue de Paris avec la tour Eiffel au fond",
+  "tags": [
+   "paris",
+   "rue",
+   "ville",
+   "france",
+   "voitures"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": []
+ },
+ {
+  "id": "AkgzcsdzMsg",
+  "fichier": "banque/photos/AkgzcsdzMsg.jpg",
+  "photographe": "Andri Wyss",
+  "username": "andri_wyss",
+  "theme": "France",
+  "description": "rue de Paris et tour Eiffel à l'heure dorée (bonne couverture)",
+  "tags": [
+   "paris",
+   "rue",
+   "tour eiffel",
+   "france",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2440,
+  "utilisations": []
+ },
+ {
+  "id": "RNdoiX6dhOU",
+  "fichier": "banque/photos/RNdoiX6dhOU.jpg",
+  "photographe": "Vlad B",
+  "username": "vladbjnr",
+  "theme": "France",
+  "description": "trottoir parisien arboré ensoleillé",
+  "tags": [
+   "paris",
+   "rue",
+   "trottoir",
+   "ville"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "oGQt0CAVk98",
+  "fichier": "banque/photos/oGQt0CAVk98.jpg",
+  "photographe": "Samuele Giglio",
+  "username": "samuelegiglio",
+  "theme": "France",
+  "description": "rue parisienne au soleil couchant, tour Eiffel",
+  "tags": [
+   "paris",
+   "rue",
+   "tour eiffel",
+   "coucher de soleil"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
  }
 ]
