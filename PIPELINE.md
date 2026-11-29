@@ -254,3 +254,8 @@ Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; Y
 - Instagram : vidIQ refuse 05:00 pour la Biblique le lundi (pacing « too_close » avec Liam 05:55 sur @laterreduprince) -> Biblique du lundi a 06:55.
 - Bilan TikTok du 29/11 (@collabo777) : Liam ep1 47,1 K vues ; autres videos depuis le 25/11 : 173 a 608 vues (moyenne ~310). Seuil de 100 vues depasse.
 - outils/modeles/cfg_2026-11-30/mkcaps.py : decoupe automatique des sous-titres a partir des segments (videos longues).
+
+## DECISION DU 29/11 (Leans) : ECONOMIE DE CREDITS JUSQU'AU 14/12
+- ElevenLabs : il reste ~4 200 credits (reset le 14/12). On REDUIT les formats 45 s : privilegier les formats courts (~15-30 s, ~220-300 credits). Histoire Vraie et Liam gardent leur duree necessaire.
+- Kling (210 credits, ~48 credits par video) : UNIQUEMENT Serie Histoire Vraie et L'histoire de Liam. Plus de Kling pour le Biblique (Unsplash a la place).
+- Ne jamais depasser les credits restants ; si un budget manque, sauter la video et le signaler a Leans.
