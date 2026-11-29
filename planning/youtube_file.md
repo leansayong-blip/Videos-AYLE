@@ -27,8 +27,11 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 29/11 09:08 : 3 envois TheOne programmes (quota du 29 utilise), publics a l'heure : v57 We The People Weekly France n°1 29/11 19:00 (NjVhC7mgYZ4), v58 Liam ep2 30/11 05:55 (OGpcLQE_uik), v56 Abraham Genese 15:5 30/11 09:00 (pN-B4T3LV8I). Controle langue deja fait (fr). Prochain envoi : video americaine thème 7 (lundi 13:00), puis file B n°2.
 
+- 29/11 14:47 : v59 (USA) et v60 (Biblique) ajoutees en brouillon (aucun envoi YouTube par cette tache).
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(vide)
+- We The People Weekly USA n°1 v59 (anglais) : TheOne LUNDI 30/11 13:00 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication aef3bcc9-f90a-4d69-bfed-dcd2655bd3d9)
+- Biblique v60 Psaume 46 : TheOne (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 41328365-6ebc-43f8-acbf-6a6e41ebc0a7)
 
 ## File A : retard TheOne
 (vide)
@@ -47,4 +50,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 15. We The People Weekly France n°1 v57 (post e51f1df0-02d4-4d26-a1e2-faf6bd4b96f9, publication a14e5e0d-54e4-4043-b97e-2bfc9a722ff5)
 16. Liam ep2 v58 (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication ee6c02cb-0047-4b08-b6b2-a81bb3078224)
 17. Biblique Kling v56 Abraham (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication 8c5d8c83-e7df-43b2-b66d-0ea7a9901387)
+18. We The People Weekly USA n°1 v59 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication f31f7aee-c6fd-4b0d-8c31-b0c14b26f1ff)
+19. Biblique v60 Psaume 46 (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 195a1395-0785-4666-b6e8-8c1e83f0f7cf)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

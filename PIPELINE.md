@@ -231,6 +231,7 @@ Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; Y
 - Exactitude obligatoire : chaque fait verifie le jour meme par recherche web dans au moins 2 sources fiables (congress.gov, supremecourt.gov, federalregister.gov, whitehouse.gov, sites d'Etats, grands medias) ; dates, numeros de lois et votes exacts ; aucune invention, aucune rumeur, ne pas presenter un projet comme une loi adoptee ; ne jamais citer les sources ni les outils dans la video ou la description (regle de discretion), mais les noter dans planning/<date>.md.
 - REGLE AUDIO : exception a la regle « tout en francais » pour CE theme seulement : `python3 outils/check_langue.py` doit donner [en] sur toutes les fenetres avec voix. Toutes les autres videos restent 100 % en francais.
 - Production : par la tache de 14:47 du DIMANCHE (pour le lundi 13:00), apres recherche des actualites de la semaine.
+- VOIX ANGLAISE RETENUE (29/11, a garder) : Reid - Corporate Training & E-Learning, voice_id `wrHdxd5OU8KhX2yo1gWt` (americain, calme, posé). ~1 190 credits pour 72 s.
 - Description et hashtags en anglais : #wethepeople #constitution #congress #supremecourt #news (3 a 5 selon la plateforme), titre YouTube <= 70 caracteres avec #shorts.
 
 ## THEME 8 : « WE THE PEOPLE WEEKLY FRANCE » (video francaise du dimanche soir, decision de Leans le 27/11 21:44)
@@ -248,3 +249,8 @@ Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; Y
 - generic_build.py accepte maintenant une scene video : si src/<nom>.mp4 existe, la scene est le clip (sans son, etalonne, sous-titres et logo par-dessus). Clip Kling : seg 4,6 + fondu 0,4 = 5 s. Plus besoin d'overlay compose : vidIQ ne sert qu'a recuperer le clip (vidiq_video_upload de l'URL Kling, puis compose 1 scene 5 s = 2 credits, telechargement assets.vidiq.com).
 - La session n'a que 2 CPU et 8 Go : ne JAMAIS lancer deux rendus generic_build longs en parallele (OOM du rendu France le 28/11). Une video de 75 s prend ~12 min de rendu final.
 - check_langue.py : passer la duree en 2e argument pour les videos de plus de 60 s (ex. 85).
+
+## NOTES DU 29/11
+- Instagram : vidIQ refuse 05:00 pour la Biblique le lundi (pacing « too_close » avec Liam 05:55 sur @laterreduprince) -> Biblique du lundi a 06:55.
+- Bilan TikTok du 29/11 (@collabo777) : Liam ep1 47,1 K vues ; autres videos depuis le 25/11 : 173 a 608 vues (moyenne ~310). Seuil de 100 vues depasse.
+- outils/modeles/cfg_2026-11-30/mkcaps.py : decoupe automatique des sous-titres a partir des segments (videos longues).

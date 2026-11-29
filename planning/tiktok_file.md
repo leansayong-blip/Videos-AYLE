@@ -29,8 +29,10 @@ Regles :
 
 - 02/12 05:00 : Biblique Kling v56 « Tu attends une promesse ? » Genese 15:5 (isAiGenerated) (post c7486554, publication 4f418c98-42b9-4684-a85a-4f7d2bc2f38e) - PROGRAMME (28/11)
 
+- 30/11 13:00 : We The People Weekly USA n°1 v59 (anglais) (post 5d90448d, publication 1babf990-f069-4ed8-88f0-84701fc36435) - PROGRAMME (29/11, creneau reserve)
+- 02/12 11:00 : Biblique v60 « Tu traverses une tempete ? » Psaume 46 (post 42eb90fc, publication 3178b603-08a3-43a2-ad79-f648795d30a8) - PROGRAMME (29/11)
+
 ## Creneaux reserves / prochain creneau libre
-- 30/11 13:00 : RESERVE video americaine « We The People Weekly » n°1 (lundi, anglais).
 - 06/12 19:00 : RESERVE « We The People Weekly France » n°2.
 - 07/12 13:00 : RESERVE video americaine n°2. Episode 3 de Liam : prochain creneau libre apres sa sortie Instagram du 07/12 05:55.
-- PROCHAIN CRENEAU LIBRE : 02/12 11:00, puis 03/12 05:00, 03/12 11:00, ... dans l'ordre de production.
+- PROCHAIN CRENEAU LIBRE : 03/12 05:00, puis 03/12 11:00, 04/12 05:00, ... dans l'ordre de production.
