@@ -25,11 +25,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 28/11 14:47 : 3 videos ajoutees en brouillon (aucun envoi YouTube par cette tache).
 
+- 29/11 09:08 : 3 envois TheOne programmes (quota du 29 utilise), publics a l'heure : v57 We The People Weekly France n°1 29/11 19:00 (NjVhC7mgYZ4), v58 Liam ep2 30/11 05:55 (OGpcLQE_uik), v56 Abraham Genese 15:5 30/11 09:00 (pN-B4T3LV8I). Controle langue deja fait (fr). Prochain envoi : video americaine thème 7 (lundi 13:00), puis file B n°2.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-1. Dimanche 29/11 19:00 : We The People Weekly France n°1 v57 TheOne (post e51f1df0-02d4-4d26-a1e2-faf6bd4b96f9, publication e0f39c65-6099-4ade-87a6-7de46ef9176d)
-2. Lundi 30/11 05:55 : Liam ep2 v58 TheOne (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication 8366dcce-a1bf-4a62-a9ba-1d2cdae0d6e7)
-3. Lundi 30/11 09:00 : Biblique Kling v56 Abraham Genese 15:5 TheOne (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication cf6f4319-7bcd-4ac0-b43f-f3d2c9301be6)
-(Envois du dimanche 09:05 : 1, 2 et 3 ci-dessus, pas de 17:00 ce dimanche.)
+(vide)
 
 ## File A : retard TheOne
 (vide)
