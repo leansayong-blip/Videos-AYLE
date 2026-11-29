@@ -259,3 +259,7 @@ Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; Y
 - ElevenLabs : il reste ~4 200 credits (reset le 14/12). On REDUIT les formats 45 s : privilegier les formats courts (~15-30 s, ~220-300 credits). Histoire Vraie et Liam gardent leur duree necessaire.
 - Kling (210 credits, ~48 credits par video) : UNIQUEMENT Serie Histoire Vraie et L'histoire de Liam. Plus de Kling pour le Biblique (Unsplash a la place).
 - Ne jamais depasser les credits restants ; si un budget manque, sauter la video et le signaler a Leans.
+
+## PRECISIONS DU 29/11 (Leans) : mode economie jusqu'au 14/12 puis retour normal
+- Jusqu'au 14/12 : Histoires Vraies ~60 s (~500 credits ElevenLabs) au lieu de 90 s ; videos du quotidien = brouillons deja produits/programmes en priorite, nouvelles videos seulement si les credits le permettent ; Kling : priorite Liam (ep3 07/12, ep4 14/12), puis Histoire Vraie, le reste en Unsplash.
+- A partir du 14/12 (reset ElevenLabs) : RETOUR AU RYTHME HABITUEL (2 videos/jour, formats 45 s, Kling 4/semaine selon credits). Point avec Leans le 14/12 pour confirmer.
