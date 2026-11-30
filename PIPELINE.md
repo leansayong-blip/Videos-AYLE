@@ -302,3 +302,19 @@ Objectif : une video Biblique doit faire ressentir quelque chose et donner un pa
   - Dates particulieres : la periode de l'Avent (decembre : attente, lumiere, esperance), le 24 et 25/12 (naissance du Christ), le 31/12 et le 01/01 (bilan, nouveau depart). Le calendrier s'ecrit dans planning/<jour>.md.
 - Variete du ton sur la semaine : 3 videos emouvantes (consolation, relevement), 2 defiantes (reveil, passage a l'action), 2 d'esperance et de promesse.
 - Siracide et Proverbes : sagesse pratique (amitie, parole, travail, orgueil, patience). Verifier le texte avant guillemets (Segond 1910 pour les Proverbes ; Siracide selon la regle de « BIBLIQUE : QUALITE »).
+
+## SOUS-TITRES ANIMES REMOTION (test valide 30/11)
+
+Principe : ffmpeg construit le fond SANS sous-titres, Remotion rend UNIQUEMENT un calque transparent (mots qui poppent un par un, mots cles jaunes #FFE45E, carte "dossier" machine a ecrire, titre de couverture en cascade), puis ffmpeg compose le calque, ajoute logo (overlay=36:120) et audio. Projet : outils/remotion/ (src/Overlay.tsx, data.exemple.json = format des donnees).
+
+Installation dans une session neuve : cd outils/remotion && npm install ; Chrome systeme : --browser-executable=/usr/bin/google-chrome.
+Rendu calque : npx remotion render Overlay out/overlay.webm --codec=vp8 --image-format=png --pixel-format=yuva420p --concurrency=2 --browser-executable=/usr/bin/google-chrome
+Composition : decodeur libvpx pour lire l'alpha (-c:v libvpx -i overlay.webm), puis overlay.
+
+Mesures : calque de 49 s rendu en 448 s (concurrency 2), pic memoire 653 Mo. Ne JAMAIS lancer deux rendus lourds en parallele (session 2 CPU / 8 Go).
+
+Perimetre d'application (budget temps de la tache de production) :
+- Remotion : Liam, Histoire Vraie, Biblique 05:00, themes 7 et 8.
+- ffmpeg classique conserve : rotation 16:00 (et tout format si le temps de la session manque).
+Regles inchangees : logo, couverture, pas de whoosh, zone de securite (sous-titres y~1360, accroches y~1690).
+A ameliorer : timing mot par mot reel via Whisper (le test interpole par longueur de mots dans les phrases existantes).
