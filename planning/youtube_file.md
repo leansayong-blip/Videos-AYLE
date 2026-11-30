@@ -31,8 +31,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 30/11 09:10 : 3 envois programmes (quota du 30 utilise), publics a l'heure : v59 We The People Weekly USA n°1 TheOne 30/11 13:00 (thBh2mMhMUo ; langue [en] OK), v60 Psaume 46 TheOne 01/12 03:00 (zUgTyaJd748 ; [fr] OK), Motivation « Le bon moment n'existe pas » Ayle&Co 01/12 09:00 (VTfmauC5JpE, publication 694d48c8-a345-4c19-9b96-e13328e85338 ; controle langue v43 fait le 30/11 : 0/8 s [fr]). Prochain envoi : file B n°6.
 
+- 30/11 14:47 : v61 (Biblique 01/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(vide)
+- TheOne : Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 681b7508-e978-4378-a96e-eac0c50d6b3d) - langue [fr] OK
 
 ## File A : retard TheOne
 (vide)
@@ -52,4 +54,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 17. Biblique Kling v56 Abraham (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication 8c5d8c83-e7df-43b2-b66d-0ea7a9901387)
 18. We The People Weekly USA n°1 v59 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication f31f7aee-c6fd-4b0d-8c31-b0c14b26f1ff)
 19. Biblique v60 Psaume 46 (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 195a1395-0785-4666-b6e8-8c1e83f0f7cf)
+20. Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 4bd0caf7-7da1-4c33-8346-86fc240e324f)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
