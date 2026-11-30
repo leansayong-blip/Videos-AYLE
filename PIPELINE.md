@@ -292,3 +292,13 @@ Objectif : une video Biblique doit faire ressentir quelque chose et donner un pa
 - Storytime et Humour : situation tres reconnaissable, chute dans les 5 dernieres secondes, question de commentaire precise. Motivation : un geste a faire aujourd'hui. Histoire Vraie : accroche choc, un fait verifie par minute, chute documentee.
 - Montage : cadrage lisible a l'ecran du telephone, images changeant toutes les 2 a 3 s, sous-titres synchronises, mixage voix devant musique, controle de langue.
 - Chaque message du soir : en une ligne, ce qui a ete ameliore et ce qu'on ameliorerait ensuite.
+
+## BIBLIQUE : TON, JOUR ET SOURCES (precisions de Leans le 30/11 22:29, a suivre avec « BIBLIQUE : QUALITE »)
+- Sources : Ancien Testament, Nouveau Testament, Siracide, Proverbes (et Psaumes, Ecclesiaste, Job, prophetes). Alterner pour ne jamais enchainer deux fois le meme type de source.
+- Ton : celui d'un pasteur et d'un prophete, expert en creation. Impactant, emouvant, qui change une vie, parfois defiant : il interpelle, il bouscule la tiedeur et l'excuse, puis il releve. Autorite tendre : verite d'abord, consolation ensuite, appel a agir a la fin. Pas de ton de coach motivationnel, pas de cliche, pas de culpabilisation cruelle.
+- Limite prophetique : parler AU NOM DE L'ECRITURE (« la Parole dit », « Dieu a promis dans ce verset ») ; ne jamais inventer de promesse, de revelation ni de prediction personnelle (« Dieu va te donner un travail / un mari / de l'argent ») ; ne pas culpabiliser les gens malades, endeuilles ou en detresse. Un defi vise l'action (pardonner, reprendre, se lever, remercier), jamais la honte.
+- Adapte au jour de publication (choisir le verset ET l'angle) :
+  - Lundi : reprendre, se lever, premier pas. Mardi : persevérer quand c'est dur. Mercredi : milieu de semaine, fatigue, ne pas lacher. Jeudi : patience et confiance en attendant. Vendredi : gratitude, finir ce qui est commence. Samedi : repos, pardon, famille, reconcilier. Dimanche : louange, nouveau depart, s'offrir a Dieu.
+  - Dates particulieres : la periode de l'Avent (decembre : attente, lumiere, esperance), le 24 et 25/12 (naissance du Christ), le 31/12 et le 01/01 (bilan, nouveau depart). Le calendrier s'ecrit dans planning/<jour>.md.
+- Variete du ton sur la semaine : 3 videos emouvantes (consolation, relevement), 2 defiantes (reveil, passage a l'action), 2 d'esperance et de promesse.
+- Siracide et Proverbes : sagesse pratique (amitie, parole, travail, orgueil, patience). Verifier le texte avant guillemets (Segond 1910 pour les Proverbes ; Siracide selon la regle de « BIBLIQUE : QUALITE »).
