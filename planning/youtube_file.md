@@ -29,15 +29,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 29/11 14:47 : v59 (USA) et v60 (Biblique) ajoutees en brouillon (aucun envoi YouTube par cette tache).
 
+- 30/11 09:10 : 3 envois programmes (quota du 30 utilise), publics a l'heure : v59 We The People Weekly USA n°1 TheOne 30/11 13:00 (thBh2mMhMUo ; langue [en] OK), v60 Psaume 46 TheOne 01/12 03:00 (zUgTyaJd748 ; [fr] OK), Motivation « Le bon moment n'existe pas » Ayle&Co 01/12 09:00 (VTfmauC5JpE, publication 694d48c8-a345-4c19-9b96-e13328e85338 ; controle langue v43 fait le 30/11 : 0/8 s [fr]). Prochain envoi : file B n°6.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-- We The People Weekly USA n°1 v59 (anglais) : TheOne LUNDI 30/11 13:00 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication aef3bcc9-f90a-4d69-bfed-dcd2655bd3d9)
-- Biblique v60 Psaume 46 : TheOne (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 41328365-6ebc-43f8-acbf-6a6e41ebc0a7)
+(vide)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-2. Motivation « Le bon moment n'existe pas » (post 9fc0befa..., destination a creer)
 6. Motivation « Personne ne viendra te sauver » (post 5208f621-3acd-48e4-9ea9-e69e20f0ab3e, publication 50b6a891-03ad-4d89-a870-d79789d10a32)
 7. Liam ep1 v48 (post baaa57d6-8a71-43ac-9dff-753edf23834d, publication a7efed3d-8efa-4af4-aecf-f33c340e772b)
 8. Biblique v49 Esaie 40:31 (post 6d699bc6-a1af-4a54-805c-271de8095957, publication a4dd0162-ee1c-4ff9-9a78-c43021ee6ea5)
