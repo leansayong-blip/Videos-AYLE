@@ -33,15 +33,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 30/11 14:47 : v61 (Biblique 01/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 
+- 01/12 09:10 : 3 envois programmes (quota du 01/12 utilise) : v61 Philippiens 4:13 TheOne 01/12 17:00 (P_cWKjnuBUY ; [fr] OK), Motivation « Personne ne viendra te sauver » Ayle&Co 02/12 03:00 (vV7fFN2dEuc, publication 50b6a891 ; [fr] controle 21/11), Liam ep1 v48 Ayle&Co 02/12 09:00 (jwIXatV5rUw, publication a7efed3d ; [fr] controle 22/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°8.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-- TheOne : Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 681b7508-e978-4378-a96e-eac0c50d6b3d) - langue [fr] OK
+(vide)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-6. Motivation « Personne ne viendra te sauver » (post 5208f621-3acd-48e4-9ea9-e69e20f0ab3e, publication 50b6a891-03ad-4d89-a870-d79789d10a32)
-7. Liam ep1 v48 (post baaa57d6-8a71-43ac-9dff-753edf23834d, publication a7efed3d-8efa-4af4-aecf-f33c340e772b)
 8. Biblique v49 Esaie 40:31 (post 6d699bc6-a1af-4a54-805c-271de8095957, publication a4dd0162-ee1c-4ff9-9a78-c43021ee6ea5)
 9. Storytime v50 42 000 $ (post a99ac2af-1381-437f-8e05-aecc8aa5e378, publication 94ec2e08-7300-4e4c-82cf-83aea4e38553)
 10. Biblique v51 Matthieu 6:34 (post 018059d1-7b3f-4592-817f-b593911b759b, publication 46aed010-63be-4127-a0a0-e2714ab11dc2)
