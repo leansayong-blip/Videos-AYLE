@@ -32,8 +32,9 @@ Regles :
 - 30/11 13:00 : We The People Weekly USA n°1 v59 (anglais) (post 5d90448d, publication 1babf990-f069-4ed8-88f0-84701fc36435) - PROGRAMME (29/11, creneau reserve)
 - 02/12 11:00 : Biblique v60 « Tu traverses une tempete ? » Psaume 46 (post 42eb90fc, publication 3178b603-08a3-43a2-ad79-f648795d30a8) - PROGRAMME (29/11)
 - 03/12 05:00 : Biblique v61 « Tu penses que tu n'y arriveras pas ? » Philippiens 4:13 (post 5676dd0a, publication b817bffe-c4d3-450d-be17-875926971056) - PROGRAMME (30/11)
+- 03/12 11:00 : Biblique v62 « Tu es retombe. Encore. » Michee 7:8 (post 906270af, publication 01c2f619-f178-4a7b-a964-183e69b3b728) - PROGRAMME (01/12)
 
 ## Creneaux reserves / prochain creneau libre
 - 06/12 19:00 : RESERVE « We The People Weekly France » n°2.
 - 07/12 13:00 : RESERVE video americaine n°2. Episode 3 de Liam : prochain creneau libre apres sa sortie Instagram du 07/12 05:55.
-- PROCHAIN CRENEAU LIBRE : 03/12 11:00, puis 04/12 05:00, 04/12 11:00, ... dans l'ordre de production.
+- PROCHAIN CRENEAU LIBRE : 04/12 05:00, puis 04/12 11:00, 05/12 05:00, ... dans l'ordre de production.

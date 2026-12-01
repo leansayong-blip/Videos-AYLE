@@ -35,8 +35,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 01/12 09:10 : 3 envois programmes (quota du 01/12 utilise) : v61 Philippiens 4:13 TheOne 01/12 17:00 (P_cWKjnuBUY ; [fr] OK), Motivation « Personne ne viendra te sauver » Ayle&Co 02/12 03:00 (vV7fFN2dEuc, publication 50b6a891 ; [fr] controle 21/11), Liam ep1 v48 Ayle&Co 02/12 09:00 (jwIXatV5rUw, publication a7efed3d ; [fr] controle 22/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°8.
 
+- 01/12 14:47 : v62 (Biblique 02/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(vide)
+- v62 Biblique Michee 7:8 (02/12) TheOne : post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication c35accc5-9679-4a48-a687-25a9a6966ee6 ([fr] OK)
 
 ## File A : retard TheOne
 (vide)
@@ -55,4 +57,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 18. We The People Weekly USA n°1 v59 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication f31f7aee-c6fd-4b0d-8c31-b0c14b26f1ff)
 19. Biblique v60 Psaume 46 (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 195a1395-0785-4666-b6e8-8c1e83f0f7cf)
 20. Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 4bd0caf7-7da1-4c33-8346-86fc240e324f)
+21. Biblique v62 Michee 7:8 (post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication 59e0a689-f904-4975-8df3-322a08d2288e)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
