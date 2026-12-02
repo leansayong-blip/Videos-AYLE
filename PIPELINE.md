@@ -318,3 +318,7 @@ Perimetre d'application (budget temps de la tache de production) :
 - ffmpeg classique conserve : rotation 16:00 (et tout format si le temps de la session manque).
 Regles inchangees : logo, couverture, pas de whoosh, zone de securite (sous-titres y~1360, accroches y~1690).
 A ameliorer : timing mot par mot reel via Whisper (le test interpole par longueur de mots dans les phrases existantes).
+
+## POINT DU 14/12 : SUJETS A DISCUTER (ajout 02/12)
+- Video Roblox : idee inspiree du reel alex.openart.ai "Claude + Shorts = $753/day" (capture : references/roblox-idee-claude-shorts-753j.jpg). A discuter : format, angle, compte, quota Kling/ElevenLabs apres reset 14/12.
+- Programmation des posts : evaluer un outil complementaire a vidIQ (voir reponse du 02/12 : Whisper pour timing mots, analytics vidIQ pour heures, Postiz en secours si quota YouTube bloque).
