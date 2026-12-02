@@ -322,3 +322,4 @@ A ameliorer : timing mot par mot reel via Whisper (le test interpole par longueu
 ## POINT DU 14/12 : SUJETS A DISCUTER (ajout 02/12)
 - Video Roblox : idee inspiree du reel alex.openart.ai "Claude + Shorts = $753/day" (capture : references/roblox-idee-claude-shorts-753j.jpg). A discuter : format, angle, compte, quota Kling/ElevenLabs apres reset 14/12.
 - Programmation des posts : evaluer un outil complementaire a vidIQ (voir reponse du 02/12 : Whisper pour timing mots, analytics vidIQ pour heures, Postiz en secours si quota YouTube bloque).
+- Postiz (02/12, demande de Leans) : a discuter pour publier sur d'autres comptes que Leans va creer (nouveaux comptes a lister le 14/12 : plateformes, noms, series).
