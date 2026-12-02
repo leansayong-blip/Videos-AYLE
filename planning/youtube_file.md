@@ -38,9 +38,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 01/12 14:47 : v62 (Biblique 02/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 
 - 02/12 09:08 : 3 envois programmes (quota du 02/12 utilise) : v62 Michee 7:8 TheOne 02/12 17:00 (PE1kcN42u_4 ; [fr] OK), Biblique v49 Esaie 40:31 Ayle&Co 03/12 03:00 (qU3t0B1YB6c, publication a4dd0162 ; [fr] controle 22/11), Storytime v50 42 000 $ Ayle&Co 03/12 09:00 (Cf2TpNQqiq0, publication 94ec2e08 ; [fr] controle 22/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°10.
+- 02/12 14:47 : v63 (Biblique 03/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 
 ## A envoyer (par la tache de 09:05 uniquement)
-(rien)
+- TheOne : Biblique v63 Ecclesiaste 3:11 (post 00b95ae6-a38d-43ca-9475-2bd844d2619e, publication e91fa1e1-5a91-4290-bccf-d0b5fc12a9b2) ; [fr] OK le 02/12
 
 ## File A : retard TheOne
 (vide)
@@ -58,4 +59,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 19. Biblique v60 Psaume 46 (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 195a1395-0785-4666-b6e8-8c1e83f0f7cf)
 20. Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 4bd0caf7-7da1-4c33-8346-86fc240e324f)
 21. Biblique v62 Michee 7:8 (post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication 59e0a689-f904-4975-8df3-322a08d2288e)
+22. Biblique v63 Ecclesiaste 3:11 (post 00b95ae6-a38d-43ca-9475-2bd844d2619e, publication a9db47a9-48de-4834-a96b-a134f2a48d86)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
