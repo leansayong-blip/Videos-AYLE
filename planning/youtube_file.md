@@ -37,15 +37,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 01/12 14:47 : v62 (Biblique 02/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 
+- 02/12 09:08 : 3 envois programmes (quota du 02/12 utilise) : v62 Michee 7:8 TheOne 02/12 17:00 (PE1kcN42u_4 ; [fr] OK), Biblique v49 Esaie 40:31 Ayle&Co 03/12 03:00 (qU3t0B1YB6c, publication a4dd0162 ; [fr] controle 22/11), Storytime v50 42 000 $ Ayle&Co 03/12 09:00 (Cf2TpNQqiq0, publication 94ec2e08 ; [fr] controle 22/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°10.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-- v62 Biblique Michee 7:8 (02/12) TheOne : post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication c35accc5-9679-4a48-a687-25a9a6966ee6 ([fr] OK)
+(rien)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-8. Biblique v49 Esaie 40:31 (post 6d699bc6-a1af-4a54-805c-271de8095957, publication a4dd0162-ee1c-4ff9-9a78-c43021ee6ea5)
-9. Storytime v50 42 000 $ (post a99ac2af-1381-437f-8e05-aecc8aa5e378, publication 94ec2e08-7300-4e4c-82cf-83aea4e38553)
 10. Biblique v51 Matthieu 6:34 (post 018059d1-7b3f-4592-817f-b593911b759b, publication 46aed010-63be-4127-a0a0-e2714ab11dc2)
 11. Biblique v52 Josue 1:9 (post dde3f216-c039-47f8-8aa5-faf0bb009c24, publication ddb56853-92d1-4c1e-9a31-d6471edc4401)
 12. Histoire Vraie v53 Popov (post 146d8e14-6e8f-4af5-9d19-dfeeb9d01d1f, publication f553b315-dc25-4e20-b416-25b4fb4a4431)
