@@ -36,7 +36,9 @@ Regles :
 
 - 04/12 05:00 : Biblique v63 « Tu as prie. Rien n'a bouge. » Ecclesiaste 3:11 (post 00b95ae6, publication 3993eb84-2425-463f-a6db-0e1c094fc0e5) - PROGRAMME (02/12)
 
+- 04/12 11:00 : Biblique v64 « Dix gueris. Un seul dit merci. » Luc 17:17 (post e6392204, publication 64d109fc-5e87-4afe-a59b-27cd959cd548) - PROGRAMME (03/12)
+
 ## Creneaux reserves / prochain creneau libre
 - 06/12 19:00 : RESERVE « We The People Weekly France » n°2.
 - 07/12 13:00 : RESERVE video americaine n°2. Episode 3 de Liam : prochain creneau libre apres sa sortie Instagram du 07/12 05:55.
-- PROCHAIN CRENEAU LIBRE : 04/12 11:00, puis 05/12 05:00, 05/12 11:00, ... dans l'ordre de production.
+- PROCHAIN CRENEAU LIBRE : 05/12 05:00, puis 05/12 11:00, 06/12 05:00, ... dans l'ordre de production.
