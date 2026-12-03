@@ -610,6 +610,10 @@
    {
     "video": "v16",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
    }
   ]
  },
@@ -1054,6 +1058,10 @@
    {
     "video": "v19",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
    }
   ]
  },
@@ -1078,6 +1086,10 @@
    {
     "video": "v19",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
    }
   ]
  },
@@ -1150,6 +1162,10 @@
    {
     "video": "v20",
     "publication": "2026-11-17"
+   },
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
    }
   ]
  },
@@ -5079,6 +5095,54 @@
    {
     "video": "v60",
     "publication": "2026-11-30"
+   }
+  ]
+ },
+ {
+  "id": "vBd4Vy-laU8",
+  "fichier": "banque/photos/vBd4Vy-laU8.jpg",
+  "photographe": "Ben White",
+  "username": "benwhitephotography",
+  "theme": "Biblique",
+  "description": "homme à genoux dans l'herbe près d'un arbre, lumière douce (bonne couverture)",
+  "tags": [
+   "prière",
+   "genoux",
+   "merci",
+   "gratitude",
+   "herbe",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2427,
+  "utilisations": [
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
+   }
+  ]
+ },
+ {
+  "id": "oDfeFV-Y2v0",
+  "fichier": "banque/photos/oDfeFV-Y2v0.jpg",
+  "photographe": "Sixteen Miles Out",
+  "username": "sixteenmilesout",
+  "theme": "Biblique",
+  "description": "bougie allumée sur une table en bois, ambiance du soir",
+  "tags": [
+   "bougie",
+   "soir",
+   "table",
+   "maison",
+   "prière",
+   "gratitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": [
+   {
+    "video": "v64",
+    "publication": "2026-12-04"
    }
   ]
  }
