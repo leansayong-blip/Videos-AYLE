@@ -310,6 +310,10 @@
    {
     "video": "v15",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
    }
   ]
  },
@@ -1012,6 +1016,10 @@
    {
     "video": "v19",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
    }
   ]
  },
@@ -2740,6 +2748,10 @@
    {
     "video": "v31",
     "publication": "2026-11-20"
+   },
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
    }
   ]
  },
@@ -5143,6 +5155,78 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   }
+  ]
+ },
+ {
+  "id": "seHEuAYFba8",
+  "fichier": "banque/photos/seHEuAYFba8.jpg",
+  "photographe": "El Guseinov",
+  "username": "lizzi_g",
+  "theme": "Biblique",
+  "description": "deux hommes qui s'étreignent dans un champ (réconciliation)",
+  "tags": [
+   "étreinte",
+   "frères",
+   "réconciliation",
+   "pardon",
+   "retrouvailles",
+   "accolade"
+  ],
+  "largeur": 1620,
+  "hauteur": 2227,
+  "utilisations": [
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
+   }
+  ]
+ },
+ {
+  "id": "1Qu2qJfyTko",
+  "fichier": "banque/photos/1Qu2qJfyTko.jpg",
+  "photographe": "Satyam Pathak",
+  "username": "satyam_pathak",
+  "theme": "Biblique",
+  "description": "homme assis sur un rebord de fenêtre dans le noir",
+  "tags": [
+   "fenêtre",
+   "nuit",
+   "seul",
+   "tristesse",
+   "silhouette",
+   "solitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2027,
+  "utilisations": [
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
+   }
+  ]
+ },
+ {
+  "id": "qhft8EAXRvU",
+  "fichier": "banque/photos/qhft8EAXRvU.jpg",
+  "photographe": "Hanna Howell",
+  "username": "hbuck263",
+  "theme": "Biblique",
+  "description": "sentier de terre dans un désert aride, ciel pâle",
+  "tags": [
+   "désert",
+   "chemin",
+   "sentier",
+   "route",
+   "voyage",
+   "biblique"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v65",
+    "publication": "2026-12-05"
    }
   ]
  }
