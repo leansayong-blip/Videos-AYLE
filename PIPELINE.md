@@ -325,3 +325,10 @@ A ameliorer : timing mot par mot reel via Whisper (le test interpole par longueu
 - Postiz (02/12, demande de Leans) : a discuter pour publier sur d'autres comptes que Leans va creer (nouveaux comptes a lister le 14/12 : plateformes, noms, series).
 - Video Roblox, suite (02/12) : reel complet enregistre (references/roblox-idee-openart-mcp-reel.mp4, 25 s). Contenu : connecteur personnalise OpenArt MCP (https://mcp.openart.ai/mcp) ajoute dans Claude, generation de videos jusqu'a 5 min "vibe direct", exemples de Shorts Roblox avec vues. Le chiffre "$753/day" n'est pas prouve (reel promotionnel, "comment mcp" pour obtenir le prompt). A verifier le 14/12 : prix OpenArt, qualite, droits, rentabilite reelle d'une chaine Roblox.
 - Video Roblox, options a comparer le 14/12 : (a) Kling clips 5-10 s (50 credits / 5 s, ~300 credits pour 30 s, ~1 video/mois), (b) images generees animees + sous-titres Remotion (moins cher), (c) OpenArt MCP (prix a verifier). A verifier aussi : droits Roblox et monetisation YouTube.
+
+## DECISION 04/12 : DUREES REDUITES FRANCE ET USA (credits ElevenLabs) - PRIME SUR LE PROMPT DE PRODUCTION
+Decision de Leans (04/12 19:18, option 3). Cause : 3 252 credits ElevenLabs restants, remise a zero le 14/12 a 12:23, besoins ~7 400.
+- Video France (dimanche 19:00) et video USA (lundi 13:00) : ~1 min au lieu de 1 min 30 (~850 et ~790 credits) jusqu'au 14/12. Le prompt de production dit encore "1 min 30" : cette decision prime.
+- Liam reste a 1 min 30 (~1 230). Ordre inchange : Liam > USA > France > Biblique > Histoire Vraie > rotation.
+- Calcul pour samedi 05/12 et dimanche 06/12 : Liam ep3 1 230 + France 850 + USA 790 = 2 870 sur 3 252 -> reste ~380 : une seule Biblique courte (06/12) possible. Histoire Vraie et rotation : sautees. Biblique du 07/12 au 13/12 : sautee si moins de 234 credits disponibles (verifier account_get_usage).
+- Semaine du 12-13/12 : les besoins (Liam ep4 + France + USA ~2 870) depassent ce qui restera : a decider avec Leans avant (credits a acheter ou autre reduction). Prevenir Leans dans le message de la tache du 05/12.
