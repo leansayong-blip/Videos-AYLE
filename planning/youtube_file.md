@@ -43,10 +43,9 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 03/12 09:10 : 3 envois programmes (quota du 03/12 utilise) : v63 Ecclesiaste 3:11 TheOne 03/12 17:00 (FNYLT12WebQ ; [fr] OK 02/12), Biblique v51 Matthieu 6:34 Ayle&Co 04/12 03:00 (Jh8bnIYFclw, publication 46aed010 ; [fr] controle 24/11), Biblique v52 Josue 1:9 Ayle&Co 04/12 09:00 (nKiZ6RAH738, publication ddb56853 ; [fr] controle 25/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°12.
 - 03/12 14:47 : v64 (Biblique 04/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 - 04/12 14:47 : v65 (Biblique 05/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
+- 04/12 18:35 (tache de 09:05 executee en retard, le creneau 17:00 du 04/12 etait deja passe : 2 envois au lieu de 3) : v64 Luc 17:17 TheOne 05/12 03:00 (9xLApxhkNnQ ; [fr] OK 03/12), v65 Genese 33:4 TheOne 05/12 09:00 (aCKRxtCYIBo ; [fr] OK 04/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°12.
 
 ## A envoyer (par la tache de 09:05 uniquement)
-- Biblique v64 Luc 17:17 « Dix gueris. Un seul dit merci. » TheOne (post e6392204-9531-46d0-9805-d9dd2d4e903e, publication e2677897-baac-4fb6-af8b-ee13fce1920d) ; controle langue [fr] OK 03/12
-- Biblique v65 Genese 33:4 « Il y a quelqu'un que tu evites depuis des annees » TheOne (post f136e82f-5bfa-4d82-b06b-ec1adbfdf0d4, publication 3cdaf1ad-4b96-467c-a146-48f1ec5ef085) ; controle langue [fr] OK 04/12
 
 ## File A : retard TheOne
 (vide)
