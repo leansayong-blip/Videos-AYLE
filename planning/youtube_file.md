@@ -42,9 +42,11 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 03/12 09:10 : 3 envois programmes (quota du 03/12 utilise) : v63 Ecclesiaste 3:11 TheOne 03/12 17:00 (FNYLT12WebQ ; [fr] OK 02/12), Biblique v51 Matthieu 6:34 Ayle&Co 04/12 03:00 (Jh8bnIYFclw, publication 46aed010 ; [fr] controle 24/11), Biblique v52 Josue 1:9 Ayle&Co 04/12 09:00 (nKiZ6RAH738, publication ddb56853 ; [fr] controle 25/11). Prochain envoi : nouvelles videos TheOne, sinon file B n°12.
 - 03/12 14:47 : v64 (Biblique 04/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
+- 04/12 14:47 : v65 (Biblique 05/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 
 ## A envoyer (par la tache de 09:05 uniquement)
 - Biblique v64 Luc 17:17 « Dix gueris. Un seul dit merci. » TheOne (post e6392204-9531-46d0-9805-d9dd2d4e903e, publication e2677897-baac-4fb6-af8b-ee13fce1920d) ; controle langue [fr] OK 03/12
+- Biblique v65 Genese 33:4 « Il y a quelqu'un que tu evites depuis des annees » TheOne (post f136e82f-5bfa-4d82-b06b-ec1adbfdf0d4, publication 3cdaf1ad-4b96-467c-a146-48f1ec5ef085) ; controle langue [fr] OK 04/12
 
 ## File A : retard TheOne
 (vide)
@@ -62,4 +64,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 21. Biblique v62 Michee 7:8 (post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication 59e0a689-f904-4975-8df3-322a08d2288e)
 22. Biblique v63 Ecclesiaste 3:11 (post 00b95ae6-a38d-43ca-9475-2bd844d2619e, publication a9db47a9-48de-4834-a96b-a134f2a48d86)
 23. Biblique v64 Luc 17:17 (post e6392204-9531-46d0-9805-d9dd2d4e903e, publication 27a35b22-d56b-453d-9f79-0c23de0539a6)
+24. Biblique v65 Genese 33:4 (post f136e82f-5bfa-4d82-b06b-ec1adbfdf0d4, publication 95d7832e-3446-47cc-b5c8-7d65571e3807)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
