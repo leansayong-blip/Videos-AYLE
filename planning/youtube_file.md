@@ -44,6 +44,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 03/12 14:47 : v64 (Biblique 04/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 - 04/12 14:47 : v65 (Biblique 05/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 - 04/12 18:35 (tache de 09:05 executee en retard, le creneau 17:00 du 04/12 etait deja passe : 2 envois au lieu de 3) : v64 Luc 17:17 TheOne 05/12 03:00 (9xLApxhkNnQ ; [fr] OK 03/12), v65 Genese 33:4 TheOne 05/12 09:00 (aCKRxtCYIBo ; [fr] OK 04/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°12.
+- 05/12 09:07 : 3 envois Ayle&Co programmes (quota du 05/12 utilise ; 1re tentative refusee par YouTube « rateLimitExceeded », reussie au 2e essai automatique) : Histoire Vraie v53 Popov 05/12 17:00 (NcrfVqsLRzc, publication f553b315 ; [fr] controle 25/11), Biblique v54 Lamentations 3:22-23 06/12 03:00 (OkyT8ZBZq9M, publication 20dbb4be ; [fr] controle 28/11), Histoire Vraie v55 Mincemeat 06/12 09:00 (qpm_BrFtuWA, publication fe1d3b01 ; [fr] controle 28/11). Prochain envoi (dimanche) : France n°2 19:00, Liam ep3 lundi 05:55, puis lundi 09:00 (nouvelle video TheOne, sinon file B n°15).
 
 ## A envoyer (par la tache de 09:05 uniquement)
 
@@ -51,9 +52,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-12. Histoire Vraie v53 Popov (post 146d8e14-6e8f-4af5-9d19-dfeeb9d01d1f, publication f553b315-dc25-4e20-b416-25b4fb4a4431)
-13. Biblique v54 Lamentations 3:22-23 (post a0374e7d-dafa-4834-8f8d-386f7b4677d3, publication 20dbb4be-0994-445b-a895-cae61f632a84)
-14. Histoire Vraie v55 Mincemeat (post bf30c5fa-d413-4de3-a1da-1082b0e3bc58, publication fe1d3b01-f99e-48a0-b284-db62321ddc07)
 15. We The People Weekly France n°1 v57 (post e51f1df0-02d4-4d26-a1e2-faf6bd4b96f9, publication a14e5e0d-54e4-4043-b97e-2bfc9a722ff5)
 16. Liam ep2 v58 (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication ee6c02cb-0047-4b08-b6b2-a81bb3078224)
 17. Biblique Kling v56 Abraham (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication 8c5d8c83-e7df-43b2-b66d-0ea7a9901387)
