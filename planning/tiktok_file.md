@@ -40,7 +40,12 @@ Regles :
 
 - 05/12 05:00 : Biblique v65 « Il y a quelqu'un que tu evites. » Genese 33:4 (post f136e82f, publication 0d4bc1c2-0f9f-4ba2-a33a-d0ada26609ca) - PROGRAMME (04/12)
 
+- 06/12 05:00 : Biblique v67 « Tu as pleure hier soir. » Psaume 30:6 (post 90490782, publication e72dd8ac-25f4-471c-abd2-86a79f351a10) - PROGRAMME (05/12)
+- 06/12 19:00 : We The People Weekly France n°2 v68 « Budget 2027 : tes impots ne sont pas votes » (post 103b3e21, publication 4a0c6ebe-2d96-44cf-b712-c6fdb97793e0) - PROGRAMME (05/12, creneau reserve)
+- 08/12 05:00 : L'histoire de Liam, episode 3 v66 « La lumiere qui parle » (Kling, isAiGenerated) (post 7e417b22, publication a9c00a7e-51e1-4b00-91fa-dc1eca50c9f4) - PROGRAMME (05/12, mardi 05:00 apres la sortie Instagram du 07/12 05:55)
+- 05/12 11:00 et 06/12 11:00 : libres (rien en file a programmer).
+
 ## Creneaux reserves / prochain creneau libre
-- 06/12 19:00 : RESERVE « We The People Weekly France » n°2.
-- 07/12 13:00 : RESERVE video americaine n°2. Episode 3 de Liam : prochain creneau libre apres sa sortie Instagram du 07/12 05:55.
-- PROCHAIN CRENEAU LIBRE : 05/12 11:00, puis 06/12 05:00, 06/12 11:00, ... dans l'ordre de production.
+- 07/12 13:00 : RESERVE video americaine n°2 (produite le 06/12).
+- 15/12 05:00 : RESERVE Liam ep. 4 (sortie Instagram lundi 14/12 05:55) ; 18/12 05:00 : RESERVE Liam ep. 5 (jeudi 17/12).
+- PROCHAIN CRENEAU LIBRE : 07/12 05:00, puis 08/12 11:00, 09/12 05:00, ... dans l'ordre de production.

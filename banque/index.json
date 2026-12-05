@@ -20,6 +20,10 @@
    {
     "video": "v14",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -44,6 +48,10 @@
    {
     "video": "v14",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -68,6 +76,10 @@
    {
     "video": "v14",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -166,6 +178,10 @@
    {
     "video": "v14",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -360,6 +376,10 @@
    {
     "video": "v15",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
    }
   ]
  },
@@ -715,6 +735,10 @@
    {
     "video": "v17",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -765,6 +789,10 @@
    {
     "video": "v17",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -1918,6 +1946,10 @@
    {
     "video": "v25",
     "publication": "2026-11-18"
+   },
+   {
+    "video": "v67",
+    "publication": "2026-12-06"
    }
   ]
  },
@@ -2017,6 +2049,10 @@
    {
     "video": "v24",
     "publication": "2026-11-18"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -2183,6 +2219,10 @@
    {
     "video": "v27",
     "publication": "2026-11-19"
+   },
+   {
+    "video": "v67",
+    "publication": "2026-12-06"
    }
   ]
  },
@@ -2392,6 +2432,10 @@
    {
     "video": "v29",
     "publication": "2026-11-19"
+   },
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
    }
   ]
  },
@@ -2557,6 +2601,10 @@
    {
     "video": "v30",
     "publication": "2026-11-20"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3057,6 +3105,10 @@
    {
     "video": "v47",
     "publication": "2026-11-22"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3081,6 +3133,10 @@
    {
     "video": "v47",
     "publication": "2026-11-22"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3242,6 +3298,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3265,6 +3325,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3399,6 +3463,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3621,6 +3689,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -4228,6 +4300,10 @@
    {
     "video": "v55",
     "publication": "2026-11-28"
+   },
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -4498,7 +4574,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2025,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "v4w9IgoTNHI",
@@ -4677,6 +4758,10 @@
    {
     "video": "v57",
     "publication": "2026-11-29"
+   },
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
    }
   ]
  },
@@ -5248,7 +5333,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v67",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "XSLKaBqkzAI",
@@ -5266,7 +5356,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2160,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v67",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "EWDG2WVI9K8",
@@ -5285,7 +5380,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v67",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "sbVu5zitZt0",
@@ -5303,7 +5403,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
+   }
+  ]
  },
  {
   "id": "fNxmdlYHRm8",
@@ -5321,7 +5426,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2160,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
+   }
+  ]
  },
  {
   "id": "z2P4FRSbYHI",
@@ -5339,7 +5449,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
+   }
+  ]
  },
  {
   "id": "V6lpEsglnVE",
@@ -5357,7 +5472,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v66",
+    "publication": "2026-12-07"
+   }
+  ]
  },
  {
   "id": "Is0dumzOZ0c",
@@ -5377,7 +5497,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "4rTXOMv28VA",
@@ -5395,7 +5520,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2428,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "Fxfh8q25SjM",
@@ -5412,7 +5542,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "wAScP0OY-yM",
@@ -5430,7 +5565,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "VtJvWVfrhyM",
@@ -5448,7 +5588,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2420,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "TcFOSqNi8T0",
@@ -5466,7 +5611,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2421,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  },
  {
   "id": "LPb4zdKv7SU",
@@ -5483,6 +5633,11 @@
   ],
   "largeur": 1620,
   "hauteur": 2098,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v68",
+    "publication": "2026-12-06"
+   }
+  ]
  }
 ]

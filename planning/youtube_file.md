@@ -44,9 +44,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 03/12 14:47 : v64 (Biblique 04/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 - 04/12 14:47 : v65 (Biblique 05/12) ajoutee en brouillon (aucun envoi YouTube par cette tache).
 - 04/12 18:35 (tache de 09:05 executee en retard, le creneau 17:00 du 04/12 etait deja passe : 2 envois au lieu de 3) : v64 Luc 17:17 TheOne 05/12 03:00 (9xLApxhkNnQ ; [fr] OK 03/12), v65 Genese 33:4 TheOne 05/12 09:00 (aCKRxtCYIBo ; [fr] OK 04/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°12.
+- 05/12 14:47 : v66 (Liam ep3), v67 (Biblique 06/12) et v68 (France n°2) ajoutees en brouillon (aucun envoi YouTube par cette tache).
 - 05/12 09:07 : 3 envois Ayle&Co programmes (quota du 05/12 utilise ; 1re tentative refusee par YouTube « rateLimitExceeded », reussie au 2e essai automatique) : Histoire Vraie v53 Popov 05/12 17:00 (NcrfVqsLRzc, publication f553b315 ; [fr] controle 25/11), Biblique v54 Lamentations 3:22-23 06/12 03:00 (OkyT8ZBZq9M, publication 20dbb4be ; [fr] controle 28/11), Histoire Vraie v55 Mincemeat 06/12 09:00 (qpm_BrFtuWA, publication fe1d3b01 ; [fr] controle 28/11). Prochain envoi (dimanche) : France n°2 19:00, Liam ep3 lundi 05:55, puis lundi 09:00 (nouvelle video TheOne, sinon file B n°15).
 
 ## A envoyer (par la tache de 09:05 uniquement)
+Dimanche 06/12 09:05 (3 envois, pas de 17:00 ce dimanche) :
+1. v68 We The People Weekly France n°2 -> TheOne dimanche 06/12 19:00 (post 103b3e21-4484-4290-97dc-fd4d70b813ab, publication 5d5a4bf9-d4bb-47f7-aa2f-8780321ebbf6 ; [fr] OK 05/12)
+2. v66 Liam ep3 « La lumiere qui parle » -> TheOne lundi 07/12 05:55 (post 7e417b22-244c-444a-879f-66db019e8884, publication 737c368e-1115-4c29-94d2-197cd181c9b1 ; [fr] OK 05/12 ; contenu IA a mentionner)
+3. v67 Biblique Psaume 30:6 -> TheOne lundi 07/12 09:00 (post 90490782-37ea-4f0b-946f-5ee247ee0bba, publication 332aad9d-77d9-4ba1-a923-4ca44018bce9 ; [fr] OK 05/12)
+Lundi 07/12 09:05 : video americaine n°2 (produite le 06/12) TheOne 13:00, puis file B.
 
 ## File A : retard TheOne
 (vide)
@@ -62,4 +68,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 22. Biblique v63 Ecclesiaste 3:11 (post 00b95ae6-a38d-43ca-9475-2bd844d2619e, publication a9db47a9-48de-4834-a96b-a134f2a48d86)
 23. Biblique v64 Luc 17:17 (post e6392204-9531-46d0-9805-d9dd2d4e903e, publication 27a35b22-d56b-453d-9f79-0c23de0539a6)
 24. Biblique v65 Genese 33:4 (post f136e82f-5bfa-4d82-b06b-ec1adbfdf0d4, publication 95d7832e-3446-47cc-b5c8-7d65571e3807)
+25. We The People Weekly France n°2 v68 (post 103b3e21-4484-4290-97dc-fd4d70b813ab, publication 619beee8-2955-461e-a777-fa996a09a393)
+26. Liam ep3 v66 (post 7e417b22-244c-444a-879f-66db019e8884, publication 5741ec71-475b-4fec-9c43-60575a6f8cdc)
+27. Biblique v67 Psaume 30:6 (post 90490782-37ea-4f0b-946f-5ee247ee0bba, publication bc975244-4626-42b9-8cac-21d3e95b1ea1)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
