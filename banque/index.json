@@ -1071,6 +1071,10 @@
    {
     "video": "v19",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v70",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -2772,6 +2776,10 @@
    {
     "video": "v31",
     "publication": "2026-11-20"
+   },
+   {
+    "video": "v70",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3160,6 +3168,10 @@
    {
     "video": "v47",
     "publication": "2026-11-22"
+   },
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3184,6 +3196,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3419,6 +3435,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -3715,6 +3735,10 @@
    {
     "video": "v48",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v70",
+    "publication": "2026-12-07"
    }
   ]
  },
@@ -5639,5 +5663,294 @@
     "publication": "2026-12-06"
    }
   ]
+ },
+ {
+  "id": "inZjsGJeM-4",
+  "fichier": "banque/photos/inZjsGJeM-4.jpg",
+  "photographe": "Tim Mossholder",
+  "username": "timmossholder",
+  "theme": "USA",
+  "description": "Cour supreme des Etats-Unis en couleur, drapeau, ciel nuageux (bonne couverture)",
+  "tags": [
+   "cour supreme",
+   "justice",
+   "washington",
+   "usa",
+   "drapeau",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "v0OWc_skg0g",
+  "fichier": "banque/photos/v0OWc_skg0g.jpg",
+  "photographe": "Parker Johnson",
+  "username": "pkripperprivate",
+  "theme": "USA",
+  "description": "main tenant un badge rouge I Voted",
+  "tags": [
+   "vote",
+   "election",
+   "badge",
+   "usa"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "AAt3vU2xQpw",
+  "fichier": "banque/photos/AAt3vU2xQpw.jpg",
+  "photographe": "Zach Wear",
+  "username": "zachwear",
+  "theme": "USA",
+  "description": "autocollant I Voted sur une vitre",
+  "tags": [
+   "vote",
+   "election",
+   "autocollant",
+   "usa"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "z39wMR19EuQ",
+  "fichier": "banque/photos/z39wMR19EuQ.jpg",
+  "photographe": "Austin",
+  "username": "austin_7792",
+  "theme": "USA",
+  "description": "maisons sombres avec fenetres eclairees la nuit",
+  "tags": [
+   "maison",
+   "nuit",
+   "famille",
+   "quartier",
+   "fenetre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2444,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "jWA3IOpbj2Q",
+  "fichier": "banque/photos/jWA3IOpbj2Q.jpg",
+  "photographe": "Maryam Tello",
+  "username": "tellophotography",
+  "theme": "USA",
+  "description": "fenetre de combles eclairee la nuit",
+  "tags": [
+   "maison",
+   "nuit",
+   "fenetre",
+   "chambre",
+   "famille"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "EmvREKUChZI",
+  "fichier": "banque/photos/EmvREKUChZI.jpg",
+  "photographe": "Ahmet Yuksek",
+  "username": "ahmetyuksek",
+  "theme": "USA",
+  "description": "maison eclairee chaleureusement le soir",
+  "tags": [
+   "maison",
+   "soir",
+   "foyer",
+   "lumiere",
+   "priere"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "UDJ_xg0v7j0",
+  "fichier": "banque/photos/UDJ_xg0v7j0.jpg",
+  "photographe": "Smithsonian",
+  "username": "smithsonian",
+  "theme": "USA",
+  "description": "affiche ancienne A woman has registered to vote",
+  "tags": [
+   "vote",
+   "inscription",
+   "election",
+   "affiche",
+   "usa"
+  ],
+  "largeur": 1620,
+  "hauteur": 2954,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "8jGkxU-7fF0",
+  "fichier": "banque/photos/8jGkxU-7fF0.jpg",
+  "photographe": "Thomas Tucker",
+  "username": "tents_and_tread",
+  "theme": "USA",
+  "description": "fusil accroche a un arbre en foret",
+  "tags": [
+   "fusil",
+   "arme",
+   "chasse",
+   "foret",
+   "deuxieme amendement"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "4e4ZKnPbZAI",
+  "fichier": "banque/photos/4e4ZKnPbZAI.jpg",
+  "photographe": "Hans Ott",
+  "username": "hansott",
+  "theme": "USA",
+  "description": "usine avec fumee, lumiere chaude",
+  "tags": [
+   "usine",
+   "energie",
+   "centrale",
+   "industrie",
+   "fumee"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v69",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "biaIcNP2ahk",
+  "fichier": "banque/photos/biaIcNP2ahk.jpg",
+  "photographe": "Alireza Ahmadi",
+  "username": "junioralireza",
+  "theme": "Biblique",
+  "description": "homme assis seul face a la mer, ciel gris (bonne couverture)",
+  "tags": [
+   "seul",
+   "homme",
+   "mer",
+   "attente",
+   "tristesse",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": [
+   {
+    "video": "v70",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "2zr_4MWdrMw",
+  "fichier": "banque/photos/2zr_4MWdrMw.jpg",
+  "photographe": "Gantas Vaiciulenas",
+  "username": "gantas",
+  "theme": "Biblique",
+  "description": "homme assis sur un banc face a la ville a l'aube",
+  "tags": [
+   "homme",
+   "banc",
+   "ville",
+   "aube",
+   "reflexion"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "64sfnAN2AwQ",
+  "fichier": "banque/photos/64sfnAN2AwQ.jpg",
+  "photographe": "lilartsy",
+  "username": "lilartsy",
+  "theme": "Biblique",
+  "description": "main qui ecrit dans un carnet, tasse de cafe",
+  "tags": [
+   "ecrire",
+   "carnet",
+   "matin",
+   "cafe",
+   "liste"
+  ],
+  "largeur": 1620,
+  "hauteur": 2581,
+  "utilisations": [
+   {
+    "video": "v70",
+    "publication": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "8CGOX7oSMbI",
+  "fichier": "banque/photos/8CGOX7oSMbI.jpg",
+  "photographe": "Andres Molina",
+  "username": "nomadicfitlust",
+  "theme": "Biblique",
+  "description": "carnet et tasse de cafe au soleil du matin, ombres de store",
+  "tags": [
+   "carnet",
+   "cafe",
+   "matin",
+   "soleil",
+   "ecrire"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
  }
 ]
