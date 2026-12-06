@@ -48,8 +48,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 05/12 09:07 : 3 envois Ayle&Co programmes (quota du 05/12 utilise ; 1re tentative refusee par YouTube « rateLimitExceeded », reussie au 2e essai automatique) : Histoire Vraie v53 Popov 05/12 17:00 (NcrfVqsLRzc, publication f553b315 ; [fr] controle 25/11), Biblique v54 Lamentations 3:22-23 06/12 03:00 (OkyT8ZBZq9M, publication 20dbb4be ; [fr] controle 28/11), Histoire Vraie v55 Mincemeat 06/12 09:00 (qpm_BrFtuWA, publication fe1d3b01 ; [fr] controle 28/11). Prochain envoi (dimanche) : France n°2 19:00, Liam ep3 lundi 05:55, puis lundi 09:00 (nouvelle video TheOne, sinon file B n°15).
 - 06/12 09:10 : 3 envois TheOne programmes (quota du 06/12 utilise) : v68 We The People Weekly France n°2 06/12 19:00 (VA9nE_ZsyXg ; [fr] OK 05/12), v66 Liam ep3 07/12 05:55 (VwYxZFUPrSE ; [fr] OK 05/12), v67 Psaume 30:6 07/12 09:00 (9JPnEx1safY ; [fr] OK 05/12). Prives jusqu'a l'heure. Prochain envoi (lundi) : USA n°2 13:00, puis nouvelles videos TheOne, sinon file B n°15.
 
+- 06/12 14:47 : v69 (USA n°2) et v70 (Biblique 07/12) ajoutees en brouillon (aucun envoi YouTube par cette tache).
+
 ## A envoyer (par la tache de 09:05 uniquement)
-Lundi 07/12 09:05 : video americaine n°2 (produite le 06/12) TheOne 13:00, puis mardi 03:00 et 09:00 : nouvelles videos TheOne, sinon file B n°15.
+Lundi 07/12 09:05 : 1) v69 We The People Weekly USA n°2 TheOne lundi 13:00 (post c1738563-1c44-42af-86c6-40c088b0e8cd, publication cb87e2b6-ed5f-4375-84a5-c62f0e6a0118 ; [en] OK 06/12) ; 2) v70 Biblique Esaie 43:18-19 TheOne mardi 03:00 (post ad3e2082-8976-49f1-9758-51621e01c6df, publication ca0462ed-a3f9-45c5-9c87-1ea9d080d08f ; [fr] OK 06/12) ; 3) mardi 09:00 : file B n°15.
 
 ## File A : retard TheOne
 (vide)
@@ -68,4 +70,6 @@ Lundi 07/12 09:05 : video americaine n°2 (produite le 06/12) TheOne 13:00, puis
 25. We The People Weekly France n°2 v68 (post 103b3e21-4484-4290-97dc-fd4d70b813ab, publication 619beee8-2955-461e-a777-fa996a09a393)
 26. Liam ep3 v66 (post 7e417b22-244c-444a-879f-66db019e8884, publication 5741ec71-475b-4fec-9c43-60575a6f8cdc)
 27. Biblique v67 Psaume 30:6 (post 90490782-37ea-4f0b-946f-5ee247ee0bba, publication bc975244-4626-42b9-8cac-21d3e95b1ea1)
+28. We The People Weekly USA n°2 v69 (post c1738563-1c44-42af-86c6-40c088b0e8cd, publication 0bc191af-e3d0-4f7c-a6aa-016b6906e808)
+29. Biblique v70 Esaie 43:18-19 (post ad3e2082-8976-49f1-9758-51621e01c6df, publication 1155df1b-f96d-469b-b9b1-1e1896e97dc7)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
