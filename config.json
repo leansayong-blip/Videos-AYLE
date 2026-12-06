@@ -91,14 +91,10 @@
       "platformAccountId": "29384871954470744",
       "themes": "tous"
     },
-    "instagram_aytenseigne": {
+    "instagram_aystories": {
       "platform": "INSTAGRAM",
       "platformAccountId": "29718777424372484",
-      "themes": [
-        "Storytime",
-        "Humour",
-        "Instructif"
-      ]
+      "themes": ["L'histoire de Liam"]
     }
   },
   "comptes_interdits": [

@@ -341,3 +341,8 @@ Inspiration : carrousel du compte reussitebrutale (7 concepts : kaizen, wabi-sab
 - Exactitude obligatoire : verifier chaque definition dans au moins 2 sources fiables avant d'ecrire (le carrousel simplifie ou deforme certains termes, notamment enryo = reserve/retenue, et shoganai = « on n'y peut rien »). Ne rien inventer, ne pas presenter un concept comme une methode medicale. Shinrin-yoku : terme forge en 1982 par l'agence forestiere japonaise (a reverifier avant publication).
 - Aucun personnage reel, photos Unsplash uniquement (paysages, nature, calligraphie generique), pas de kanji recopies sans verification, musique douce, regles habituelles (logo, couverture titree, controle de langue [fr]).
 - Le prompt de production (rotation « Humour / Motivation / Storytime ») n'a pas ete modifie : cette section prime pour le vendredi.
+
+## COMPTE INSTAGRAM @aystories : UNIQUEMENT L'HISTOIRE DE LIAM (decision de Leans le 06/12/2026) - PRIME SUR TOUT CE QUI PRECEDE
+- @aytenseigne a ete renomme @aystories (meme compte, platformAccountId 29718777424372484).
+- Desormais, @aystories ne recoit QUE les episodes de « L'histoire de Liam » (Liam Manasse). Plus de Storytime, Humour, Instructif, Serie Histoire Vraie, We The People Weekly (USA et France), Biblique ni Motivation sur ce compte.
+- Toute mention de @aytenseigne ailleurs dans ce fichier (themes, hashtags, themes 7 et 8, rythme) doit etre lue comme @aystories, avec cette restriction. Ne pas creer de destination @aystories pour une autre video que Liam.
