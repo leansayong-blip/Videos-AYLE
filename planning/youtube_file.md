@@ -52,16 +52,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 07/12 09:06 : 3 envois programmes (quota du 07/12 utilise) : v69 We The People Weekly USA n°2 TheOne 07/12 13:00 (0sG8stWjeBg ; [en] OK 06/12), v70 Esaie 43:18-19 TheOne 08/12 03:00 (9F9U6WqczkY ; [fr] OK 06/12), We The People Weekly France n°1 v57 Ayle&Co 08/12 09:00 (l-pHKBAuq1o, publication a14e5e0d ; [fr] controle 29/11). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°16.
 
+- 08/12 09:10 : 3 envois Ayle&Co programmes (quota du 08/12 utilise ; aucune nouvelle video TheOne) : Liam ep2 v58 08/12 17:00 (DbjBuSy0sAE, publication ee6c02cb ; [fr] controle 29/11), Biblique v56 Abraham Genese 15:5 09/12 03:00 (Pq4lf-wFQMY, publication 8c5d8c83 ; [fr] controle 29/11), We The People Weekly USA n°1 v59 09/12 09:00 (R151nfRBCfA, publication f31f7aee ; [en] OK 30/11, theme 7). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°19.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(rien de prevu : nouvelles videos TheOne, sinon file B n°16)
+(rien de prevu : nouvelles videos TheOne, sinon file B n°19)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-16. Liam ep2 v58 (post 1468102f-50cb-4785-a36c-ddbb5753177c, publication ee6c02cb-0047-4b08-b6b2-a81bb3078224)
-17. Biblique Kling v56 Abraham (post c7486554-a4d2-40e4-a9ed-8128964872ed, publication 8c5d8c83-e7df-43b2-b66d-0ea7a9901387)
-18. We The People Weekly USA n°1 v59 (post 5d90448d-3a19-4c58-8265-0f4215d75c1f, publication f31f7aee-c6fd-4b0d-8c31-b0c14b26f1ff)
 19. Biblique v60 Psaume 46 (post 42eb90fc-4668-42b7-9aec-be273a18d910, publication 195a1395-0785-4666-b6e8-8c1e83f0f7cf)
 20. Biblique v61 Philippiens 4:13 (post 5676dd0a-c50e-4e67-bba8-91c80af7afa8, publication 4bd0caf7-7da1-4c33-8346-86fc240e324f)
 21. Biblique v62 Michee 7:8 (post 906270af-7cf4-49fd-aebb-da997dd71a2e, publication 59e0a689-f904-4975-8df3-322a08d2288e)
