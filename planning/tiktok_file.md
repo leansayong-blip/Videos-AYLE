@@ -49,4 +49,5 @@ Regles :
 
 ## Creneaux reserves / prochain creneau libre
 - 15/12 05:00 : RESERVE Liam ep. 4 (sortie Instagram lundi 14/12 05:55) ; 18/12 05:00 : RESERVE Liam ep. 5 (jeudi 17/12).
-- PROCHAIN CRENEAU LIBRE : 08/12 11:00, puis 09/12 05:00, 09/12 11:00, ... dans l'ordre de production. (13/12 19:00 : reserve France n°3 ; 14/12 13:00 : reserve USA n°3.)
+- 08/12 11:00, 09/12 05:00 et 09/12 11:00 : libres (aucune video produite, credits ElevenLabs epuises).
+- PROCHAIN CRENEAU LIBRE : 10/12 05:00, puis 10/12 11:00, ... dans l'ordre de production. (13/12 19:00 : reserve France n°3 ; 14/12 13:00 : reserve USA n°3.)
