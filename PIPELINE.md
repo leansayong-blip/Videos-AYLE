@@ -346,3 +346,11 @@ Inspiration : carrousel du compte reussitebrutale (7 concepts : kaizen, wabi-sab
 - @aytenseigne a ete renomme @ayraconte (meme compte, platformAccountId 29718777424372484).
 - Desormais, @ayraconte ne recoit QUE les episodes de « L'histoire de Liam » (Liam Manasse). Plus de Storytime, Humour, Instructif, Serie Histoire Vraie, We The People Weekly (USA et France), Biblique ni Motivation sur ce compte.
 - Toute mention de @aytenseigne ailleurs dans ce fichier (themes, hashtags, themes 7 et 8, rythme) doit etre lue comme @ayraconte, avec cette restriction. Ne pas creer de destination @ayraconte pour une autre video que Liam.
+
+## DECISION 09/12 12:11 : SEMAINE 12-14/12 SANS ACHAT DE CREDITS (Leans : « Gere ») - PRIME SUR LE PROMPT DE PRODUCTION
+Contexte : ElevenLabs 92 credits, remise a zero le 14/12 ~12:23. Aucun achat n'est fait (Leans n'a pas choisi d'acheter).
+- Samedi 12/12 et dimanche 13/12 : NE PAS produire Liam ep. 4, France n°3 ni USA n°3 (credits insuffisants). Ne rien depenser en ElevenLabs/Kling. Ne publier que ce qui est deja en file (YouTube file B, TikTok file).
+- Lundi 14/12 : la tache de 14:47 verifie account_get_usage (apres la remise a zero de 12:23). Si les credits sont revenus, elle produit Liam ep. 4 (publication MARDI 15/12 05:55 sur tous les comptes, a la place du lundi) puis ep. 5 produit mardi 15/12 pour JEUDI 17/12 05:55. Ensuite rythme normal lundi/jeudi.
+- France n°3 et USA n°3 : reportes (pas de rattrapage la meme semaine). La reprise des themes 7 et 8 se decide au point du 14/12 avec le budget de credits.
+- Biblique 05:00 reprend a partir du 15/12 (budget a rediscuter le 14/12).
+- Si Leans achete des credits ElevenLabs avant samedi 12/12 : annuler cette decision et revenir au planning normal (ep. 4 lundi 14/12 05:55).
