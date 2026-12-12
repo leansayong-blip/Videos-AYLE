@@ -58,16 +58,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 10/12 09:08 : 3 envois Ayle&Co programmes (quota du 10/12 utilise ; aucune nouvelle video TheOne) : Biblique v63 Ecclesiaste 3:11 10/12 17:00 (seipF5LvWeY, publication a9db47a9 ; [fr] OK 02/12), Biblique v64 Luc 17:17 11/12 03:00 (En6YuJUHQv0, publication 27a35b22 ; [fr] OK 03/12), Biblique v65 Genese 33:4 11/12 09:00 (ZG8d6Nt-LP8, publication 95d7832e ; [fr] OK 04/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°25.
 
+- 12/12 09:08 : 3 envois Ayle&Co programmes (quota du 12/12 utilise ; aucune nouvelle video TheOne, pas de trace d'envoi le 11/12) : We The People Weekly France n°2 v68 12/12 17:00 (e3A5ChOeavU, publication 619beee8 ; [fr] OK 05/12), Liam ep3 v66 13/12 03:00 (lBUGu2KcJ7s, publication 5741ec71 ; [fr] OK 05/12), Biblique v67 Psaume 30:6 13/12 09:00 (pfGqhZPX7mQ, publication bc975244 ; [fr] OK 05/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne, sinon file B n°28.
+
 ## A envoyer (par la tache de 09:05 uniquement)
-(rien de prevu : nouvelles videos TheOne, sinon file B n°25)
+(rien de prevu : nouvelles videos TheOne, sinon file B n°28)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-25. We The People Weekly France n°2 v68 (post 103b3e21-4484-4290-97dc-fd4d70b813ab, publication 619beee8-2955-461e-a777-fa996a09a393)
-26. Liam ep3 v66 (post 7e417b22-244c-444a-879f-66db019e8884, publication 5741ec71-475b-4fec-9c43-60575a6f8cdc)
-27. Biblique v67 Psaume 30:6 (post 90490782-37ea-4f0b-946f-5ee247ee0bba, publication bc975244-4626-42b9-8cac-21d3e95b1ea1)
 28. We The People Weekly USA n°2 v69 (post c1738563-1c44-42af-86c6-40c088b0e8cd, publication 0bc191af-e3d0-4f7c-a6aa-016b6906e808)
 29. Biblique v70 Esaie 43:18-19 (post ad3e2082-8976-49f1-9758-51621e01c6df, publication 1155df1b-f96d-469b-b9b1-1e1896e97dc7)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
