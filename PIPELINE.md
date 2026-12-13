@@ -354,3 +354,6 @@ Contexte : ElevenLabs 92 credits, remise a zero le 14/12 ~12:23. Aucun achat n'e
 - France n°3 et USA n°3 : reportes (pas de rattrapage la meme semaine). La reprise des themes 7 et 8 se decide au point du 14/12 avec le budget de credits.
 - Biblique 05:00 reprend a partir du 15/12 (budget a rediscuter le 14/12).
 - Si Leans achete des credits ElevenLabs avant samedi 12/12 : annuler cette decision et revenir au planning normal (ep. 4 lundi 14/12 05:55).
+
+## LIAM : PRONONCIATION D'EJAY (decision de Leans du 13/12)
+Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche et description : « Ejay ». Texte de narration envoye a ElevenLabs : « Idjé ». Controler a l'ecoute avant publication.
