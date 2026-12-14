@@ -5952,5 +5952,273 @@
   "largeur": 1620,
   "hauteur": 2430,
   "utilisations": []
+ },
+ {
+  "id": "YKW0JjP7rlU",
+  "fichier": "banque/photos/YKW0JjP7rlU.jpg",
+  "photographe": "Franck V.",
+  "username": "possessedphotography",
+  "theme": "Liam",
+  "description": "robot humanoïde blanc à visage pâle, fond gris (bonne couverture)",
+  "tags": [
+   "robot",
+   "humanoïde",
+   "ia",
+   "machine",
+   "corps",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
+ },
+ {
+  "id": "ykO7Nb5pQt8",
+  "fichier": "banque/photos/ykO7Nb5pQt8.jpg",
+  "photographe": "Cash Macanaya",
+  "username": "cashmacanaya",
+  "theme": "Liam",
+  "description": "robot humanoïde blanc accroupi sur un rocher, rendu 3D",
+  "tags": [
+   "robot",
+   "humanoïde",
+   "ia",
+   "machine",
+   "corps"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": []
+ },
+ {
+  "id": "CKkXOUtXyi4",
+  "fichier": "banque/photos/CKkXOUtXyi4.jpg",
+  "photographe": "Dmitry Vechorko",
+  "username": "vechorko",
+  "theme": "Liam",
+  "description": "silhouette noire d'homme bras croisés, fond blanc",
+  "tags": [
+   "silhouette",
+   "homme",
+   "patron",
+   "mystère",
+   "bras croisés"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "Kt8eGw8_S8Y",
+  "fichier": "banque/photos/Kt8eGw8_S8Y.jpg",
+  "photographe": "Drew",
+  "username": "dhproductions",
+  "theme": "Liam",
+  "description": "homme en veste de profil dans le noir, noir et blanc",
+  "tags": [
+   "homme",
+   "costume",
+   "patron",
+   "sombre",
+   "profil"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "kebw47ICdzE",
+  "fichier": "banque/photos/kebw47ICdzE.jpg",
+  "photographe": "Simon Breau",
+  "username": "simonbro16",
+  "theme": "Liam",
+  "description": "grenouille sur un rocher sombre",
+  "tags": [
+   "grenouille",
+   "animal",
+   "nature",
+   "science"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "ct10qdGv1hQ",
+  "fichier": "banque/photos/ct10qdGv1hQ.jpg",
+  "photographe": "National Cancer Institute",
+  "username": "nci",
+  "theme": "Liam",
+  "description": "silhouette d'une chercheuse au microscope, fond bleu",
+  "tags": [
+   "laboratoire",
+   "science",
+   "microscope",
+   "chercheur",
+   "bleu"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "G7gZjjXa_I4",
+  "fichier": "banque/photos/G7gZjjXa_I4.jpg",
+  "photographe": "Rylan Hill",
+  "username": "rylanhill",
+  "theme": "Biblique",
+  "description": "homme fatigué assis près d'une fenêtre, main sur le visage (bonne couverture)",
+  "tags": [
+   "fatigue",
+   "homme",
+   "fenêtre",
+   "découragement",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "UfJRJY5_LXU",
+  "fichier": "banque/photos/UfJRJY5_LXU.jpg",
+  "photographe": "Felicia Varzari",
+  "username": "feliciafelicia",
+  "theme": "Biblique",
+  "description": "femme la tête en arrière près d'une fenêtre, lassitude",
+  "tags": [
+   "fatigue",
+   "femme",
+   "fenêtre",
+   "lassitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "tpXsqQMCFrM",
+  "fichier": "banque/photos/tpXsqQMCFrM.jpg",
+  "photographe": "David von Diemar",
+  "username": "davidvondiemar",
+  "theme": "Biblique",
+  "description": "épis de blé dorés, champ, ciel bleu",
+  "tags": [
+   "blé",
+   "moisson",
+   "champ",
+   "récolte",
+   "semer"
+  ],
+  "largeur": 1620,
+  "hauteur": 2434,
+  "utilisations": []
+ },
+ {
+  "id": "Yy-cnK2kI5c",
+  "fichier": "banque/photos/Yy-cnK2kI5c.jpg",
+  "photographe": "Mohamed B.",
+  "username": "bangscreative",
+  "theme": "Biblique",
+  "description": "gros plan d'épis de blé dorés",
+  "tags": [
+   "blé",
+   "moisson",
+   "récolte",
+   "épis"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": []
+ },
+ {
+  "id": "dfwDVTy738I",
+  "fichier": "banque/photos/dfwDVTy738I.jpg",
+  "photographe": "Brynden",
+  "username": "bagasvg",
+  "theme": "Motivation",
+  "description": "personne qui lit un livre dans la pénombre",
+  "tags": [
+   "lecture",
+   "livre",
+   "soir",
+   "nuit",
+   "habitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": []
+ },
+ {
+  "id": "u0WS3gfzuuA",
+  "fichier": "banque/photos/u0WS3gfzuuA.jpg",
+  "photographe": "Rizwan Bin Muhammed",
+  "username": "ftrizwan",
+  "theme": "Motivation",
+  "description": "livre ouvert dans les mains, lit, noir",
+  "tags": [
+   "lecture",
+   "livre",
+   "lit",
+   "nuit",
+   "habitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2880,
+  "utilisations": []
+ },
+ {
+  "id": "fv1EFjgIb94",
+  "fichier": "banque/photos/fv1EFjgIb94.jpg",
+  "photographe": "Xu Haiwei",
+  "username": "mrsunburnt",
+  "theme": "Liam",
+  "description": "visage de robot humanoïde en noir et blanc, fond noir",
+  "tags": [
+   "robot",
+   "ia",
+   "visage",
+   "sombre",
+   "machine"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "m9MyQzfET4M",
+  "fichier": "banque/photos/m9MyQzfET4M.jpg",
+  "photographe": "Katelyn Warner",
+  "username": "katewarner",
+  "theme": "Liam",
+  "description": "mur couvert de vieux papiers épinglés, lumière du soleil",
+  "tags": [
+   "mur",
+   "papiers",
+   "plans",
+   "dessins",
+   "obsession"
+  ],
+  "largeur": 1620,
+  "hauteur": 2443,
+  "utilisations": []
+ },
+ {
+  "id": "vHEuEEwvCrg",
+  "fichier": "banque/photos/vHEuEEwvCrg.jpg",
+  "photographe": "Jon Tyson",
+  "username": "jontyson",
+  "theme": "Liam",
+  "description": "homme debout près d'une porte dans le noir",
+  "tags": [
+   "homme",
+   "porte",
+   "sombre",
+   "silhouette",
+   "mystère"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
  }
 ]
