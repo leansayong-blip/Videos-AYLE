@@ -65,11 +65,16 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 14/12 09:07 : 0 envoi (quota du 14/12 non utilise) : pas de USA n°3 (DECISION 09/12), aucune nouvelle video TheOne, files A et B vides, aucun YouTube programme dans vidIQ. Creneaux 14/12 13:00, 15/12 03:00 et 09:00 libres. Liam ep4 (produit le 14/12 a 14:47, sortie prevue mardi 15/12 05:55) ne pourra partir sur YouTube qu'avec la tache du 15/12 09:05 (creneau 15/12 17:00 au plus tot).
 
 ## A envoyer (par la tache de 09:05 uniquement)
-(rien de prevu : nouvelles videos TheOne, sinon file B n°30)
+- 14/12 14:47 : 3 videos TheOne en brouillon, a envoyer par la tache du 15/12 09:05 dans cet ordre (creneaux 15/12 17:00, 16/12 03:00, 16/12 09:00) :
+  1) v71 Liam ep4 (post 4965ad2c-9314-4256-906c-978064f45238, publication TheOne af346962-c0ae-47f0-94bc-ab5a245678dc ; [fr] OK 14/12 ; sortie Instagram 15/12 05:55)
+  2) v72 Biblique Galates 6:9 (post d2ca46cb-b78a-4e77-976a-3c58d4edefa5, publication TheOne 4ac28a57-c031-4d03-a501-03f0062749d7 ; [fr] OK 14/12)
+  3) v73 Motivation « L'envie ne viendra pas » (post 942da891-60b0-4632-8699-bbeedb5f7ccd, publication TheOne e44fa7a8-8ec3-4b7a-81c7-af42b127e145 ; [fr] OK 14/12)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-(vide)
+- n°30 : v71 Liam ep4 (post 4965ad2c, publication Ayle&Co 83b0836c-eba4-46bc-a565-716ce2d356ab ; [fr] OK 14/12)
+- n°31 : v72 Biblique Galates 6:9 (post d2ca46cb, publication Ayle&Co 0d6fe092-942d-4667-9a47-28fe39c0687d ; [fr] OK 14/12)
+- n°32 : v73 Motivation (post 942da891, publication Ayle&Co fd0abc05-0c94-49fb-ba6e-c24ccf30c7e5 ; [fr] OK 14/12)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

@@ -357,3 +357,8 @@ Contexte : ElevenLabs 92 credits, remise a zero le 14/12 ~12:23. Aucun achat n'e
 
 ## LIAM : PRONONCIATION D'EJAY (decision de Leans du 13/12)
 Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche et description : « Ejay ». Texte de narration envoye a ElevenLabs : « Idjé ». Controler a l'ecoute avant publication.
+
+## NOTES DU 14/12
+- ElevenLabs remis a zero le 14/12 : forfait de 30 092 credits (et non 40 000). Couts mesures eleven_v4 : ~0,5 credit par caractere (v71 1 216 car. = 608 ; v72 383 car. = 192 ; v73 272 car. = 136). La generation renvoie maintenant les temps de chaque mot pour les textes courts (sous-titres sans ASR).
+- References Kling _pad de Victor creees (series/liam/personnages/kling_ref/victor_*_pad.jpg).
+- Liam ep. 4 (Le prototype) : script ecrit a partir de la ligne de la bible (pas de script detaille pour les ep. 4 a 11) ; le texte complet est dans planning/2026-12-15.md et outils/modeles/cfg_2026-12-14/v71.py.
