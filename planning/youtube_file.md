@@ -62,6 +62,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 13/12 09:08 : 2 envois Ayle&Co programmes (quota du 13/12 : 2 sur 3 ; pas de France n°3 ni de Liam ep4 ce week-end, DECISION 09/12 ; file B epuisee, creneau lundi 09:00 non utilise) : We The People Weekly USA n°2 v69 13/12 19:00 (L8_7m7FKWUc, publication 0bc191af ; [en] OK 06/12, theme 7), Biblique v70 Esaie 43:18-19 14/12 05:55 (WVKh-lvSccg, publication 1155df1b ; [fr] OK 06/12). Prives jusqu'a l'heure. Prochain envoi : nouvelles videos TheOne (Liam ep4 mardi 15/12 05:55), sinon file B n°30.
 
+- 14/12 09:07 : 0 envoi (quota du 14/12 non utilise) : pas de USA n°3 (DECISION 09/12), aucune nouvelle video TheOne, files A et B vides, aucun YouTube programme dans vidIQ. Creneaux 14/12 13:00, 15/12 03:00 et 09:00 libres. Liam ep4 (produit le 14/12 a 14:47, sortie prevue mardi 15/12 05:55) ne pourra partir sur YouTube qu'avec la tache du 15/12 09:05 (creneau 15/12 17:00 au plus tot).
+
 ## A envoyer (par la tache de 09:05 uniquement)
 (rien de prevu : nouvelles videos TheOne, sinon file B n°30)
 
