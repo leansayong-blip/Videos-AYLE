@@ -362,3 +362,11 @@ Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche e
 - ElevenLabs remis a zero le 14/12 : forfait de 30 092 credits (et non 40 000). Couts mesures eleven_v4 : ~0,5 credit par caractere (v71 1 216 car. = 608 ; v72 383 car. = 192 ; v73 272 car. = 136). La generation renvoie maintenant les temps de chaque mot pour les textes courts (sous-titres sans ASR).
 - References Kling _pad de Victor creees (series/liam/personnages/kling_ref/victor_*_pad.jpg).
 - Liam ep. 4 (Le prototype) : script ecrit a partir de la ligne de la bible (pas de script detaille pour les ep. 4 a 11) ; le texte complet est dans planning/2026-12-15.md et outils/modeles/cfg_2026-12-14/v71.py.
+
+
+## DECISION 15/12 07:25 : TOUT PROGRAMMER EN MEME TEMPS, PLUS DE TACHE 09:05 (Leans : « Fait toujours toutes les programmations en meme temps desormais. Plus 9h » puis « Gere ») - PRIME SUR LES PROMPTS
+- La tache « VYLE envois YouTube 09:05 » est DESACTIVEE. La tache de production (14:47) programme tout d'un coup pour chaque video qu'elle produit : Instagram, TikTok ET YouTube.
+- YouTube : la production fait elle-meme les envois (vidiq_social_post_draft_update avec publishAt futur + privacyStatus public, puis vidiq_social_post_publish du seul publicationId de la chaine concernee). Quota vidIQ gratuit : 3 envois par jour, remise a zero 09:00 Paris ; la production de 14:47 est dans la journee de quota courante. Au plus 3 envois par run, un seul par creneau, jamais sans publishAt.
+- Creneaux YouTube : prochains libres parmi 17:00 (aujourd'hui), 03:00 et 09:00 (lendemain), plus les creneaux speciaux deja fixes (Liam lundi et jeudi 05:55, France dimanche 19:00, USA lundi 13:00). Ordre : Liam, France, USA, Biblique/Histoire Vraie du jour, rotation, puis file TheOne puis file B (Ayle&Co). TheOne avant Ayle&Co ; jamais deux fois la meme video sur la meme chaine. Verifier vidiq_social_post_list avant d'envoyer.
+- Si le quota empeche d'envoyer toutes les videos : le reste attend le run du lendemain (file planning/youtube_file.md).
+- Fait le 15/12 07:30 : v71 Liam ep4 (15/12 09:00), v73 Motivation (15/12 17:00), v72 Biblique (16/12 03:00) envoyes sur TheOne depuis le chat.

@@ -64,11 +64,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 14/12 09:07 : 0 envoi (quota du 14/12 non utilise) : pas de USA n°3 (DECISION 09/12), aucune nouvelle video TheOne, files A et B vides, aucun YouTube programme dans vidIQ. Creneaux 14/12 13:00, 15/12 03:00 et 09:00 libres. Liam ep4 (produit le 14/12 a 14:47, sortie prevue mardi 15/12 05:55) ne pourra partir sur YouTube qu'avec la tache du 15/12 09:05 (creneau 15/12 17:00 au plus tot).
 
-## A envoyer (par la tache de 09:05 uniquement)
-- 14/12 14:47 : 3 videos TheOne en brouillon, a envoyer par la tache du 15/12 09:05 dans cet ordre (creneaux 15/12 17:00, 16/12 03:00, 16/12 09:00) :
-  1) v71 Liam ep4 (post 4965ad2c-9314-4256-906c-978064f45238, publication TheOne af346962-c0ae-47f0-94bc-ab5a245678dc ; [fr] OK 14/12 ; sortie Instagram 15/12 05:55)
-  2) v72 Biblique Galates 6:9 (post d2ca46cb-b78a-4e77-976a-3c58d4edefa5, publication TheOne 4ac28a57-c031-4d03-a501-03f0062749d7 ; [fr] OK 14/12)
-  3) v73 Motivation « L'envie ne viendra pas » (post 942da891-60b0-4632-8699-bbeedb5f7ccd, publication TheOne e44fa7a8-8ec3-4b7a-81c7-af42b127e145 ; [fr] OK 14/12)
+- 15/12 07:30 (demande de Leans, session chat) : 3 envois TheOne programmes, publics a l'heure : v71 Liam ep4 15/12 09:00 (mo-VpCpq7l8), v73 Motivation 15/12 17:00 (ZEGsfzTzzgQ), v72 Biblique Galates 6:9 16/12 03:00 (xmHSDSTNJTw) ; [fr] OK 14/12.
+
+## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
+(vide)
 
 ## File A : retard TheOne
 (vide)
