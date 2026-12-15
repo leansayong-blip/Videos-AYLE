@@ -66,8 +66,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 15/12 07:30 (demande de Leans, session chat) : 3 envois TheOne programmes, publics a l'heure : v71 Liam ep4 15/12 09:00 (mo-VpCpq7l8), v73 Motivation 15/12 17:00 (ZEGsfzTzzgQ), v72 Biblique Galates 6:9 16/12 03:00 (xmHSDSTNJTw) ; [fr] OK 14/12.
 
+- 15/12 14:47 (tache de production, DECISION 15/12) : 2 envois TheOne programmes (quota du 15/12 : 2 sur 3 ; seuls creneaux libres : 16/12 09:00 et le creneau special Liam jeudi 05:55, 15/12 17:00 et 16/12 03:00 deja pris) : v74 Liam ep5 TheOne 17/12 05:55 (0mjn5b0gHpw ; [fr] OK 15/12), v75 Matthieu 11:28 TheOne 16/12 09:00 (8zXWpF8_y0Q ; [fr] OK 15/12). Prives jusqu'a l'heure. v76 Histoire Vraie en attente (prochain creneau : 16/12 17:00).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-(vide)
+- v76 Histoire Vraie casse d'Anvers (post cda3690c-2028-4abb-b20b-b8a7da8927c2, publication TheOne 2810786a-6712-4cde-9345-a58f3a1a7483 ; [fr] OK 15/12 ; Kling : mention IA dans la description) -> creneau 16/12 17:00
 
 ## File A : retard TheOne
 (vide)
@@ -76,4 +78,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°30 : v71 Liam ep4 (post 4965ad2c, publication Ayle&Co 83b0836c-eba4-46bc-a565-716ce2d356ab ; [fr] OK 14/12)
 - n°31 : v72 Biblique Galates 6:9 (post d2ca46cb, publication Ayle&Co 0d6fe092-942d-4667-9a47-28fe39c0687d ; [fr] OK 14/12)
 - n°32 : v73 Motivation (post 942da891, publication Ayle&Co fd0abc05-0c94-49fb-ba6e-c24ccf30c7e5 ; [fr] OK 14/12)
+- n°33 : v75 Biblique Matthieu 11:28 (post 4cd65f72, publication Ayle&Co dd936929-ce19-4379-9b11-075ec1a1aeb0 ; [fr] OK 15/12)
+- n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
+- n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

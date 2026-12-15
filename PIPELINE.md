@@ -370,3 +370,10 @@ Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche e
 - Creneaux YouTube : prochains libres parmi 17:00 (aujourd'hui), 03:00 et 09:00 (lendemain), plus les creneaux speciaux deja fixes (Liam lundi et jeudi 05:55, France dimanche 19:00, USA lundi 13:00). Ordre : Liam, France, USA, Biblique/Histoire Vraie du jour, rotation, puis file TheOne puis file B (Ayle&Co). TheOne avant Ayle&Co ; jamais deux fois la meme video sur la meme chaine. Verifier vidiq_social_post_list avant d'envoyer.
 - Si le quota empeche d'envoyer toutes les videos : le reste attend le run du lendemain (file planning/youtube_file.md).
 - Fait le 15/12 07:30 : v71 Liam ep4 (15/12 09:00), v73 Motivation (15/12 17:00), v72 Biblique (16/12 03:00) envoyes sur TheOne depuis le chat.
+
+## NOTES DU 15/12 (tache de production)
+- References Kling _pad de Nadia creees (series/liam/personnages/kling_ref/nadia_*_pad.jpg, fond gris uni, ratio 0,5). Clip ep. 5 conforme (meme visage, bouche fermee).
+- Kling : 10 credits restants au 15/12 apres ep. 5 (Liam) et l'Histoire Vraie du 16/12 (casse d'Anvers). Plus aucun clip possible avant le renouvellement du 20/12 : l'Histoire Vraie du samedi 19/12 se fait en Unsplash seul.
+- ElevenLabs : 27 734 credits restants au 15/12 16:30 (cout mesure ~0,5 credit/caractere : ep. 5 721, Biblique 175, Histoire Vraie 62 s 526).
+- YouTube : la tache de 14:47 n'a eu que 2 creneaux libres (16/12 09:00 et le creneau special Liam) ; la 3e video (v76) attend le 16/12 17:00 en tete de « A envoyer ».
+- Le modele ASR sherpa-onnx n'est plus present dans une session neuve : le telecharger dans /home/claude/asr (pas dans le depot) avant asr_segments.py / check_langue.py, et pip install sherpa-onnx soundfile.
