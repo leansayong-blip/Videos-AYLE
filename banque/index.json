@@ -1771,6 +1771,10 @@
    {
     "video": "v23",
     "publication": "2026-11-18"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -3625,6 +3629,10 @@
    {
     "video": "v49",
     "publication": "2026-11-23"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -3865,6 +3873,10 @@
    {
     "video": "v51",
     "publication": "2026-11-24"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -3889,6 +3901,10 @@
    {
     "video": "v51",
     "publication": "2026-11-24"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -4169,6 +4185,10 @@
    {
     "video": "v54",
     "publication": "2026-11-28"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -4216,6 +4236,10 @@
    {
     "video": "v54",
     "publication": "2026-11-28"
+   },
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
    }
   ]
  },
@@ -6374,5 +6398,268 @@
     "publication": "2026-12-15"
    }
   ]
+ },
+ {
+  "id": "xc_jJyr1Wps",
+  "fichier": "banque/photos/xc_jJyr1Wps.jpg",
+  "photographe": "El Swaggy",
+  "username": "elswaggy",
+  "theme": "Liam",
+  "description": "immeuble vu à travers une vitre couverte de pluie, bleu nuit",
+  "tags": [
+   "pluie",
+   "fenetre",
+   "nuit",
+   "ville",
+   "immeuble"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "O37yXKp_kMs",
+  "fichier": "banque/photos/O37yXKp_kMs.jpg",
+  "photographe": "Matthew Sichkaruk",
+  "username": "sichpicsss",
+  "theme": "Liam",
+  "description": "gouttes de pluie sur une vitre, lumière froide",
+  "tags": [
+   "pluie",
+   "vitre",
+   "gouttes",
+   "nuit"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "sgNc8aY6Z7E",
+  "fichier": "banque/photos/sgNc8aY6Z7E.jpg",
+  "photographe": "Akshar Dave",
+  "username": "akshar_dave",
+  "theme": "Liam",
+  "description": "main tenant un téléphone allumé dans le noir",
+  "tags": [
+   "telephone",
+   "ecran",
+   "message",
+   "nuit",
+   "main"
+  ],
+  "largeur": 1620,
+  "hauteur": 2420,
+  "utilisations": []
+ },
+ {
+  "id": "F2SrBdv9swk",
+  "fichier": "banque/photos/F2SrBdv9swk.jpg",
+  "photographe": "Jp Valery",
+  "username": "jpvalery",
+  "theme": "Liam",
+  "description": "lampe de chevet allumée près d'un lit, chambre sombre",
+  "tags": [
+   "chambre",
+   "lit",
+   "lampe",
+   "nuit"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "Dve3fopwy_w",
+  "fichier": "banque/photos/Dve3fopwy_w.jpg",
+  "photographe": "El S",
+  "username": "evucrn",
+  "theme": "Biblique",
+  "description": "chambre sombre, applique allumée près du lit",
+  "tags": [
+   "chambre",
+   "soir",
+   "lit",
+   "lampe",
+   "nuit",
+   "repos"
+  ],
+  "largeur": 1620,
+  "hauteur": 2272,
+  "utilisations": [
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "P1U7F4XJkXg",
+  "fichier": "banque/photos/P1U7F4XJkXg.jpg",
+  "photographe": "van asten maarten",
+  "username": "veuge",
+  "theme": "HistoireVraie",
+  "description": "rue pavée d'Anvers la nuit, tram, lumières",
+  "tags": [
+   "anvers",
+   "belgique",
+   "ville",
+   "nuit",
+   "rue",
+   "tram"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
+ },
+ {
+  "id": "5Uyy5lqNe7o",
+  "fichier": "banque/photos/5Uyy5lqNe7o.jpg",
+  "photographe": "van asten maarten",
+  "username": "veuge",
+  "theme": "HistoireVraie",
+  "description": "rue mouillée d'Anvers au crépuscule, panneau",
+  "tags": [
+   "anvers",
+   "belgique",
+   "rue",
+   "soir",
+   "pluie"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
+ },
+ {
+  "id": "WastJJa32PM",
+  "fichier": "banque/photos/WastJJa32PM.jpg",
+  "photographe": "Ayman Elkandoussi",
+  "username": "ayman_elkandoussi",
+  "theme": "HistoireVraie",
+  "description": "passants sur un trottoir la nuit, lumières orange, Belgique",
+  "tags": [
+   "nuit",
+   "rue",
+   "foule",
+   "belgique",
+   "ville"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": []
+ },
+ {
+  "id": "eAlxjGt3tl0",
+  "fichier": "banque/photos/eAlxjGt3tl0.jpg",
+  "photographe": "Roberto moller",
+  "username": "robimoller",
+  "theme": "HistoireVraie",
+  "description": "porte de salle forte blindée, verrous (bonne couverture)",
+  "tags": [
+   "coffre",
+   "salle forte",
+   "banque",
+   "porte blindee",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2979,
+  "utilisations": []
+ },
+ {
+  "id": "kN-0VEtVPnQ",
+  "fichier": "banque/photos/kN-0VEtVPnQ.jpg",
+  "photographe": "Ed Stone",
+  "username": "lunarpig",
+  "theme": "HistoireVraie",
+  "description": "long couloir de prison sombre sur plusieurs étages",
+  "tags": [
+   "prison",
+   "couloir",
+   "sombre",
+   "condamnation"
+  ],
+  "largeur": 1620,
+  "hauteur": 2434,
+  "utilisations": []
+ },
+ {
+  "id": "ToXqZMUOA1I",
+  "fichier": "banque/photos/ToXqZMUOA1I.jpg",
+  "photographe": "daniel melko",
+  "username": "damelko",
+  "theme": "HistoireVraie",
+  "description": "rangée de barreaux de cellules dans un couloir",
+  "tags": [
+   "prison",
+   "barreaux",
+   "cellule"
+  ],
+  "largeur": 1620,
+  "hauteur": 3003,
+  "utilisations": []
+ },
+ {
+  "id": "BpTqCNotBLI",
+  "fichier": "banque/photos/BpTqCNotBLI.jpg",
+  "photographe": "LARAM",
+  "username": "lukearam",
+  "theme": "Biblique",
+  "description": "homme épuisé, tête dans les mains devant un écran, nuit (bonne couverture)",
+  "tags": [
+   "fatigue",
+   "epuise",
+   "homme",
+   "nuit",
+   "travail",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "D_r7UlruKmA",
+  "fichier": "banque/photos/D_r7UlruKmA.jpg",
+  "photographe": "Varoza Fikri",
+  "username": "varozaaa",
+  "theme": "Biblique",
+  "description": "personne de dos portant un lourd sac sur la tête",
+  "tags": [
+   "fardeau",
+   "porter",
+   "charge",
+   "fatigue"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v75",
+    "publication": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "7LU8x54JLoc",
+  "fichier": "banque/photos/7LU8x54JLoc.jpg",
+  "photographe": "Mike Hindle",
+  "username": "mikehindle",
+  "theme": "HistoireVraie",
+  "description": "motif noir à facettes triangulaires, rendu 3D",
+  "tags": [
+   "facettes",
+   "noir",
+   "texture",
+   "diamant"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": []
  }
 ]
