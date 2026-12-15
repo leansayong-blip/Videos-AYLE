@@ -40,7 +40,7 @@ CAPS=[(0.0,2.75,"Bienvenue dans un nouvel épisode de *Série *Histoire *Vraie."
 (54.20,56.01,"La plupart n'ont *jamais *été *retrouvés."),
 (56.55,58.40,"À ton avis, *où *sont-ils aujourd'hui~?"),
 (58.9,61.7,"Dis-le en *commentaire, et abonne-toi pour le prochain dossier.")]
-FINS=[("Où sont les diamants ?\n*Ton *avis *en *commentaire",59.2,None,dict(size=74,y=1180,font=X))]
+FINS=[("Où sont les diamants ?\n*Ton *avis *en *commentaire",59.2,None,dict(size=74,y=960,font=X))]
 BPM=70; STEP=0.5; PAT=[0,2,1,2,0,1,2,0]; PLUCK_FROM=3.1; PAD=1.4
 PROG=[[52,55,59],[48,52,55],[50,54,57],[47,50,54]]; BASS=[28,24,26,23]
 TRAP=0.04; TRAP_FROM=29.3

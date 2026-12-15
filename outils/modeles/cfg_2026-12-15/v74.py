@@ -9,8 +9,8 @@ S=[("a0",2.25,None,1.00,1.10),("a1",2.45,"fade",1.10,1.00),("a2",2.9,"fadeblack"
 ("a19",4.8,"fade",1.00,1.12),("a20",4.5,"fadewhite",1.00,1.12),("a21",5.0,"fade",1.00,1.14),("a22",None,"fade",1.00,1.10)]
 SCENES=[(n,n,z0,z1,seg,tr,(0 if tr is None else 0.35),(",eq=gamma=1.2:brightness=0.05" if n=="a0" else ""),"c") for n,seg,tr,z0,z1 in S]
 COVER=("Elle savait ce\nque j'avais\n*effacé.",2.3,dict(size=112,y=880,maxw=960))
-HOOKS=[("L'HISTOIRE DE LIAM",0.0,3.4,dict(size=52,y=640,stroke=6)),
-("ÉPISODE 5 · Abonne-toi et like pour la suite",0.0,3.4,dict(size=44,y=1080,stroke=5,maxw=960)),
+HOOKS=[("L'HISTOIRE DE LIAM",0.0,3.4,dict(size=52,y=600,stroke=6)),
+("ÉPISODE 5 · Abonne-toi et like pour la suite",0.0,3.4,dict(size=44,y=1150,stroke=5,maxw=960)),
 ("CE QUI EXISTE DÉJÀ",59.6,72.4,dict(size=60,y=560,stroke=6)),
 ("CE QUE DIT LA BIBLE",72.6,81.9,dict(size=60,y=560,stroke=6)),
 ("LUC 8:17",74.0,81.9,dict(size=48,y=1580,stroke=5))]
