@@ -411,6 +411,10 @@
    {
     "video": "v15",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -1347,6 +1351,10 @@
    {
     "video": "v63",
     "publication": "2026-12-03"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -1871,6 +1879,10 @@
    {
     "video": "v63",
     "publication": "2026-12-03"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -4368,6 +4380,10 @@
    {
     "video": "v54",
     "publication": "2026-11-28"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -4419,6 +4435,10 @@
    {
     "video": "v55",
     "publication": "2026-11-28"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -4738,6 +4758,10 @@
    {
     "video": "v56",
     "publication": "2026-11-29"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -4762,6 +4786,10 @@
    {
     "video": "v56",
     "publication": "2026-11-29"
+   },
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
    }
   ]
  },
@@ -6838,6 +6866,198 @@
    {
     "video": "v76",
     "publication": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "W08U3GgwTZc",
+  "fichier": "banque/photos/W08U3GgwTZc.jpg",
+  "photographe": "Ivett M",
+  "username": "ivett_m",
+  "theme": "Biblique",
+  "description": "fenêtre à rideaux voilés, lumière dans une pièce sombre",
+  "tags": [
+   "fenetre",
+   "lumiere",
+   "rideau",
+   "sombre",
+   "attente",
+   "espoir"
+  ],
+  "largeur": 1620,
+  "hauteur": 2437,
+  "utilisations": [
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "8eSrC43qdro",
+  "fichier": "banque/photos/8eSrC43qdro.jpg",
+  "photographe": "Hannah Olinger",
+  "username": "hannaholinger",
+  "theme": "Biblique",
+  "description": "main qui écrit au stylo sur une feuille blanche",
+  "tags": [
+   "ecrire",
+   "stylo",
+   "papier",
+   "feuille",
+   "carnet",
+   "journal"
+  ],
+  "largeur": 1620,
+  "hauteur": 2427,
+  "utilisations": [
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "tcyW6Im5Uug",
+  "fichier": "banque/photos/tcyW6Im5Uug.jpg",
+  "photographe": "Marcos Paulo Prado",
+  "username": "marcospradobr",
+  "theme": "Biblique",
+  "description": "femme qui écrit dans un carnet, mains en gros plan",
+  "tags": [
+   "ecrire",
+   "carnet",
+   "journal",
+   "femme",
+   "priere",
+   "stylo"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v77",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "u6fDUe2x11g",
+  "fichier": "banque/photos/u6fDUe2x11g.jpg",
+  "photographe": "Roberto Nickson",
+  "username": "rpnickson",
+  "theme": "Humour",
+  "description": "femme en bonnet de Noël qui emballe un cadeau rouge près du sapin",
+  "tags": [
+   "noel",
+   "cadeau",
+   "emballage",
+   "femme",
+   "sapin",
+   "organisee"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "GvyLkRp5Kyo",
+  "fichier": "banque/photos/GvyLkRp5Kyo.jpg",
+  "photographe": "Elist Nguyen",
+  "username": "hieuanhcauam",
+  "theme": "Humour",
+  "description": "jeune femme souriante devant une pile de cadeaux de Noël, fond rouge (bonne couverture)",
+  "tags": [
+   "noel",
+   "cadeaux",
+   "femme",
+   "sourire",
+   "decembre",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "VwrjICgx8qQ",
+  "fichier": "banque/photos/VwrjICgx8qQ.jpg",
+  "photographe": "Anton Kotlovskii",
+  "username": "asbey",
+  "theme": "Humour",
+  "description": "femme en capuche assise la nuit avec des sacs de courses, débordée",
+  "tags": [
+   "shopping",
+   "sacs",
+   "nuit",
+   "femme",
+   "debordee",
+   "noel"
+  ],
+  "largeur": 1620,
+  "hauteur": 2642,
+  "utilisations": [
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "Iwt5UWEpcNQ",
+  "fichier": "banque/photos/Iwt5UWEpcNQ.jpg",
+  "photographe": "morefun_boy",
+  "username": "equeen",
+  "theme": "Humour",
+  "description": "femme assise près du sapin, au téléphone, main sur le visage",
+  "tags": [
+   "noel",
+   "femme",
+   "telephone",
+   "sapin",
+   "panique",
+   "stress"
+  ],
+  "largeur": 1620,
+  "hauteur": 2427,
+  "utilisations": [
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "m09q7jtiLCA",
+  "fichier": "banque/photos/m09q7jtiLCA.jpg",
+  "photographe": "Jim Luo",
+  "username": "jimluo",
+  "theme": "Humour",
+  "description": "femme vue d'en haut qui marche sous des guirlandes lumineuses avec des sacs",
+  "tags": [
+   "noel",
+   "shopping",
+   "guirlandes",
+   "femme",
+   "sacs",
+   "courses"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v78",
+    "publication": "2026-12-17"
    }
   ]
  }
