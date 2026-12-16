@@ -55,8 +55,11 @@ Regles :
 - 17/12 05:00 : Histoire Vraie v76 « Le casse du siecle rate a cause d'un sandwich » (Kling, isAiGenerated) (post cda3690c, publication f474c4b7-d2ab-4356-b03e-13f17d934146) - PROGRAMME (15/12)
 - 18/12 05:00 : L'histoire de Liam, episode 5 v74 « Nadia » (Kling, isAiGenerated) (post a220ce62, publication 98133202-02b0-4f31-9ee6-beef4077ddab) - PROGRAMME (15/12, creneau reserve, apres la sortie Instagram du jeudi 17/12 05:55)
 
+- 17/12 11:00 : Biblique v77 « Tu as arrete de prier pour ca. » Habacuc 2:3 (post 1e7158fa, publication ff65fd5f-1a8c-4a35-933e-544ab2a5b325) - PROGRAMME (16/12)
+- 18/12 11:00 : Humour v78 « Moi le 1er decembre vs moi le 17 » (post 51e6bc12, publication 8b4bc619-b9b8-4e6f-9023-f9c949f7b52a) - PROGRAMME (16/12, apres la sortie Instagram du 17/12 16:00)
+
 ## Creneaux reserves / prochain creneau libre
 - 20/12 19:00 : reserve France ; 21/12 13:00 : reserve USA ; 22/12 05:00 : reserve Liam ep. 6 (sortie Instagram lundi 21/12 05:55) ; 25/12 05:00 : reserve Liam ep. 7.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 17/12 11:00, puis 18/12 11:00, 19/12 05:00, 19/12 11:00, 20/12 05:00, 20/12 11:00, ... dans l'ordre de production.
-- Retard TikTok : aucun (chaque video produite a son creneau ; v76 sort sur TikTok 19 h apres Instagram).
+- PROCHAIN CRENEAU LIBRE : 19/12 05:00, puis 19/12 11:00, 20/12 05:00, 20/12 11:00, 21/12 05:00, ... dans l'ordre de production.
+- Retard TikTok : aucun (v78 sort sur TikTok 19 h apres Instagram).

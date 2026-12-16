@@ -68,8 +68,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 15/12 14:47 (tache de production, DECISION 15/12) : 2 envois TheOne programmes (quota du 15/12 : 2 sur 3 ; seuls creneaux libres : 16/12 09:00 et le creneau special Liam jeudi 05:55, 15/12 17:00 et 16/12 03:00 deja pris) : v74 Liam ep5 TheOne 17/12 05:55 (0mjn5b0gHpw ; [fr] OK 15/12), v75 Matthieu 11:28 TheOne 16/12 09:00 (8zXWpF8_y0Q ; [fr] OK 15/12). Prives jusqu'a l'heure. v76 Histoire Vraie en attente (prochain creneau : 16/12 17:00).
 
+- 16/12 15:10 (tache de production) : 2 envois TheOne programmes (quota du 16/12 : 2 sur 3 ; jeudi 03:00 non utilise : moins de 3 h avant Liam 05:55) : v76 Histoire Vraie casse d'Anvers TheOne 16/12 17:00 (publication 2810786a ; [fr] OK 15/12), v77 Habacuc 2:3 TheOne 17/12 09:00 (publication d327ef6c ; [fr] OK 16/12). Prives jusqu'a l'heure. v78 en attente (prochain creneau : 17/12 17:00).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v76 Histoire Vraie casse d'Anvers (post cda3690c-2028-4abb-b20b-b8a7da8927c2, publication TheOne 2810786a-6712-4cde-9345-a58f3a1a7483 ; [fr] OK 15/12 ; Kling : mention IA dans la description) -> creneau 16/12 17:00
+- v78 Humour « Moi le 1er decembre vs moi le 17 » (post 51e6bc12-80f4-4bf0-8c6b-7734b2964eaa, publication TheOne e1f99d21-d738-4f51-9d09-688b40e6ec27 ; [fr] OK 16/12) -> creneau 17/12 17:00
 
 ## File A : retard TheOne
 (vide)
@@ -81,4 +83,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°33 : v75 Biblique Matthieu 11:28 (post 4cd65f72, publication Ayle&Co dd936929-ce19-4379-9b11-075ec1a1aeb0 ; [fr] OK 15/12)
 - n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
 - n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
+- n°36 : v77 Biblique Habacuc 2:3 (post 1e7158fa, publication Ayle&Co 8b6b1cc1-3561-4a5a-8928-c2b8529d143e ; [fr] OK 16/12)
+- n°37 : v78 Humour 1er vs 17 decembre (post 51e6bc12, publication Ayle&Co 78a8c49d-437e-4afc-a0e6-0a3db5f4fde7 ; [fr] OK 16/12) - apres sa sortie TheOne
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
