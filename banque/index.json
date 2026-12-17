@@ -218,6 +218,10 @@
    {
     "video": "v61",
     "publication": "2026-12-01"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -670,6 +674,10 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -744,6 +752,10 @@
    {
     "video": "v63",
     "publication": "2026-12-03"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -798,6 +810,10 @@
    {
     "video": "v62",
     "publication": "2026-12-02"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1146,6 +1162,10 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1174,6 +1194,10 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1324,6 +1348,10 @@
    {
     "video": "v61",
     "publication": "2026-12-01"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1400,6 +1428,10 @@
    {
     "video": "v21",
     "publication": "2026-11-17"
+   },
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1427,6 +1459,10 @@
    {
     "video": "v61",
     "publication": "2026-12-01"
+   },
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -1454,6 +1490,10 @@
    {
     "video": "v63",
     "publication": "2026-12-03"
+   },
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -2056,6 +2096,10 @@
    {
     "video": "v25",
     "publication": "2026-11-18"
+   },
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -2083,6 +2127,10 @@
    {
     "video": "v62",
     "publication": "2026-12-02"
+   },
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -2776,6 +2824,10 @@
    {
     "video": "v30",
     "publication": "2026-11-20"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -3062,6 +3114,10 @@
    {
     "video": "v32",
     "publication": "2026-11-20"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -6914,6 +6970,10 @@
    {
     "video": "v77",
     "publication": "2026-12-17"
+   },
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  },
@@ -7058,6 +7118,126 @@
    {
     "video": "v78",
     "publication": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "1dnMXxhJT_g",
+  "fichier": "banque/photos/1dnMXxhJT_g.jpg",
+  "photographe": "Greg Rosenke",
+  "username": "greg_rosenke",
+  "theme": "Biblique",
+  "description": "porte ouverte dans une pièce sombre, lumière qui entre",
+  "tags": [
+   "porte",
+   "lumière",
+   "ouverture",
+   "espoir",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "LbOcWHNOefg",
+  "fichier": "banque/photos/LbOcWHNOefg.jpg",
+  "photographe": "MAK",
+  "username": "mak_jp",
+  "theme": "Motivation",
+  "description": "soleil à travers les arbres sur un mur de pierre, Japon",
+  "tags": [
+   "japon",
+   "pierre",
+   "soleil",
+   "forêt",
+   "lumière",
+   "chemin"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "WGMIlXUyQdc",
+  "fichier": "banque/photos/WGMIlXUyQdc.jpg",
+  "photographe": "Ray Wyman Jr",
+  "username": "heavypen",
+  "theme": "Motivation",
+  "description": "jardin sec japonais, sable ratissé et rochers (bonne couverture)",
+  "tags": [
+   "japon",
+   "jardin",
+   "zen",
+   "sable",
+   "pierre",
+   "calme",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "ry1-MfaoQzo",
+  "fichier": "banque/photos/ry1-MfaoQzo.jpg",
+  "photographe": "PJH",
+  "username": "dokae",
+  "theme": "Motivation",
+  "description": "bassin de pierre japonais avec tuyau de bambou, verdure",
+  "tags": [
+   "japon",
+   "eau",
+   "bambou",
+   "goutte",
+   "jardin",
+   "patience"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v80",
+    "publication": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "7ZQCHfDEGxE",
+  "fichier": "banque/photos/7ZQCHfDEGxE.jpg",
+  "photographe": "Matthew McLennan",
+  "username": "matthewmclennan",
+  "theme": "Biblique",
+  "description": "homme au chapeau qui regarde par une fenêtre rustique, pénombre",
+  "tags": [
+   "fenêtre",
+   "homme",
+   "pensif",
+   "manque",
+   "attente",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v79",
+    "publication": "2026-12-18"
    }
   ]
  }
