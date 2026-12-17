@@ -377,3 +377,8 @@ Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche e
 - ElevenLabs : 27 734 credits restants au 15/12 16:30 (cout mesure ~0,5 credit/caractere : ep. 5 721, Biblique 175, Histoire Vraie 62 s 526).
 - YouTube : la tache de 14:47 n'a eu que 2 creneaux libres (16/12 09:00 et le creneau special Liam) ; la 3e video (v76) attend le 16/12 17:00 en tete de « A envoyer ».
 - Le modele ASR sherpa-onnx n'est plus present dans une session neuve : le telecharger dans /home/claude/asr (pas dans le depot) avant asr_segments.py / check_langue.py, et pip install sherpa-onnx soundfile.
+
+## NOTES DU 17/12 (tache de production)
+- Rubrique concepts japonais lancee : v80 kaizen (vendredi 18/12 16:00). Prochain : wabi-sabi le vendredi 25/12 (verifier la definition dans 2 sources).
+- ElevenLabs : 26 980 credits restants au 17/12 15:20 (v79 259, v80 148). Remise a zero ~14/01.
+- File B Ayle&Co : 10 videos en attente (n°30 a 39) ; elle ne se vide pas tant que TheOne prend les 3 envois quotidiens (2 a 3 nouvelles videos par jour).

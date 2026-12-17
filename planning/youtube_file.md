@@ -70,8 +70,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 16/12 15:10 (tache de production) : 2 envois TheOne programmes (quota du 16/12 : 2 sur 3 ; jeudi 03:00 non utilise : moins de 3 h avant Liam 05:55) : v76 Histoire Vraie casse d'Anvers TheOne 16/12 17:00 (publication 2810786a ; [fr] OK 15/12), v77 Habacuc 2:3 TheOne 17/12 09:00 (publication d327ef6c ; [fr] OK 16/12). Statut vidIQ « submitted » (0 tentative) a 15:15, id YouTube pas encore connu : verifier au prochain run (vidiq_social_post_status), ne pas renvoyer. v78 en attente (prochain creneau : 17/12 17:00).
 
+- 17/12 15:20 (tache de production) : 3 envois TheOne programmes (quota du 17/12 utilise) : v78 Humour 1er vs 17 decembre 17/12 17:00 (veKwyN9ToVQ ; [fr] OK 16/12), v79 Psaume 103:2 18/12 03:00 (publication 2d908302 ; [fr] OK 17/12), v80 Kaizen 18/12 09:00 (publication 1995a39c ; [fr] OK 17/12). Statuts verifies : v76 TheOne = JgZVK3qOO00, v77 TheOne = j5vflatrDqs (envois du 16/12 confirmes).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v78 Humour « Moi le 1er decembre vs moi le 17 » (post 51e6bc12-80f4-4bf0-8c6b-7734b2964eaa, publication TheOne e1f99d21-d738-4f51-9d09-688b40e6ec27 ; [fr] OK 16/12) -> creneau 17/12 17:00
+(vide)
 
 ## File A : retard TheOne
 (vide)
@@ -85,4 +87,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
 - n°36 : v77 Biblique Habacuc 2:3 (post 1e7158fa, publication Ayle&Co 8b6b1cc1-3561-4a5a-8928-c2b8529d143e ; [fr] OK 16/12)
 - n°37 : v78 Humour 1er vs 17 decembre (post 51e6bc12, publication Ayle&Co 78a8c49d-437e-4afc-a0e6-0a3db5f4fde7 ; [fr] OK 16/12) - apres sa sortie TheOne
+- n°38 : v79 Biblique Psaume 103:2 (post 9e78d442, publication Ayle&Co c8ad6253-d2e0-4c11-b483-a7408f552457 ; [fr] OK 17/12)
+- n°39 : v80 Kaizen (post a9bcbf65, publication Ayle&Co 12f551d8-89de-4d6c-ab12-28fd04af5fab ; [fr] OK 17/12)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

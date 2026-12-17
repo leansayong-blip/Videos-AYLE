@@ -58,8 +58,12 @@ Regles :
 - 17/12 11:00 : Biblique v77 « Tu as arrete de prier pour ca. » Habacuc 2:3 (post 1e7158fa, publication ff65fd5f-1a8c-4a35-933e-544ab2a5b325) - PROGRAMME (16/12)
 - 18/12 11:00 : Humour v78 « Moi le 1er decembre vs moi le 17 » (post 51e6bc12, publication 8b4bc619-b9b8-4e6f-9023-f9c949f7b52a) - PROGRAMME (16/12, apres la sortie Instagram du 17/12 16:00)
 
+- 19/12 05:00 : Biblique v79 « Tu comptes ce qui te manque. » Psaume 103:2 (post 9e78d442, publication 456aa9a9-5bfa-456e-975d-58272e88f8d8) - PROGRAMME (17/12)
+- 19/12 11:00 : Concept japonais v80 « Kaizen » (post a9bcbf65, publication 4123ff0c-7814-41c3-9f01-238be05cad79) - PROGRAMME (17/12)
+- Note 17/12 : v77 (17/12 11:00) en statut vidIQ « reconciliationRequired » (TikTok encore en traitement) : verifier sur le compte, ne pas republier.
+
 ## Creneaux reserves / prochain creneau libre
 - 20/12 19:00 : reserve France ; 21/12 13:00 : reserve USA ; 22/12 05:00 : reserve Liam ep. 6 (sortie Instagram lundi 21/12 05:55) ; 25/12 05:00 : reserve Liam ep. 7.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 19/12 05:00, puis 19/12 11:00, 20/12 05:00, 20/12 11:00, 21/12 05:00, ... dans l'ordre de production.
-- Retard TikTok : aucun (v78 sort sur TikTok 19 h apres Instagram).
+- PROCHAIN CRENEAU LIBRE : 20/12 05:00, puis 20/12 11:00, 21/12 05:00, 22/12 11:00, 23/12 05:00, ... dans l'ordre de production (21/12 13:00, 22/12 05:00 et 25/12 05:00 reserves).
+- Retard TikTok : ~1 jour (v79 et v80 sortent sur TikTok le 19/12, Instagram le 18/12).
