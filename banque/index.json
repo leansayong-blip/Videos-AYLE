@@ -569,6 +569,10 @@
    {
     "video": "v16",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -2960,6 +2964,10 @@
    {
     "video": "v65",
     "publication": "2026-12-05"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -4113,6 +4121,10 @@
    {
     "video": "v51",
     "publication": "2026-11-24"
+   },
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -4264,6 +4276,10 @@
    {
     "video": "v76",
     "publication": "2026-12-16"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -5121,6 +5137,10 @@
    {
     "video": "v57",
     "publication": "2026-11-29"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -5143,6 +5163,10 @@
    {
     "video": "v57",
     "publication": "2026-11-29"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -5556,6 +5580,10 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   },
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -5580,6 +5608,10 @@
    {
     "video": "v64",
     "publication": "2026-12-04"
+   },
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -5628,6 +5660,10 @@
    {
     "video": "v65",
     "publication": "2026-12-05"
+   },
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -6226,7 +6262,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
  },
  {
   "id": "64sfnAN2AwQ",
@@ -6267,7 +6308,12 @@
   ],
   "largeur": 1620,
   "hauteur": 2430,
-  "utilisations": []
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
  },
  {
   "id": "YKW0JjP7rlU",
@@ -6833,6 +6879,10 @@
    {
     "video": "v76",
     "publication": "2026-12-16"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -6854,6 +6904,10 @@
    {
     "video": "v76",
     "publication": "2026-12-16"
+   },
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  },
@@ -7238,6 +7292,672 @@
    {
     "video": "v79",
     "publication": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "6tPSZKxP2NE",
+  "fichier": "banque/photos/6tPSZKxP2NE.jpg",
+  "photographe": "Vincent Desmares",
+  "username": "vincent_desmares",
+  "theme": "Biblique",
+  "description": "table de fête dressée, bougie rouge et verres (bonne couverture)",
+  "tags": [
+   "table",
+   "noël",
+   "fête",
+   "bougie",
+   "famille",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "EyNpmCptF8o",
+  "fichier": "banque/photos/EyNpmCptF8o.jpg",
+  "photographe": "Merrilee Schultz",
+  "username": "schultzmerr",
+  "theme": "Biblique",
+  "description": "allumette enflammée sur fond noir",
+  "tags": [
+   "allumette",
+   "feu",
+   "flamme",
+   "colère"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "sNtGFk_hH2w",
+  "fichier": "banque/photos/sNtGFk_hH2w.jpg",
+  "photographe": "Laura Nyhuis",
+  "username": "lauraintacoma",
+  "theme": "Biblique",
+  "description": "bougies blanches et couronne de sapin dans la pénombre",
+  "tags": [
+   "bougie",
+   "noël",
+   "avent",
+   "paix",
+   "table"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "wTcHIBN5eUM",
+  "fichier": "banque/photos/wTcHIBN5eUM.jpg",
+  "photographe": "Elia Mazzaro",
+  "username": "bijeiti",
+  "theme": "Biblique",
+  "description": "allumette qui s'embrase, fumée bleue",
+  "tags": [
+   "allumette",
+   "feu",
+   "fumée",
+   "colère"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "dyaWQ3HFImw",
+  "fichier": "banque/photos/dyaWQ3HFImw.jpg",
+  "photographe": "Dorien Monnens",
+  "username": "dorienmonnens",
+  "theme": "Biblique",
+  "description": "table de repas de fête, bougie et assiettes",
+  "tags": [
+   "table",
+   "repas",
+   "noël",
+   "famille",
+   "bougie"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "fNdyMbius3M",
+  "fichier": "banque/photos/fNdyMbius3M.jpg",
+  "photographe": "Aman Upadhyay",
+  "username": "iaman_upadhyay",
+  "theme": "Biblique",
+  "description": "pièce sombre et vide, porte vitrée lumineuse au fond",
+  "tags": [
+   "porte",
+   "vide",
+   "solitude",
+   "lumière",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "IeR5oGeSdFg",
+  "fichier": "banque/photos/IeR5oGeSdFg.jpg",
+  "photographe": "Eugene Golovesov",
+  "username": "eugene_golovesov",
+  "theme": "Biblique",
+  "description": "papier froissé noir et blanc",
+  "tags": [
+   "papier",
+   "froissé",
+   "lettre",
+   "texture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v81",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "UDEEh14XcWo",
+  "fichier": "banque/photos/UDEEh14XcWo.jpg",
+  "photographe": "Harryasp_",
+  "username": "harryasp_",
+  "theme": "Histoire Vraie",
+  "description": "tour Eiffel vue d'en bas, noir et blanc, ciel nuageux (bonne couverture)",
+  "tags": [
+   "tour eiffel",
+   "paris",
+   "fer",
+   "noir et blanc",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "dZOYdWtko-Q",
+  "fichier": "banque/photos/dZOYdWtko-Q.jpg",
+  "photographe": "Jorge Gascón",
+  "username": "jorgegascon",
+  "theme": "Histoire Vraie",
+  "description": "tour Eiffel en contre-plongée, noir et blanc, ciel d'orage",
+  "tags": [
+   "tour eiffel",
+   "paris",
+   "fer",
+   "noir et blanc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "Gp-g69K-pgs",
+  "fichier": "banque/photos/Gp-g69K-pgs.jpg",
+  "photographe": "Brian Lundquist",
+  "username": "bwl667",
+  "theme": "Histoire Vraie",
+  "description": "silhouette de profil avec chapeau sur fond blanc",
+  "tags": [
+   "silhouette",
+   "chapeau",
+   "profil",
+   "noir et blanc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "8V8qCIIo554",
+  "fichier": "banque/photos/8V8qCIIo554.jpg",
+  "photographe": "Sarah Neighbour",
+  "username": "neighbourlystudio",
+  "theme": "Histoire Vraie",
+  "description": "structure de la tour Eiffel de près, noir et blanc",
+  "tags": [
+   "tour eiffel",
+   "fer",
+   "structure",
+   "paris"
+  ],
+  "largeur": 1620,
+  "hauteur": 2159,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "na3_1bDb_U8",
+  "fichier": "banque/photos/na3_1bDb_U8.jpg",
+  "photographe": "Fiona Murray-deGraaff",
+  "username": "fionamurrayphoto",
+  "theme": "Histoire Vraie",
+  "description": "vieilles lettres manuscrites empilées",
+  "tags": [
+   "lettre",
+   "papier",
+   "ancien",
+   "manuscrit"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "JcIhFttQJHw",
+  "fichier": "banque/photos/JcIhFttQJHw.jpg",
+  "photographe": "Josiah Farrow",
+  "username": "josiahfarrow",
+  "theme": "Histoire Vraie",
+  "description": "tas de ferraille rouillée sous un ciel gris",
+  "tags": [
+   "ferraille",
+   "rouille",
+   "métal",
+   "casse"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "OMT5AmHUu_M",
+  "fichier": "banque/photos/OMT5AmHUu_M.jpg",
+  "photographe": "Doon _MUC",
+  "username": "doon_muc",
+  "theme": "Histoire Vraie",
+  "description": "hall d'hôtel sombre avec lustre",
+  "tags": [
+   "hôtel",
+   "lustre",
+   "luxe",
+   "palace"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "hkmFpLzlsrQ",
+  "fichier": "banque/photos/hkmFpLzlsrQ.jpg",
+  "photographe": "mahdi rezaei",
+  "username": "mahdirezaei",
+  "theme": "Histoire Vraie",
+  "description": "homme en costume et chapeau, visage dans l'ombre",
+  "tags": [
+   "homme",
+   "chapeau",
+   "costume",
+   "mystère",
+   "escroc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2268,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "vAOMId7FCgA",
+  "fichier": "banque/photos/vAOMId7FCgA.jpg",
+  "photographe": "Mohammad Jakir",
+  "username": "jonabjakir",
+  "theme": "Histoire Vraie",
+  "description": "tour Eiffel entière, noir et blanc, ciel clair",
+  "tags": [
+   "tour eiffel",
+   "paris",
+   "noir et blanc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2084,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "aIE9IPCBQWI",
+  "fichier": "banque/photos/aIE9IPCBQWI.jpg",
+  "photographe": "Tanya Trukyr",
+  "username": "tanyatrukyr",
+  "theme": "Histoire Vraie",
+  "description": "ombre d'un homme à chapeau sur le sable",
+  "tags": [
+   "ombre",
+   "chapeau",
+   "silhouette",
+   "mystère"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "pozX3oDOD1g",
+  "fichier": "banque/photos/pozX3oDOD1g.jpg",
+  "photographe": "Craig  Whitehead",
+  "username": "sixstreetunder",
+  "theme": "Histoire Vraie",
+  "description": "homme à chapeau de dos dans une rue de nuit",
+  "tags": [
+   "homme",
+   "chapeau",
+   "nuit",
+   "rue",
+   "fuite"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "g3bA1nq9d38",
+  "fichier": "banque/photos/g3bA1nq9d38.jpg",
+  "photographe": "5010",
+  "username": "isoten",
+  "theme": "Histoire Vraie",
+  "description": "couloir art déco sombre et vide",
+  "tags": [
+   "couloir",
+   "vide",
+   "art déco",
+   "hôtel",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2434,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "t3EsOtf0QVc",
+  "fichier": "banque/photos/t3EsOtf0QVc.jpg",
+  "photographe": "ian dooley",
+  "username": "sadswim",
+  "theme": "Histoire Vraie",
+  "description": "silhouette accroupie tête baissée à contre-jour",
+  "tags": [
+   "silhouette",
+   "honte",
+   "tristesse",
+   "contre-jour"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "x6Y29nMZP-o",
+  "fichier": "banque/photos/x6Y29nMZP-o.jpg",
+  "photographe": "Wilhelm Gunkel",
+  "username": "wilhelmgunkel",
+  "theme": "Histoire Vraie",
+  "description": "vieux téléphone mural noir à cadran",
+  "tags": [
+   "téléphone",
+   "ancien",
+   "police",
+   "appel"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "xGjV-KjE_KM",
+  "fichier": "banque/photos/xGjV-KjE_KM.jpg",
+  "photographe": "Sebastian Schuster",
+  "username": "sschusterphotoart",
+  "theme": "Histoire Vraie",
+  "description": "paquebot à quai, chaîne d'ancre, noir et blanc",
+  "tags": [
+   "bateau",
+   "paquebot",
+   "port",
+   "voyage",
+   "amérique"
+  ],
+  "largeur": 1620,
+  "hauteur": 2161,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "TmKtoU95u5o",
+  "fichier": "banque/photos/TmKtoU95u5o.jpg",
+  "photographe": "Alissa Schilling",
+  "username": "alissaschh",
+  "theme": "Histoire Vraie",
+  "description": "immeuble ancien de New York avec escaliers de secours, noir et blanc",
+  "tags": [
+   "new york",
+   "immeuble",
+   "noir et blanc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "6T51QbJ_gGc",
+  "fichier": "banque/photos/6T51QbJ_gGc.jpg",
+  "photographe": "Zachary Kadolph",
+  "username": "zacharykadolph",
+  "theme": "Histoire Vraie",
+  "description": "billets d'un dollar froissés, noir et blanc",
+  "tags": [
+   "dollar",
+   "argent",
+   "billets",
+   "fausse monnaie"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "zp4a7kBpyaI",
+  "fichier": "banque/photos/zp4a7kBpyaI.jpg",
+  "photographe": "Collin Ross",
+  "username": "collinmarkross",
+  "theme": "Histoire Vraie",
+  "description": "fenêtres et escalier de secours sur mur de briques, noir et blanc",
+  "tags": [
+   "fenêtre",
+   "new york",
+   "escalier",
+   "évasion"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "d4NeM_JycQc",
+  "fichier": "banque/photos/d4NeM_JycQc.jpg",
+  "photographe": "Bridget Badore",
+  "username": "bridgetbadore",
+  "theme": "Histoire Vraie",
+  "description": "façade de briques et escalier de secours, noir et blanc",
+  "tags": [
+   "new york",
+   "immeuble",
+   "escalier"
+  ],
+  "largeur": 1620,
+  "hauteur": 2025,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "KN9J6fHE5Pg",
+  "fichier": "banque/photos/KN9J6fHE5Pg.jpg",
+  "photographe": "Nick Sarvari",
+  "username": "nicksarvari",
+  "theme": "Histoire Vraie",
+  "description": "île d'Alcatraz vue de la baie",
+  "tags": [
+   "alcatraz",
+   "île",
+   "prison",
+   "mer"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "dAvT0Zak7ag",
+  "fichier": "banque/photos/dAvT0Zak7ag.jpg",
+  "photographe": "Emily-Jo Sutcliffe",
+  "username": "emilyjox",
+  "theme": "Histoire Vraie",
+  "description": "grand couloir de cellules d'Alcatraz",
+  "tags": [
+   "alcatraz",
+   "prison",
+   "cellules",
+   "couloir"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "smXo5DGHXNc",
+  "fichier": "banque/photos/smXo5DGHXNc.jpg",
+  "photographe": "Oxana Melis",
+  "username": "oksdesign",
+  "theme": "Histoire Vraie",
+  "description": "cellule d'Alcatraz derrière les barreaux",
+  "tags": [
+   "alcatraz",
+   "prison",
+   "cellule",
+   "barreaux"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "id": "GvbR5MHokAE",
+  "fichier": "banque/photos/GvbR5MHokAE.jpg",
+  "photographe": "Matthew Jackson",
+  "username": "levijackson",
+  "theme": "Histoire Vraie",
+  "description": "tour Eiffel en contre-plongée très contrastée, noir et blanc",
+  "tags": [
+   "tour eiffel",
+   "paris",
+   "noir et blanc"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v82",
+    "publication": "2026-12-19"
    }
   ]
  }
