@@ -62,8 +62,12 @@ Regles :
 - 19/12 11:00 : Concept japonais v80 « Kaizen » (post a9bcbf65, publication 4123ff0c-7814-41c3-9f01-238be05cad79) - PROGRAMME (17/12)
 - Note 17/12 : v77 (17/12 11:00) en statut vidIQ « reconciliationRequired » (TikTok encore en traitement) : verifier sur le compte, ne pas republier.
 
+- 20/12 05:00 : Biblique v81 « Repas de famille : ta replique est deja prete. » Proverbes 15:1 (post 6c757431, publication 98df3903-337c-4d12-8cea-98e18d4bc073) - PROGRAMME (18/12)
+- 20/12 11:00 : Histoire Vraie v82 « Il a vendu la tour Eiffel » (post 7e8404e2, publication 2ae0218f-0b1e-4b80-aed7-46497c0821a4) - PROGRAMME (18/12)
+- Note 18/12 : v77 Habacuc (17/12 11:00) en ECHEC definitif chez vidIQ (« TikTok never published the video », 5 tentatives) : jamais sortie, NON reprogrammee, decision de Leans attendue. v74 Liam ep5 (18/12 05:00) et v78 Humour (18/12 11:00) en « reconciliationRequired » : verifier sur le compte, ne pas republier.
+
 ## Creneaux reserves / prochain creneau libre
 - 20/12 19:00 : reserve France ; 21/12 13:00 : reserve USA ; 22/12 05:00 : reserve Liam ep. 6 (sortie Instagram lundi 21/12 05:55) ; 25/12 05:00 : reserve Liam ep. 7.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 20/12 05:00, puis 20/12 11:00, 21/12 05:00, 22/12 11:00, 23/12 05:00, ... dans l'ordre de production (21/12 13:00, 22/12 05:00 et 25/12 05:00 reserves).
-- Retard TikTok : ~1 jour (v79 et v80 sortent sur TikTok le 19/12, Instagram le 18/12).
+- PROCHAIN CRENEAU LIBRE : 21/12 05:00, puis 22/12 11:00, 23/12 05:00, ... dans l'ordre de production (21/12 13:00, 22/12 05:00 et 25/12 05:00 reserves).
+- Retard TikTok : ~1 jour (v81 et v82 : Instagram le 19/12, TikTok le 20/12).

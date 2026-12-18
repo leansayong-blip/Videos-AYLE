@@ -72,6 +72,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 17/12 15:20 (tache de production) : 3 envois TheOne programmes (quota du 17/12 utilise) : v78 Humour 1er vs 17 decembre 17/12 17:00 (veKwyN9ToVQ ; [fr] OK 16/12), v79 Psaume 103:2 18/12 03:00 (publication 2d908302 ; [fr] OK 17/12), v80 Kaizen 18/12 09:00 (publication 1995a39c ; [fr] OK 17/12). Statuts verifies : v76 TheOne = JgZVK3qOO00, v77 TheOne = j5vflatrDqs (envois du 16/12 confirmes).
 
+- 18/12 17:50 (tache de production, coupee a 15:01 par la limite d'utilisation puis reprise a 17:22) : 2 envois TheOne programmes (quota du 18/12 : 2 sur 3 ; creneau 17:00 deja passe a la reprise, aucun autre creneau libre) : v81 Proverbes 15:1 19/12 03:00 (Pyzrfrr4jmc ; [fr] OK 18/12), v82 Histoire Vraie tour Eiffel 19/12 09:00 (publication 9478ad02 ; [fr] OK 18/12). Statuts verifies : v79 TheOne = kQgD9b1Oq6E, v80 TheOne = fF68UgQ4jaw.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 (vide)
 
@@ -89,4 +91,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°37 : v78 Humour 1er vs 17 decembre (post 51e6bc12, publication Ayle&Co 78a8c49d-437e-4afc-a0e6-0a3db5f4fde7 ; [fr] OK 16/12) - apres sa sortie TheOne
 - n°38 : v79 Biblique Psaume 103:2 (post 9e78d442, publication Ayle&Co c8ad6253-d2e0-4c11-b483-a7408f552457 ; [fr] OK 17/12)
 - n°39 : v80 Kaizen (post a9bcbf65, publication Ayle&Co 12f551d8-89de-4d6c-ab12-28fd04af5fab ; [fr] OK 17/12)
+- n°40 : v81 Biblique Proverbes 15:1 (post 6c757431, publication Ayle&Co 4feb9586-f0da-4819-b632-fde9295da08f ; [fr] OK 18/12)
+- n°41 : v82 Histoire Vraie tour Eiffel (post 7e8404e2, publication Ayle&Co ee438423-d669-412f-8a21-b5f27fccebc5 ; [fr] OK 18/12)
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

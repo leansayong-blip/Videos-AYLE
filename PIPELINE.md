@@ -382,3 +382,10 @@ Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche e
 - Rubrique concepts japonais lancee : v80 kaizen (vendredi 18/12 16:00). Prochain : wabi-sabi le vendredi 25/12 (verifier la definition dans 2 sources).
 - ElevenLabs : 26 980 credits restants au 17/12 15:20 (v79 259, v80 148). Remise a zero ~14/01.
 - File B Ayle&Co : 10 videos en attente (n°30 a 39) ; elle ne se vide pas tant que TheOne prend les 3 envois quotidiens (2 a 3 nouvelles videos par jour).
+
+## NOTES DU 18/12 (tache de production)
+- Tache coupee a 15:01 (limite d'utilisation hebdomadaire), reprise a 17:22 : voix et photos deja payees recuperees dans /home/claude/work ; seul le creneau YouTube 17:00 a ete perdu.
+- vidIQ : « scheduledFor » d'une destination YouTube s'affiche null dans draft_get et apres la modification d'une autre destination. Par securite, refaire un draft_update YouTube avec publishAt juste avant de publier, et publier la revision renvoyee.
+- generic_build : un grain « noise=alls=7 » produit un fichier de ~80 Mo pour 78 s. Reencoder (crf 25, maxrate 4500k -> 44 Mo) avant de pousser (limite GitHub 100 Mo).
+- Versets utilises en plus (regle des 60 jours) : Esaie 43:18-19 (07/12), Galates 6:9 (15/12), Matthieu 11:28 (16/12), Habacuc 2:3 (17/12), Luc 8:17 (Liam ep5, 17/12), Psaume 103:2 (18/12), Proverbes 15:1 (19/12).
+- Credits au 18/12 : ElevenLabs 26 066 ; Kling 76 (reserves a Liam ep. 6, produit le samedi 19/12).
