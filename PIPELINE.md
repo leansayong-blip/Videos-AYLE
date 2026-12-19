@@ -389,3 +389,11 @@ Le personnage Ejay Baptiste (ex-Elias) se prononce « i-djé ». Texte affiche e
 - generic_build : un grain « noise=alls=7 » produit un fichier de ~80 Mo pour 78 s. Reencoder (crf 25, maxrate 4500k -> 44 Mo) avant de pousser (limite GitHub 100 Mo).
 - Versets utilises en plus (regle des 60 jours) : Esaie 43:18-19 (07/12), Galates 6:9 (15/12), Matthieu 11:28 (16/12), Habacuc 2:3 (17/12), Luc 8:17 (Liam ep5, 17/12), Psaume 103:2 (18/12), Proverbes 15:1 (19/12).
 - Credits au 18/12 : ElevenLabs 26 066 ; Kling 76 (reserves a Liam ep. 6, produit le samedi 19/12).
+
+## NOTES DU 19/12 (tache de production)
+- generic_build.py : le rendu se fait maintenant en 2 temps (base xfade sans texte, puis textes et logo par tranches de 15 s). L'ancien rendu en une passe etait tue par manque de memoire a 70 s (30 scenes + 55 textes). Une video de 85 s prend ~4 min. Rien a changer dans les cfg. Pour les guillemets, coller avec « ~ » (« «~texte~» ») pour eviter un guillemet seul a la ligne.
+- Photos : verifier aussi les PELUCHES, jouets et emballages (personnages et marques proteges).
+- Kling : 26 credits au 19/12 (renouvellement le 20/12 : verifier le solde avant l'Histoire Vraie du mercredi 23/12). Ne pas faire poser un objet « au premier plan » par un personnage vu au fond : le modele ajoute une 3e main.
+- TikTok : echecs definitifs le 17/12 11:00, 18/12 05:00 et 18/12 11:00 (v77, v74, v78). A chaque run, verifier les statuts « failed » ; un episode de Liam en echec est reprogramme avant l'episode suivant.
+- Versets utilises en plus (regle des 60 jours) : Romains 13:12 (20/12), Matthieu 25:13 (Liam ep6, 21/12).
+- ElevenLabs : 24 032 credits restants au 19/12.

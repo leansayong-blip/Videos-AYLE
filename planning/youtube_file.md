@@ -74,8 +74,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 18/12 17:50 (tache de production, coupee a 15:01 par la limite d'utilisation puis reprise a 17:22) : 2 envois TheOne programmes (quota du 18/12 : 2 sur 3 ; creneau 17:00 deja passe a la reprise, aucun autre creneau libre) : v81 Proverbes 15:1 19/12 03:00 (Pyzrfrr4jmc ; [fr] OK 18/12), v82 Histoire Vraie tour Eiffel 19/12 09:00 (ABvBnvBcNXo ; [fr] OK 18/12). Statuts verifies : v79 TheOne = kQgD9b1Oq6E, v80 TheOne = fF68UgQ4jaw.
 
+- 19/12 16:00 (tache de production) : 3 envois TheOne programmes (quota du 19/12 utilise) : v83 Romains 13:12 20/12 03:00 (k1tojUc_L3A ; [fr] OK 19/12), v85 We The People Weekly France n°3 20/12 19:00 (TbGpuDvI2ro ; [fr] OK 19/12), v86 Liam ep6 21/12 05:55 (YE1iK1H49TI ; [fr] OK 19/12). Prives jusqu'a l'heure. Creneaux 19/12 17:00 et 20/12 09:00 laisses vides (quota garde pour France et Liam). Dimanche 20/12 : v84 a 17:00, USA lundi 13:00, Biblique du lundi 21/12 a 09:00.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-(vide)
+- v84 Storytime « Enlevez des jouets » (post 14d7c757-2381-4501-92ba-d66ebeb15ed3, publication TheOne c9d11fff-4e9d-4156-afbd-bc75fa32049d ; [fr] OK 19/12) : prochain creneau 20/12 17:00
 
 ## File A : retard TheOne
 (vide)
@@ -93,4 +95,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°39 : v80 Kaizen (post a9bcbf65, publication Ayle&Co 12f551d8-89de-4d6c-ab12-28fd04af5fab ; [fr] OK 17/12)
 - n°40 : v81 Biblique Proverbes 15:1 (post 6c757431, publication Ayle&Co 4feb9586-f0da-4819-b632-fde9295da08f ; [fr] OK 18/12)
 - n°41 : v82 Histoire Vraie tour Eiffel (post 7e8404e2, publication Ayle&Co ee438423-d669-412f-8a21-b5f27fccebc5 ; [fr] OK 18/12)
+- n°42 : v83 Biblique Romains 13:12 (post ea74c661, publication Ayle&Co d512505c-0cb3-4974-9e66-e79b430d5756 ; [fr] OK 19/12)
+- n°43 : v85 France n°3 (post 9ae39ce8, publication Ayle&Co 48dec53b-1cd8-4f76-bffe-6ec0325d1321 ; [fr] OK 19/12)
+- n°44 : v86 Liam ep6 (post 085213f1, publication Ayle&Co 394f6593-cbf7-4df0-b807-da545d66a789 ; [fr] OK 19/12)
+- n°45 : v84 Storytime « Enlevez des jouets » (post 14d7c757, publication Ayle&Co c0a6b19a-e7f4-469f-bfd2-453e6f43f2fd ; [fr] OK 19/12) - apres sa sortie TheOne
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

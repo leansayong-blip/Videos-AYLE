@@ -66,8 +66,15 @@ Regles :
 - 20/12 11:00 : Histoire Vraie v82 « Il a vendu la tour Eiffel » (post 7e8404e2, publication 2ae0218f-0b1e-4b80-aed7-46497c0821a4) - PROGRAMME (18/12)
 - Note 18/12 : v77 Habacuc (17/12 11:00) en ECHEC definitif chez vidIQ (« TikTok never published the video », 5 tentatives) : jamais sortie, NON reprogrammee, decision de Leans attendue. v74 Liam ep5 (18/12 05:00) et v78 Humour (18/12 11:00) en « reconciliationRequired » : verifier sur le compte, ne pas republier.
 
+- 20/12 19:00 : We The People Weekly France n°3 v85 « Budget 2027 » (post 9ae39ce8, publication a7b966ca-dd6c-44d4-a206-def0b5f42a75) - PROGRAMME (19/12, creneau reserve)
+- 21/12 05:00 : L'histoire de Liam, episode 5 v74 « Nadia » (Kling, isAiGenerated) (post a220ce62, publication 2d479f1e-80d2-415f-9895-c620499329d6) - REPROGRAMME (19/12) : le 18/12 05:00 est en ECHEC definitif (« the creator's profile has no post since the attempt »), donc jamais sortie ; placee avant l'ep. 6.
+- 22/12 05:00 : L'histoire de Liam, episode 6 v86 « Le bracelet » (Kling, isAiGenerated) (post 085213f1, publication acf45fe2-a3cc-4313-ad11-6c7bddcaa944) - PROGRAMME (19/12, creneau reserve)
+- 22/12 11:00 : Biblique v83 « Il fait nuit en toi ? » Romains 13:12 (post ea74c661, publication 9a564e05-4746-4db0-9190-c37254357d69) - PROGRAMME (19/12)
+- 23/12 05:00 : Storytime v84 « Enlevez des jouets » (post 14d7c757, publication 5ca447a4-6f89-438b-8671-06ab4bb680f6) - PROGRAMME (19/12)
+- Note 19/12 : v78 Humour (18/12 11:00) aussi en ECHEC definitif (meme raison). v77 Habacuc et v78 Humour : jamais sorties sur TikTok, NON reprogrammees, decision de Leans attendue (v78 est datee du 17 decembre : perimee). v79 et v80 (19/12) sont bien sorties : panne limitee aux 17 et 18/12.
+
 ## Creneaux reserves / prochain creneau libre
-- 20/12 19:00 : reserve France ; 21/12 13:00 : reserve USA ; 22/12 05:00 : reserve Liam ep. 6 (sortie Instagram lundi 21/12 05:55) ; 25/12 05:00 : reserve Liam ep. 7.
+- 21/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 21/12 05:00, puis 22/12 11:00, 23/12 05:00, ... dans l'ordre de production (21/12 13:00, 22/12 05:00 et 25/12 05:00 reserves).
-- Retard TikTok : ~1 jour (v81 et v82 : Instagram le 19/12, TikTok le 20/12).
+- PROCHAIN CRENEAU LIBRE : 23/12 11:00, puis 24/12 05:00, 24/12 11:00, 25/12 11:00, ... dans l'ordre de production.
+- Retard TikTok : ~2 a 3 jours (v83 : Instagram 20/12, TikTok 22/12 ; v84 : Instagram 20/12, TikTok 23/12).
