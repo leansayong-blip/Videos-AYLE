@@ -77,25 +77,35 @@ for k, (txt, a, b, kw) in enumerate(cfg.FINS): add(f"fin{k}", txt, V(a), END, **
 if MODE == "frames":
     pass
 
+# Rendu en 2 temps (19/12) : base xfade sans texte, puis textes + logo par tranches de 15 s (evite l'OOM au-dela de 75 s, ~4x plus rapide)
 inputs, fc = [], []
 for s in S: inputs += ["-i", f"{C}/{s[0]}.mp4"]
 acc, prev = durs[0], "[0:v]"
 for i in range(1, len(S)):
     tr, td = S[i][5], S[i][6]
     fc.append(f"{prev}[{i}:v]xfade=transition={tr}:duration={td}:offset={acc-td:.3f}[x{i}]"); prev = f"[x{i}]"; acc += durs[i]-td
-base = len(S)
-for j, (nm, a, b) in enumerate(caps):
-    inputs += ["-loop", "1", "-t", f"{END:.2f}", "-i", f"{C}/{nm}.png"]
-    fi = 0.3 if nm.startswith(("hook", "fin")) else 0.12
-    fin_ = "" if nm == "cover" else f"fade=in:st={a:.2f}:d={fi}:alpha=1,"
-    fc.append(f"[{base+j}:v]format=rgba,{fin_}fade=out:st={max(b-0.2,a+fi):.2f}:d=0.2:alpha=1[p{j}]")
-    fc.append(f"{prev}[p{j}]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[o{j}]"); prev = f"[o{j}]"
-li = base + len(caps); inputs += ["-loop", "1", "-t", f"{END:.2f}", "-i", "/home/claude/videos-ayle/outils/logo/ayleco_overlay.png"]
-fc.append(f"[{li}:v]format=rgba{'' if COVER else ',fade=in:st=0:d=0.3:alpha=1'}[lg]"); fc.append(f"{prev}[lg]overlay=36:120[ol]")
-fc.append(f"[ol]{'' if COVER else 'fade=in:st=0:d=0.3,'}fade=out:st={END-1.0}:d=1.0,format=yuv420p[vout]")
-tmp = f"{D}/tmp_video.mp4"
-run(["ffmpeg", "-nostdin", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-t", f"{END}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "8M", "-bufsize", "16M", tmp])
-os.replace(tmp, f"{D}/video.mp4")
+fc.append(f"{prev}{'' if COVER else 'fade=in:st=0:d=0.3,'}fade=out:st={END-1.0}:d=1.0,format=yuv420p[vout]")
+base = f"{D}/base.mp4"
+run(["ffmpeg", "-nostdin", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-t", f"{END}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", base])
+NF = int(round(END*FPS)); CH = 15*FPS; parts = []
+for q, f0 in enumerate(range(0, NF, CH)):
+    nf = min(CH, NF-f0); s0, s1 = f0/FPS, (f0+nf)/FPS
+    inp = ["-ss", f"{s0:.4f}", "-i", base]; g = [f"[0:v]fps={FPS},setpts=PTS-STARTPTS+{s0}/TB[b]"]; prev = "[b]"; j = 1
+    for nm, a, b in caps:
+        if b <= s0 or a >= s1: continue
+        inp += ["-loop", "1", "-framerate", str(FPS), "-t", f"{s1-s0:.3f}", "-i", f"{C}/{nm}.png"]
+        fi = 0.3 if nm.startswith(("hook", "fin")) else 0.12
+        fin_ = "" if nm == "cover" else f"fade=in:st={a:.2f}:d={fi}:alpha=1,"
+        fo = "" if b >= END else f"fade=out:st={max(b-0.2,a+fi):.2f}:d=0.2:alpha=1,"
+        g.append(f"[{j}:v]format=rgba,setpts=PTS-STARTPTS+{s0}/TB,{fin_}{fo}null[p{j}]")
+        g.append(f"{prev}[p{j}]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[o{j}]"); prev = f"[o{j}]"; j += 1
+    inp += ["-loop", "1", "-framerate", str(FPS), "-t", f"{s1-s0:.3f}", "-i", "/home/claude/videos-ayle/outils/logo/ayleco_overlay.png"]
+    g.append(f"[{j}:v]format=rgba,setpts=PTS-STARTPTS+{s0}/TB{'' if COVER else ',fade=in:st=0:d=0.3:alpha=1'}[lg]")
+    g.append(f"{prev}[lg]overlay=36:120{f',fade=out:st={END-1.0}:d=1.0' if s1 > END-1.0 else ''},setpts=PTS-STARTPTS,format=yuv420p[vo]")
+    out = f"{D}/part{q}.mp4"; parts.append(out)
+    run(["ffmpeg", "-nostdin", "-y", *inp, "-filter_complex", ";".join(g), "-map", "[vo]", "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", out])
+open(f"{D}/parts.txt", "w").write("".join(f"file '{x}'\n" for x in parts))
+run(["ffmpeg", "-nostdin", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/parts.txt", "-c", "copy", f"{D}/video.mp4"])
 
 # ---------- soft score (piano plucks + pad), always quiet
 SR = 44100; n = int(END*SR); tt = np.arange(n)/SR
