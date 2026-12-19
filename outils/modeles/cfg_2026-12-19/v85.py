@@ -1,0 +1,68 @@
+D="/home/claude/work/v85"; VO=0.3; END=86.6
+X="/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+GRADE=("colorbalance=rs=-0.02:gs=0.0:bs=0.04:rh=0.02,eq=contrast=1.07:saturation=0.93:brightness=0.0,vignette=PI/4.8")
+T=[("f0",0,None,1.00,1.10,"c"),("f1",3.45,"fade",1.00,1.12,"c"),("f2",5.55,"fade",1.12,1.00,"c"),("f3",9.2,"fade",1.50,1.30,"c"),("f23",11.0,"fade",1.00,1.10,"c"),
+("f4",14.2,"fade",1.00,1.12,"c"),("f5",17.0,"fade",1.10,1.00,"c"),("f6",21.3,"fade",1.00,1.12,"c"),("f7",25.2,"fade",1.00,1.08,"c"),
+("f24",26.7,"fade",1.12,1.00,"c"),("f8",28.5,"fade",1.00,1.12,"c"),("f9",31.95,"fade",1.00,1.10,"c"),("f10",35.15,"fade",1.12,1.00,"c"),("f11",39.05,"fade",1.00,1.12,"c"),
+("f12",44.2,"fade",1.00,1.12,"c"),("f13",46.45,"fade",1.10,1.00,"c"),("f14",49.85,"fade",1.00,1.12,"c"),("f15",54.4,"fade",1.10,1.00,"c"),
+("f16",57.2,"fade",1.00,1.10,"c"),("f17",59.25,"fade",1.00,1.12,"c"),("f18",62.3,"fade",1.10,1.00,"c"),("f19",65.3,"fade",1.00,1.10,"c"),("f20",66.6,"fade",1.00,1.12,"c"),("f21",68.6,"fade",1.10,1.00,"c"),
+("f22",72.1,"fade",1.00,1.12,"c"),("f0b",77.65,"fade",1.10,1.00,"c")]
+SCENES=[(n,n,z0,z1,(T[i+1][1]-t if i+1<len(T) else None),tr,(0 if tr is None else 0.3),"",anc) for i,(n,t,tr,z0,z1,anc) in enumerate(T)]
+COVER=("Budget 2027~:\ntu *gagnes\nou tu *perds~?",3.2,dict(size=108,y=900,maxw=1000))
+HOOKS=[("WE THE PEOPLE · FRANCE",0.0,3.2,dict(size=46,y=560,stroke=5)),
+("1 · LE BUDGET · 18 DÉC.",9.3,16.9,dict(size=58,y=560,stroke=6)),
+("49.3",17.1,21.1,dict(size=120,y=620,stroke=8)),
+("CONSEIL CONSTITUTIONNEL~: À VENIR",21.4,26.5,dict(size=50,y=560,stroke=6)),
+("2 · CE QUI CHANGE",26.75,28.4,dict(size=62,y=560,stroke=6)),
+("IMPÔT~: BARÈME +2,2~%",28.6,31.8,dict(size=64,y=560,stroke=6)),
+("RETRAITES DE BASE +1,8~%",32.0,35.0,dict(size=58,y=560,stroke=6)),
+("ABATTEMENT RETRAITÉS~: 1~000~€ MAX",35.2,38.9,dict(size=50,y=560,stroke=6)),
+("CSG CHÔMAGE~: 6,2 → 9,2~%",39.1,44.1,dict(size=58,y=560,stroke=6)),
+("3 · ÉPARGNE SALARIALE",44.3,49.7,dict(size=58,y=560,stroke=6)),
+("JUSQU'À 7~500~€",49.9,54.3,dict(size=84,y=600,stroke=7)),
+("UNE FOIS LA LOI PROMULGUÉE",54.5,57.0,dict(size=52,y=560,stroke=6)),
+("4 · FORCES DE L'ORDRE",57.25,65.2,dict(size=58,y=560,stroke=6)),
+("2 RÉSERVES",65.35,71.9,dict(size=72,y=560,stroke=6)),
+("5 · SMIC",72.2,73.8,dict(size=72,y=560,stroke=6)),
+("12,51~€ BRUT / HEURE",73.9,77.5,dict(size=68,y=560,stroke=6))]
+CAPS=[(0.0,0.45,"*C'est *fait."),
+(0.8,2.95,"La France a un *budget pour 2027."),
+(3.25,5.15,"Et il touche ton *impôt, ta *retraite,"),
+(5.36,6.7,"peut-être même ton *épargne."),
+(7.08,8.75,"Voici la semaine, en *5~points."),
+(9.2,10.35,"*Un. Le budget."),
+(10.82,12.1,"Vendredi *18~décembre,"),
+(12.15,13.7,"l'Assemblée a *définitivement adopté"),
+(13.75,16.5,"le budget de l'État et celui de la *Sécurité *sociale."),
+(16.83,18.5,"Le gouvernement a utilisé le *49.3,"),
+(18.55,20.75,"et les motions de censure ont été *rejetées."),
+(21.13,21.75,"Mais *attention~:"),
+(22.03,24.8,"le *Conseil *constitutionnel doit encore se prononcer,"),
+(25.03,26.1,"avant la promulgation."),
+(26.5,28.0,"*Deux. Ce que ça change."),
+(28.35,31.45,"Le barème de l'impôt sur le revenu monte de *2,2~%."),
+(31.79,34.65,"Les *pensions de base, de *1,8~% en janvier."),
+(35.0,38.55,"En face, l'abattement fiscal des retraités est plafonné à *1~000~€."),
+(38.9,41.3,"Et la *CSG sur les allocations chômage"),
+(41.35,43.7,"passe de 6,2 à *9,2~%."),
+(44.1,45.95,"*Trois. Ton épargne salariale."),
+(46.28,49.4,"Jeudi, le Parlement a voté un *déblocage *exceptionnel."),
+(49.67,51.5,"Jusqu'à *7~500~euros,"),
+(51.55,53.95,"en une seule fois, sans condition de ressources."),
+(54.25,55.0,"Pendant *un *an,"),
+(55.25,56.75,"dès que la loi sera *promulguée."),
+(57.05,58.75,"*Quatre. Les forces de l'ordre."),
+(59.08,61.2,"Le Conseil constitutionnel a *validé la loi"),
+(61.25,64.85,"qui présume *légal l'usage de leur arme par les policiers et les gendarmes."),
+(65.15,66.1,"Avec *deux *réserves."),
+(66.4,68.15,"Il doit s'agir de l'arme *de *service."),
+(68.4,71.55,"Et cette présomption peut être *contestée, avec des éléments de fait."),
+(71.9,73.25,"*Cinq. Le Smic."),
+(73.6,75.1,"Depuis le *1er~décembre,"),
+(75.15,77.1,"il est à *12,51~€ brut de l'heure."),
+(77.5,79.5,"*Abonne-toi pour suivre ce qui change chez toi."),
+(79.82,80.85,"Et dis-moi en commentaire~:")]
+FINS=[("Toi, tu y *gagnes\nou tu y *perds~?",81.1,None,dict(size=88,y=1000,font=X))]
+BPM=84; STEP=0.5; PAT=[0,2,1,2,0,1,2,1]; PLUCK_FROM=3.4; PAD=1.0
+PROG=[[62,65,69],[58,62,65],[60,64,67],[57,60,64]]; BASS=[38,34,36,33]
+TRAP=0.05; TRAP_FROM=3.4
