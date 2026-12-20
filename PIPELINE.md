@@ -471,3 +471,6 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Interdit : banalités, phrases génériques de motivation, promesses précises (« tu seras guéri », « tu vas recevoir de l'argent »), ajouts au texte biblique.
 - Avant de générer la voix : relire le texte et se demander « est-ce que quelqu'un va s'arrêter de scroller et repartir changé ? ». Si non, réécrire. Varier les livres (règle des 60 jours) et la musique.
 - MAPANE ep1 (20/12 19:53, validé par Leans) : produit le VENDREDI 25/12 par la tâche 14:47, sujet « L'indépendance (1960) ». NE PAS le programmer tout de suite : l'envoyer à Leans en aperçu (SendUserFile + message), puis programmer samedi 26/12 19:00 seulement après sa validation. Structure validée : accroche 0-3 s, contexte ~20 s, moment clé ~40 s (dates et noms en gros), conséquences ~20 s, fin ~7 s « La semaine prochaine : ... » + abonne-toi. Musique douce et un peu dramatique. Episodes suivants programmés directement sans aperçu, sauf demande de Leans.
+
+## DECISION 20/12 19:57 : SERIE GABON REPORTEE A MARS 2027
+- « Y'a eu quoi dans le Mapane today ? » (thème 9) est ANNULEE pour l'instant : NE PAS produire l'épisode du 26/12 ni les suivants, ne réserver aucun créneau samedi 19:00. Reprise prévue vers mars 2027, après un point avec Leans. Le plan des épisodes reste dans planning/mapane.md.

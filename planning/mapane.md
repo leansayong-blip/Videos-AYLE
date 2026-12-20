@@ -2,7 +2,7 @@
 
 | Ep | Date | Sujet | Statut | Sources |
 |----|------|-------|--------|---------|
-| 1 | sam 26/12/2026 | L'indépendance (1960), Léon Mba | aperçu à envoyer vendredi 25/12 | |
+| 1 | sam 26/12/2026 | L'indépendance (1960), Léon Mba | reporté à mars 2027 | |
 | 2 | sam 02/01/2027 | Le coup d'Etat de 1964 | à faire | |
 | 3 | sam 09/01/2027 | L'arrivée d'Omar Bongo (1967) | à faire | |
 | 4 | sam 16/01/2027 | Le parti unique (PDG) | à faire | |
