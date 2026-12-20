@@ -79,7 +79,7 @@ Regles :
 - Note 20/12 : aucun echec TikTok les 19 et 20/12 (v79, v80, v81, v82 sorties).
 
 ## Creneaux reserves / prochain creneau libre
-- 24/12 20:00 : reserve Ayle t'encourage ep. 1 ; 28/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
+- 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
 - PROCHAIN CRENEAU LIBRE : 24/12 11:00, puis 25/12 11:00, 26/12 05:00, 26/12 11:00, ... dans l'ordre de production.
 - Retard TikTok : ~2 a 3 jours (v87 : Instagram 21/12, TikTok 23/12 ; v89 : Instagram 21/12, TikTok 24/12).
