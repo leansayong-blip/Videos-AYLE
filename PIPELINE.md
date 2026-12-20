@@ -427,3 +427,19 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Aucun Kling. Priorité ElevenLabs après Liam, Biblique, Ayle t'encourage, thème 7, thème 8. Marquer « contenu analysé et rédigé avec l'aide de l'IA ».
 
 - Rappel 20/12 19:19 : TOUTES les séries gardent leur voix off (Biblique, Liam, Ayle t'encourage, Histoire Vraie, USA, France, rotation 16:00, Chiffres en clair). Chaque lundi : relever le solde ElevenLabs et Kling et envoyer une ligne à Leans (« ça tient » ou « il faut couper X »).
+
+## DECISION 20/12 19:20 : TOUT AVEC VOIX, DUREES DE VOIX REDUITES JUSQU'AU 14/01
+- Leans : toutes les séries gardent la voix off ; si besoin, réduire la durée des vidéos.
+- Budget : ~22 800 crédits ElevenLabs le 20/12, remise à zéro le 14/01 -> ~910 crédits par jour maximum. Base de calcul : ~15 crédits par seconde de voix (Bass).
+- Durées de VOIX maximales (la vidéo peut durer 1 à 2 s de plus avec musique et signature) :
+  - Biblique (chaque jour 05:00) : 18 s (~270 crédits)
+  - Liam (lundi et jeudi 05:55) : 50 s (~750)
+  - Ayle t'encourage (jeudi 20:00) : 10 s (~150)
+  - Histoire Vraie (mercredi et samedi 10:00) : 25 s (~375)
+  - USA (lundi 13:00) : 30 s (~450)
+  - France (dimanche 19:00) : 30 s (~450)
+  - Rotation 16:00 (Humour / Motivation / Storytime) et concepts japonais du vendredi : 12 s (~180)
+  - Chiffres en clair (un mardi sur deux 05:00) : 40 s (~600)
+- Total ~6 200 crédits par semaine (~890 par jour). Ecrire le texte à la bonne longueur AVANT de générer la voix (compter ~2,5 mots par seconde) ; ne jamais régénérer une voix pour raccourcir.
+- Chaque lundi : vérifier account_get_usage. Si le solde passe sous (jours restants avant le 14 x 890), réduire encore dans cet ordre : rotation 16:00 -> 10 s, Histoire Vraie -> 20 s, Biblique -> 15 s, Liam -> 45 s, et prévenir Leans. Si le solde est au-dessus, rien à changer.
+- Après le 14/01 : refaire le calcul avec le nouveau solde et proposer à Leans de rallonger (Liam 1 min 30, Chiffres en clair chaque semaine).
