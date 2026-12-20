@@ -3,7 +3,7 @@ X="/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 GRADE=("colorbalance=rs=0.03:gs=0.01:bs=0.0:rh=0.05:gh=0.02,eq=contrast=1.05:saturation=0.95:brightness=0.01,vignette=PI/4.8,noise=alls=3:allf=t")
 B=",eq=brightness=0.07:gamma=1.35"
 # (scene, photo, debut video, transition, z0, z1, retouche)
-T=[("a0","ZoKnAcOE7mY",0,None,1.00,1.14,B),("a1","qe8sCtxsRAM",3.85,"fade",1.12,1.00,B),("a2","biaIcNP2ahk",6.3,"fade",1.00,1.10,""),
+T=[("a0","ZoKnAcOE7mY",0,None,1.00,1.14,",eq=contrast=1.12:brightness=0.07:gamma=1.2:saturation=1.25"),("a1","qe8sCtxsRAM",3.85,"fade",1.12,1.00,B),("a2","biaIcNP2ahk",6.3,"fade",1.00,1.10,""),
 ("a3","hPi5QrQNejo",8.5,"fadewhite",1.00,1.12,""),("a4","KUQ1oGf06dQ",11.1,"fade",1.00,1.12,",eq=brightness=0.09:gamma=1.5"),("a5","9bNl4jdj6zs",15.5,"fade",1.12,1.00,B),
 ("a6","Cm187aESg0k",19.3,"fade",1.00,1.08,""),("a7","5T99s_MYDW0",21.1,"fade",1.00,1.14,B),("a8","EWDG2WVI9K8",24.0,"fadewhite",1.00,1.10,""),
 ("a9","JnsSgEE6J7o",27.1,"fade",1.00,1.12,B),("a10","f9IR_6hg0Qo",30.15,"fade",1.10,1.00,""),("a11","ul-ZsFLIjvw",32.7,"fade",1.00,1.10,B),
@@ -16,7 +16,7 @@ CAPS=[(1.92,3.28,"Mais tu te trouves *trop~petit."),
 (3.68,4.48,"Pas assez *fort."),(4.8,5.95,"Pas assez *prêt."),(6.08,7.7,"Pas assez... *tout."),
 (8.32,10.32,"Écoute *Michée, chapitre~5."),
 (10.85,12.88,"« Et toi, *Bethléhem *Éphrata,"),(12.96,15.1,"*petite entre les milliers de Juda..."),
-(15.24,16.56,"de toi *sortira pour moi"),(16.64,18.5,"celui qui *dominera sur Israël. »"),
+(15.24,16.56,"de toi *sortira pour moi"),(16.64,18.5,"celui qui *dominera sur Israël.~»"),
 (19.07,20.68,"Dieu n'a pas choisi la *capitale."),
 (20.88,23.48,"Il a choisi le village que *personne ne regardait."),
 (23.76,26.68,"Ce matin, *arrête de te cacher derrière ta taille."),
