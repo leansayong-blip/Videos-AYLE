@@ -432,7 +432,7 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Leans : toutes les séries gardent la voix off ; si besoin, réduire la durée des vidéos.
 - Budget : ~22 800 crédits ElevenLabs le 20/12, remise à zéro le 14/01 -> ~910 crédits par jour maximum. Base de calcul : ~15 crédits par seconde de voix (Bass).
 - Durées de VOIX maximales (la vidéo peut durer 1 à 2 s de plus avec musique et signature) :
-  - Biblique (chaque jour 05:00) : durée habituelle ~33 s (~350), ne jamais raccourcir (décision Leans 20/12 19:22)
+  - Biblique : 4 fois par semaine à 05:00 (décision Leans 20/12 19:23), mardi, mercredi, vendredi et dimanche ; durée habituelle ~33 s (~350), ne jamais raccourcir
   - Liam (lundi et jeudi 05:55) : 1 min 30 TOUJOURS, ne jamais raccourcir (~1 230, mesuré) (décision Leans 20/12 19:21)
   - Ayle t'encourage (jeudi 20:00) : 10 s (~150)
   - Histoire Vraie (mercredi et samedi 10:00) : durée habituelle ~45 s (~750), ne jamais raccourcir (décision Leans 20/12 19:22)
@@ -441,7 +441,7 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
   - Rotation 16:00 (Humour / Motivation / Storytime) et concepts japonais du vendredi : 10 s (~150)
   - Chiffres en clair (un mardi sur deux 05:00) : 30 s (~450) (décision Leans 20/12 19:21)
 - Si tout sort : ~8 100 crédits par semaine (~1 160 par jour), soit plus que les ~910 disponibles. Leans (20/12 19:22) : gérer en NE PUBLIANT PAS certaines vidéos, sans raccourcir Liam, Biblique ni Histoire Vraie.
-- Vidéos sautées tant que le solde est juste, dans cet ordre : 1) rotation 16:00 (lundi, mardi, dimanche) et concepts japonais du vendredi ; 2) si ça ne suffit pas : une Histoire Vraie sur deux (garder le samedi) ; 3) en dernier : une Biblique par semaine (le jour le plus chargé). Ne jamais sauter Liam, Ayle t'encourage, USA, France, Chiffres en clair. Calcul chaque jour avant de produire : solde restant / jours avant le 14 ; produire seulement ce qui rentre, puis noter dans le planning du jour la vidéo sautée.
-- Avec 1) seul : ~7 500 par semaine (trop) ; avec 1) + 2) : ~6 750 (~965/jour, encore un peu trop) ; avec 1) + 2) + 3) : ~6 400 (~915/jour), ça tient. Ecrire le texte à la bonne longueur AVANT de générer la voix (compter ~2,5 mots par seconde) ; ne jamais régénérer une voix pour raccourcir.
-- Chaque lundi : vérifier account_get_usage. Si le solde passe sous (jours restants avant le 14 x 890), appliquer l'ordre des vidéos sautées ci-dessus et prévenir Leans. Si le solde est confortable, remettre d'abord une Biblique, puis la deuxième Histoire Vraie, puis la rotation 16:00. Si le solde est au-dessus, rien à changer.
+- Vidéos sautées tant que le solde est juste, dans cet ordre : 1) rotation 16:00 (lundi, mardi, dimanche) et concepts japonais du vendredi ; 2) si ça ne suffit pas : une Histoire Vraie de temps en temps (garder le samedi). Ne jamais sauter Liam, Ayle t'encourage, USA, France, Chiffres en clair, ni les 4 Biblique. Calcul chaque jour avant de produire : solde restant / jours avant le 14 ; produire seulement ce qui rentre, puis noter dans le planning du jour la vidéo sautée.
+- Avec la Biblique à 4 par semaine : ~7 050 par semaine si tout sort ; sans la rotation 16:00 : ~6 450 (~920/jour), à la limite ; une Histoire Vraie sautée de temps en temps suffit. Ecrire le texte à la bonne longueur AVANT de générer la voix (compter ~2,5 mots par seconde) ; ne jamais régénérer une voix pour raccourcir.
+- Chaque lundi : vérifier account_get_usage. Si le solde passe sous (jours restants avant le 14 x 890), appliquer l'ordre des vidéos sautées ci-dessus et prévenir Leans. Si le solde est confortable, remettre d'abord la deuxième Histoire Vraie, puis la rotation 16:00. Si le solde est au-dessus, rien à changer.
 - Après le 14/01 : refaire le calcul avec le nouveau solde et proposer à Leans de rallonger (Biblique, Histoire Vraie, Chiffres en clair chaque semaine).
