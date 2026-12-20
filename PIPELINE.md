@@ -417,3 +417,11 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - generic_build.py : ~1 min de rendu par tranche de 15 s, ~6 min pour 90 s. Ne pas enchainer deux rendus avec « while pgrep -f <nom> » : la commande se trouve elle-meme et attend sans fin. Mettre les rendus dans un seul script.
 - Video USA : si un texte peut etre signe entre la production et la sortie, dire « As of Sunday ».
 - File B Ayle&Co : 19 videos en attente (n°30 a 48) ; elle grossit d'environ 3 par jour et ne se vide pas avec 3 envois YouTube par jour.
+
+## DECISION 20/12 19:15 : NOUVELLE SERIE « CHIFFRES EN CLAIR »
+- Nom exact : « Chiffres en clair ». Signature de fin : « Tu paies. Autant savoir où ça va. »
+- Format : analyse chiffrée de l'actualité économique et des finances publiques françaises, 100 % photos Unsplash (aucun Kling), voix off française (Bass), vidéo verticale d'environ 1 min 30, 8 à 9 scènes.
+- Structure : accroche « Analyse : ... », une idée et un chiffre clé par scène (chiffre en gras, jaune), conclusion équilibrée, signature. Photos sans visage identifiable.
+- Règles : chaque chiffre vérifié dans au moins 2 sources fiables (INSEE, Cour des comptes, OCDE, ministères, presse reconnue). Ton équilibré : ce que demandent les uns, ce que répondent les autres, ce que disent les chiffres. Ne jamais copier le texte, les images ni le logo d'autres comptes. Sources notées dans planning/chiffres_en_clair.md, pas dans la vidéo.
+- Créneau proposé : mardi 19:00 Paris, en plus de la vidéo France du dimanche. Premier épisode : mardi 22/12 si les chiffres sont vérifiés, sinon 29/12. Sujet ep1 : budget de l'Éducation nationale 2027 (mouvement lycéen).
+- Priorité ElevenLabs : après Liam, thème 7, thème 8, Biblique. Marquer « contenu analysé et rédigé avec l'aide de l'IA ».
