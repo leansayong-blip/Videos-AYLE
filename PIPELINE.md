@@ -445,3 +445,10 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Avec la Biblique à 4 par semaine : ~7 050 par semaine si tout sort ; sans la rotation 16:00 : ~6 450 (~920/jour), à la limite ; une Histoire Vraie sautée de temps en temps suffit. Ecrire le texte à la bonne longueur AVANT de générer la voix (compter ~2,5 mots par seconde) ; ne jamais régénérer une voix pour raccourcir.
 - Chaque lundi : vérifier account_get_usage. Si le solde passe sous (jours restants avant le 14 x 890), appliquer l'ordre des vidéos sautées ci-dessus et prévenir Leans. Si le solde est confortable, remettre d'abord la deuxième Histoire Vraie, puis la rotation 16:00. Si le solde est au-dessus, rien à changer.
 - Après le 14/01 : refaire le calcul avec le nouveau solde et proposer à Leans de rallonger (Biblique, Histoire Vraie, Chiffres en clair chaque semaine).
+
+## DECISION 20/12 19:25 : TOUT SORT JUSQU'A EPUISEMENT DES CREDITS ELEVENLABS (OPTION C)
+- Cette section remplace les règles « vidéos sautées » et « durées réduites » des sections du 20/12 19:20 à 19:24 (sauf Liam 1 min 30, Chiffres en clair 30 s un mardi sur deux, Biblique 4 fois par semaine : mardi, mercredi, vendredi, dimanche).
+- Tout sort avec voix et durée habituelle : Biblique ~33 s, Histoire Vraie ~45 s, rotation 16:00 (lundi, mardi, dimanche) et concepts japonais (vendredi) durée habituelle, USA et France durée habituelle, Ayle t'encourage 10 s. On ne saute rien et on ne raccourcit rien.
+- Estimation : ~1 000 crédits par jour pour ~920 disponibles : crédits épuisés vers le 8-9 janvier 2027 (remise à zéro le 14/01 vers 12h).
+- Chaque jour avant de produire : account_get_usage. Si le solde ne couvre pas une vidéo, ne pas la produire (jamais de voix coupée en plein milieu), passer à la suivante plus courte si elle rentre. Avec les derniers crédits, priorité : Liam > Biblique > Ayle t'encourage > Chiffres en clair > USA > France > Histoire Vraie > rotation.
+- Prévenir Leans quand le solde passe sous 5 000 crédits, puis le jour où plus aucune vidéo parlée ne peut sortir. Ne jamais acheter de crédits.
