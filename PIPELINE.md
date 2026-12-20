@@ -474,3 +474,9 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 
 ## DECISION 20/12 19:57 : SERIE GABON REPORTEE A MARS 2027
 - « Y'a eu quoi dans le Mapane today ? » (thème 9) est ANNULEE pour l'instant : NE PAS produire l'épisode du 26/12 ni les suivants, ne réserver aucun créneau samedi 19:00. Reprise prévue vers mars 2027, après un point avec Leans. Le plan des épisodes reste dans planning/mapane.md.
+
+## DECISION 20/12 19:59 : AYLE T'ENCOURAGE 2 FOIS PAR SEMAINE
+- Jeudi 20:00 ET samedi 20:00 (samedi libéré par le report de la série Gabon ; quota YouTube OK : samedi = Histoire Vraie + Ayle t'encourage). Mêmes comptes et règles que le jeudi. Le samedi est produit le vendredi par la tâche 14:47.
+- Kling (solde ~650 le 20/12, renouvellement le 20/01) : Liam reste prioritaire (~50 par épisode, ~450 jusqu'au 20/01). Episode du JEUDI = 3 images Kling (6) + clip Kling 3 s (30). Episode du SAMEDI = 3 images Kling (6) SANS clip : plans fixes animés (zoom lent) + Unsplash. Plus aucun clip Kling pour Histoire Vraie jusqu'au 20/01. Si le solde passe sous 100 : Ayle t'encourage sans clip les deux jours, et prévenir Leans.
+- ElevenLabs : ~62 crédits par épisode (10 s), négligeable.
+- Chaque épisode : nouveau décor, nouvelle tenue, nouveau message (jamais deux fois le même thème dans le mois), noter dans planning/ayle_encourage.md.
