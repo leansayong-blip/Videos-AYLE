@@ -409,3 +409,11 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Credits Kling : environ 36 par episode (3 s de clip) + images (~1 credit l'unite). Priorite Kling : Liam d'abord, puis Ayle t'encourage, puis Histoire Vraie. Plus de clip Kling pour les Histoires Vraies tant que le solde du mois ne couvre pas Liam + Ayle t'encourage. Standard = 660 credits/mois, renouvellement le 20 de chaque mois, PAS de report. Au 19/12 21:00 : 36 credits restants (le solde sera remis a 660 le 20/12). Verifier le solde avec query_membership_and_credits avant chaque production, ne jamais lancer de generation d'essai, ne pas relancer en cas d'echec (faire l'episode en Unsplash + images deja obtenues et le noter). Alerter Leans quand il reste moins de 100 credits.
 - Marque IA : contenu Kling = isAiGenerated sur TikTok / etiquette IA sur Instagram et YouTube.
 - Journal : planning/ayle_encourage.md (date, theme, texte, decor, tenue, style de musique, creneaux, id de publication).
+
+## NOTES DU 20/12 (tache de production)
+- Kling renouvele : 686 credits. Besoins jusqu'au 20/01 : Liam ~9 episodes x 50 = 450, Ayle t'encourage ~5 x 36 = 180, soit ~630. Reste ~56 = UN seul clip Histoire Vraie d'ici le 20/01.
+- ElevenLabs : 22 815 credits restants (remise a zero ~14/01), soit ~900 par jour.
+- Versets utilises en plus (regle des 60 jours) : Michee 5:1 (21/12).
+- generic_build.py : ~1 min de rendu par tranche de 15 s, ~6 min pour 90 s. Ne pas enchainer deux rendus avec « while pgrep -f <nom> » : la commande se trouve elle-meme et attend sans fin. Mettre les rendus dans un seul script.
+- Video USA : si un texte peut etre signe entre la production et la sortie, dire « As of Sunday ».
+- File B Ayle&Co : 19 videos en attente (n°30 a 48) ; elle grossit d'environ 3 par jour et ne se vide pas avec 3 envois YouTube par jour.

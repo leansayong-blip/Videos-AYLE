@@ -76,8 +76,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 19/12 16:00 (tache de production) : 3 envois TheOne programmes (quota du 19/12 utilise) : v83 Romains 13:12 20/12 03:00 (k1tojUc_L3A ; [fr] OK 19/12), v85 We The People Weekly France n°3 20/12 19:00 (TbGpuDvI2ro ; [fr] OK 19/12), v86 Liam ep6 21/12 05:55 (YE1iK1H49TI ; [fr] OK 19/12). Prives jusqu'a l'heure. Creneaux 19/12 17:00 et 20/12 09:00 laisses vides (quota garde pour France et Liam). Dimanche 20/12 : v84 a 17:00, USA lundi 13:00, Biblique du lundi 21/12 a 09:00.
 
+- 20/12 15:35 (tache de production) : 3 envois TheOne programmes (quota du 20/12 utilise) : v84 Storytime 20/12 17:00 (P8mUkhV_idY ; [fr] OK 19/12), v87 Michee 5:1 21/12 09:00 (cXsMHtZ1n9M ; [fr] OK 20/12), v88 USA n°3 21/12 13:00 (N139pc1ovo0 ; [en] OK 20/12). Prives jusqu'a l'heure. Creneau 21/12 03:00 vide (quota).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v84 Storytime « Enlevez des jouets » (post 14d7c757-2381-4501-92ba-d66ebeb15ed3, publication TheOne c9d11fff-4e9d-4156-afbd-bc75fa32049d ; [fr] OK 19/12) : prochain creneau 20/12 17:00
+- v89 Motivation « Tu attends le 1er janvier ? » (post 956d6427-de84-4301-8620-c470954405c3, publication TheOne c955b928-eb6f-468a-af8a-9a1945ba9bda ; [fr] OK 20/12) : prochain creneau 21/12 17:00
 
 ## File A : retard TheOne
 (vide)
@@ -99,4 +101,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°43 : v85 France n°3 (post 9ae39ce8, publication Ayle&Co 48dec53b-1cd8-4f76-bffe-6ec0325d1321 ; [fr] OK 19/12)
 - n°44 : v86 Liam ep6 (post 085213f1, publication Ayle&Co 394f6593-cbf7-4df0-b807-da545d66a789 ; [fr] OK 19/12)
 - n°45 : v84 Storytime « Enlevez des jouets » (post 14d7c757, publication Ayle&Co c0a6b19a-e7f4-469f-bfd2-453e6f43f2fd ; [fr] OK 19/12) - apres sa sortie TheOne
+- n°46 : v87 Biblique Michee 5:1 (post 2d6c18ff, publication Ayle&Co f24f3fab-9148-4309-947d-e7b591210e91 ; [fr] OK 20/12)
+- n°47 : v88 USA n°3 (post 825c4522, publication Ayle&Co 50b9128f-9a39-48ab-a036-a14a060faf66 ; [en] OK 20/12)
+- n°48 : v89 Motivation 1er janvier (post 956d6427, publication Ayle&Co 0936668e-b49b-4fe7-9102-e662ba3b998a ; [fr] OK 20/12) - apres sa sortie TheOne
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

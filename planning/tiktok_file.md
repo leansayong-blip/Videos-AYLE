@@ -73,8 +73,13 @@ Regles :
 - 23/12 05:00 : Storytime v84 « Enlevez des jouets » (post 14d7c757, publication 5ca447a4-6f89-438b-8671-06ab4bb680f6) - PROGRAMME (19/12)
 - Note 19/12 : v78 Humour (18/12 11:00) aussi en ECHEC definitif (meme raison). v77 Habacuc et v78 Humour : jamais sorties sur TikTok, NON reprogrammees, decision de Leans attendue (v78 est datee du 17 decembre : perimee). v79 et v80 (19/12) sont bien sorties : panne limitee aux 17 et 18/12.
 
+- 21/12 13:00 : We The People Weekly USA n°3 v88 (anglais) (post 825c4522, publication edd81184-431e-46c0-ba2c-533aa38ddf79) - PROGRAMME (20/12, creneau reserve)
+- 23/12 11:00 : Biblique v87 « Tu te crois trop petit ? » Michee 5:1 (post 2d6c18ff, publication e2d98c7c-a6b6-444f-b867-cec3bb5e684d) - PROGRAMME (20/12)
+- 24/12 05:00 : Motivation v89 « Tu attends le 1er janvier ? » (post 956d6427, publication c10370e5-e646-4b72-a400-f2fb15291f1c) - PROGRAMME (20/12)
+- Note 20/12 : aucun echec TikTok les 19 et 20/12 (v79, v80, v81, v82 sorties).
+
 ## Creneaux reserves / prochain creneau libre
-- 21/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
+- 24/12 20:00 : reserve Ayle t'encourage ep. 1 ; 28/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 23/12 11:00, puis 24/12 05:00, 24/12 11:00, 25/12 11:00, ... dans l'ordre de production.
-- Retard TikTok : ~2 a 3 jours (v83 : Instagram 20/12, TikTok 22/12 ; v84 : Instagram 20/12, TikTok 23/12).
+- PROCHAIN CRENEAU LIBRE : 24/12 11:00, puis 25/12 11:00, 26/12 05:00, 26/12 11:00, ... dans l'ordre de production.
+- Retard TikTok : ~2 a 3 jours (v87 : Instagram 21/12, TikTok 23/12 ; v89 : Instagram 21/12, TikTok 24/12).
