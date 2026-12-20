@@ -94,7 +94,10 @@
     "instagram_ayraconte": {
       "platform": "INSTAGRAM",
       "platformAccountId": "29718777424372484",
-      "themes": ["L'histoire de Liam"]
+      "themes": [
+        "L'histoire de Liam",
+        "Ayle t'encourage"
+      ]
     }
   },
   "comptes_interdits": [
