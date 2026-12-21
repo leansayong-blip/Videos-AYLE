@@ -78,8 +78,11 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 20/12 15:35 (tache de production) : 3 envois TheOne programmes (quota du 20/12 utilise) : v84 Storytime 20/12 17:00 (P8mUkhV_idY ; [fr] OK 19/12), v87 Michee 5:1 21/12 09:00 (cXsMHtZ1n9M ; [fr] OK 20/12), v88 USA n°3 21/12 13:00 (N139pc1ovo0 ; [en] OK 20/12). Prives jusqu'a l'heure. Creneau 21/12 03:00 vide (quota).
 
+- 21/12 15:25 (tache de production) : 3 envois TheOne programmes (quota du 21/12 utilise) : v89 Motivation 21/12 17:00 (jQVLPkIVGdQ ; [fr] OK), Ayle t'encourage ep1 24/12 20:00 (IoFUBohPm0o ; [fr] OK), v91 Genese 16 Agar 22/12 09:00 (Q6PUhEZjaMc ; [fr] OK 21/12). Prives jusqu'a l'heure. Creneau 22/12 03:00 vide (quota).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v89 Motivation « Tu attends le 1er janvier ? » (post 956d6427-de84-4301-8620-c470954405c3, publication TheOne c955b928-eb6f-468a-af8a-9a1945ba9bda ; [fr] OK 20/12) : prochain creneau 21/12 17:00
+- v92 Humour cadeaux de Noel (post f91b0ee9-b750-4d0e-ab80-2d8bca6ff1cf, publication TheOne b9a2face-c982-45be-a6fb-cb22f0291963 ; [fr] OK 21/12) : 22/12 17:00, A SORTIR AVANT LE 24/12
+- v90 Chiffres en clair 1 (post e4fdf01f-0107-4dd4-9963-d73e128b893d, publication TheOne c0081a66-0d8c-4a32-a50c-e7969c1bc7f3 ; [fr] OK 21/12) : creneau suivant (23/12)
 
 ## File A : retard TheOne
 (vide)
@@ -104,4 +107,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°46 : v87 Biblique Michee 5:1 (post 2d6c18ff, publication Ayle&Co f24f3fab-9148-4309-947d-e7b591210e91 ; [fr] OK 20/12)
 - n°47 : v88 USA n°3 (post 825c4522, publication Ayle&Co 50b9128f-9a39-48ab-a036-a14a060faf66 ; [en] OK 20/12)
 - n°48 : v89 Motivation 1er janvier (post 956d6427, publication Ayle&Co 0936668e-b49b-4fe7-9102-e662ba3b998a ; [fr] OK 20/12) - apres sa sortie TheOne
+- n°49 : Ayle t'encourage ep1 (post 698c11d4, publication Ayle&Co d6101120-8065-4c77-846d-66b545bd291b ; [fr] OK 21/12) - apres sa sortie TheOne (24/12 20:00)
+- n°50 : v91 Biblique Genese 16 (post 9dc928d5, publication Ayle&Co f2215da7-25d1-40b9-965d-552358760784 ; [fr] OK 21/12)
+- n°51 : v92 Humour cadeaux de Noel (post f91b0ee9, publication Ayle&Co b9a4bc65-ef1d-4414-9c31-0544be31df41 ; [fr] OK 21/12) - apres sa sortie TheOne ; perime apres Noel
+- n°52 : v90 Chiffres en clair 1 (post e4fdf01f, publication Ayle&Co 0cc3dd57-2a35-4569-aad9-8b4a813805b7 ; [fr] OK 21/12) - apres sa sortie TheOne
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)

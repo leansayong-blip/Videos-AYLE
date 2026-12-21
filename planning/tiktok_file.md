@@ -78,8 +78,13 @@ Regles :
 - 24/12 05:00 : Motivation v89 « Tu attends le 1er janvier ? » (post 956d6427, publication c10370e5-e646-4b72-a400-f2fb15291f1c) - PROGRAMME (20/12)
 - Note 20/12 : aucun echec TikTok les 19 et 20/12 (v79, v80, v81, v82 sorties).
 
+- 24/12 11:00 : Humour v92 « Les cadeaux ? On a le temps. » (post f91b0ee9, publication 697d7698-31e3-4ef2-8fb6-e7df892f0de2) - PROGRAMME (21/12 ; avant v90/v91 car sujet de Noel)
+- 25/12 11:00 : Biblique v91 Agar, Genese 16:8 (post 9dc928d5, publication 611ff647-e749-4e4a-b8be-a41a13400420) - PROGRAMME (21/12)
+- 26/12 05:00 : Chiffres en clair 1 v90 « ecole » (post e4fdf01f, publication c1933e02-5f04-4c7f-9ff5-a75af3c05d57) - PROGRAMME (21/12)
+- Note 21/12 : aucun echec TikTok le 21/12 (v74 Liam ep5 et v88 USA sorties).
+
 ## Creneaux reserves / prochain creneau libre
 - 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 24/12 11:00, puis 25/12 11:00, 26/12 05:00, 26/12 11:00, ... dans l'ordre de production.
-- Retard TikTok : ~2 a 3 jours (v87 : Instagram 21/12, TikTok 23/12 ; v89 : Instagram 21/12, TikTok 24/12).
+- PROCHAIN CRENEAU LIBRE : 26/12 11:00, puis 27/12 05:00, 27/12 11:00, 28/12 05:00, ... dans l'ordre de production.
+- Retard TikTok : 2 a 4 jours (v92 : Instagram 22/12, TikTok 24/12 ; v91 : 25/12 ; v90 : 26/12).
