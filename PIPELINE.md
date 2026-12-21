@@ -494,3 +494,15 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Photos de manifestations : lire les pancartes (insultes, slogans etrangers) et flouter.
 - Credits (point du lundi) : ElevenLabs 21 935 (seuil de 24 jours x 890 = 21 360 : ca tient de justesse) ; Kling 650.
 - Ayle t'encourage ep. 1 est entierement programme (Instagram, TikTok, YouTube TheOne) : ne pas produire d'episode le mercredi 23/12.
+
+## MUSIQUES AYLE &CO (Leans 21/12 20:08)
+- Leans envoie à chaque fois : le fichier m4a + les paroles. Pour chaque titre :
+  1. Ecouter le titre (ambiance, tempo, langue fr/pt) et lire les paroles.
+  2. Créer UNE image Kling très belle qui correspond à la musique (kling-image-v4_0, 9:16, 2k, ~2 crédits ; 2 essais maximum). Aucun visage de personne réelle ; pas de personnage reconnaissable d'une oeuvre ; Liam seulement si Leans le demande.
+  3. Affiche 9:16 : l'image + titre de la chanson + « Ayle &Co » + logo, typographie soignée. Sert aussi de miniature YouTube (custom thumbnail seulement si la chaîne est vérifiée).
+  4. Vidéo 9:16 : affiche animée (zoom lent, lumière, ondes audio discrètes) + paroles synchronisées à l'écran (mot clé en jaune), son = le m4a de Leans sans modification. Contrôle de langue non obligatoire (musique), mais vérifier que les paroles affichées correspondent au chant.
+  5. Durée : chanson ≤ 3 min -> la chanson entière partout (Short, Reel, TikTok). Plus de 3 min -> chanson entière en vidéo normale sur YouTube Ayle&Co + extrait de 30 à 60 s (refrain) sur TikTok, Instagram et Short.
+  6. Envoyer l'aperçu (vidéo + affiche) à Leans avant de programmer, au moins pour les premiers titres.
+- Comptes : YouTube Ayle&Co (chaîne musique) en priorité, TikTok, Instagram @laterreduprince. Pas @ayraconte. Respecter le quota YouTube (3 par jour au total).
+- Coût : ~2 à 4 crédits Kling par titre, 0 ElevenLabs, publication gratuite.
+- A confirmer avec Leans : droits commerciaux Suno (abonnement payant au moment de la création), jour et heure de sortie.
