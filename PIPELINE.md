@@ -516,3 +516,9 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
   4. Short 2 : post 12c00967-e21b-4a7f-96b8-72b443944aed, publication 1404e130-c6a6-4e6c-901d-0b14884e4805.
   Pour ces brouillons sans publishAt : publication immédiate à l'envoi (ou ajouter un publishAt futur avec draft_update avant de publier).
 - Fichiers : series/musique/par_toi_je_suis_fort/ (full.mp4, short1.mp4, short2.mp4, poster.jpg, build.py, render.sh). Le m4a de Suno contient les paroles calées (piste mov_text) : les extraire avec ffmpeg -map 0:s:0.
+
+## MUSIQUE « LA VIE, C'EST QUOI ÇA ? » (21/12) - trap humour
+- Instagram @laterreduprince + TikTok PROGRAMMES : complète mar 22/12 21:00 (post 030cbf4d), short 1 intro + refrain mer 23/12 21:00 (post db1adc9c), short 2 sketch « juste cinq minutes » + drop sam 26/12 21:00 (post 4f078feb).
+- YouTube Ayle&Co NON ENVOYE (à ajouter à la file, APRES les 4 de « Par toi je suis fort ») : complète e26bc444-2b98-4c7c-97a7-911fb8054b7f (post 030cbf4d-096a-4be4-93a4-904db7992e3d, miniature affiche), short 1 babbf793-d40e-463e-bd34-87269a72ea65 (post db1adc9c-8125-4c50-acc7-430e8dd264d1), short 2 7e87c306-6a44-4ed3-8f3a-f3920b45fb98 (post 4f078feb-6681-4ab1-99f2-474602f95a0b).
+- Règle images musique : JAMAIS de logo de marque réelle (la 1re image Kling montrait des boîtes Jordan et des Adidas : refaite). Toujours écrire « no brand logos » dans le prompt et vérifier l'image.
+- Règle sortie musique (Leans 21/12) : étaler sur la semaine, jours différents, 21:00 ; complète d'abord puis les 2 shorts.
