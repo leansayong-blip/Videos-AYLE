@@ -506,3 +506,13 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Comptes : YouTube Ayle&Co (chaîne musique) en priorité, TikTok, Instagram @laterreduprince. Pas @ayraconte. Respecter le quota YouTube (3 par jour au total).
 - Coût : ~2 à 4 crédits Kling par titre, 0 ElevenLabs, publication gratuite.
 - A confirmer avec Leans : droits commerciaux Suno (abonnement payant au moment de la création), jour et heure de sortie.
+
+## MUSIQUE « PAR TOI JE SUIS FORT » (21/12) - YOUTUBE A ENVOYER
+- Instagram @laterreduprince + TikTok PROGRAMMES : complète 21/12 21:00 (post 843fc476), short 1 refrain 21/12 22:40 (post be267792), short 2 refrain final 21/12 23:40 (post 12c00967).
+- YouTube Ayle&Co NON ENVOYE (quota vidIQ du 21/12 épuisé). A publier par la tâche 14:47 avec vidiq_social_post_publish(postId, publicationIds=[...]) dans cet ordre, en respectant 3 envois YouTube par jour au total :
+  1. (priorité absolue si pas encore fait) Ayle t'encourage ep1 TheOne : post 698c11d4, publication b10eeaf6-cc56-4a5a-bfaf-744eafb11644 (doit sortir avant le 24/12 20:00).
+  2. Chanson complète : post 843fc476-5502-4838-ab56-67218dd4fbad, publication 6842e4dd-56b2-4733-906e-407fb62fd11d (avec miniature affiche).
+  3. Short 1 : post be267792-1a15-4104-81e1-d4a49615a833, publication bd94bac4-b816-4740-89d6-95d7089ebd6d.
+  4. Short 2 : post 12c00967-e21b-4a7f-96b8-72b443944aed, publication 1404e130-c6a6-4e6c-901d-0b14884e4805.
+  Pour ces brouillons sans publishAt : publication immédiate à l'envoi (ou ajouter un publishAt futur avec draft_update avant de publier).
+- Fichiers : series/musique/par_toi_je_suis_fort/ (full.mp4, short1.mp4, short2.mp4, poster.jpg, build.py, render.sh). Le m4a de Suno contient les paroles calées (piste mov_text) : les extraire avec ffmpeg -map 0:s:0.
