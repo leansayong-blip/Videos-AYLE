@@ -522,3 +522,8 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - YouTube Ayle&Co NON ENVOYE (à ajouter à la file, APRES les 4 de « Par toi je suis fort ») : complète e26bc444-2b98-4c7c-97a7-911fb8054b7f (post 030cbf4d-096a-4be4-93a4-904db7992e3d, miniature affiche), short 1 babbf793-d40e-463e-bd34-87269a72ea65 (post db1adc9c-8125-4c50-acc7-430e8dd264d1), short 2 7e87c306-6a44-4ed3-8f3a-f3920b45fb98 (post 4f078feb-6681-4ab1-99f2-474602f95a0b).
 - Règle images musique : JAMAIS de logo de marque réelle (la 1re image Kling montrait des boîtes Jordan et des Adidas : refaite). Toujours écrire « no brand logos » dans le prompt et vérifier l'image.
 - Règle sortie musique (Leans 21/12) : étaler sur la semaine, jours différents, 21:00 ; complète d'abord puis les 2 shorts.
+
+## DECISION 21/12 21:27 : MUSIQUES SUNO JAMAIS SUR YOUTUBE
+- Leans : les musiques Suno (plan gratuit = usage non commercial) ne doivent JAMAIS être publiées sur YouTube (ni TheOne, ni Ayle&Co). Seulement TikTok et Instagram @laterreduprince.
+- ANNULE la file YouTube des musiques : NE JAMAIS publier les destinations YouTube suivantes (elles restent en brouillon) : 6842e4dd-56b2-4733-906e-407fb62fd11d, bd94bac4-b816-4740-89d6-95d7089ebd6d, 1404e130-c6a6-4e6c-901d-0b14884e4805 (Par toi je suis fort) ; e26bc444-2b98-4c7c-97a7-911fb8054b7f, babbf793-d40e-463e-bd34-87269a72ea65, 7e87c306-6a44-4ed3-8f3a-f3920b45fb98 (La vie, c'est quoi ça ?). Quand on publie un de ces posts, toujours passer publicationIds sans ces ID.
+- La file YouTube du 22/12 ne contient donc que : Ayle t'encourage ep1 TheOne (post 698c11d4, publication b10eeaf6-cc56-4a5a-bfaf-744eafb11644) si pas encore envoyé.
