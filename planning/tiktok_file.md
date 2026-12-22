@@ -83,8 +83,13 @@ Regles :
 - 26/12 05:00 : Chiffres en clair 1 v90 « ecole » (post e4fdf01f, publication c1933e02-5f04-4c7f-9ff5-a75af3c05d57) - PROGRAMME (21/12)
 - Note 21/12 : aucun echec TikTok le 21/12 (v74 Liam ep5 et v88 USA sorties).
 
+- 25/12 05:00 : L'histoire de Liam, episode 7 v95 « Ejay » (Kling, isAiGenerated) (post 9425cfab, publication 07405b2f-a1c3-43b0-ae08-04833b8a1212) - PROGRAMME (22/12, creneau reserve, apres la sortie Instagram du jeudi 24/12 05:55)
+- 26/12 11:00 : Histoire Vraie v94 « 1914 : ils ont arrete la guerre pour Noel » (post 7aef323a, publication e30b47dd-d062-49f4-ba32-e769256190ac) - PROGRAMME (22/12 ; sujet de Noel, passe avant v93)
+- 27/12 05:00 : Biblique v93 « Tu as deja prevu ta sortie. » Matthieu 1:20 (post 5ead4399, publication 4853556d-373e-4077-b976-a3b580100139) - PROGRAMME (22/12)
+- Note 22/12 : aucun echec TikTok (liste vidIQ du 22/12 au 26/12 : tout « scheduled »).
+
 ## Creneaux reserves / prochain creneau libre
-- 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : reserve Liam ep. 7 ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
+- 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 26/12 11:00, puis 27/12 05:00, 27/12 11:00, 28/12 05:00, ... dans l'ordre de production.
-- Retard TikTok : 2 a 4 jours (v92 : Instagram 22/12, TikTok 24/12 ; v91 : 25/12 ; v90 : 26/12).
+- PROCHAIN CRENEAU LIBRE : 27/12 11:00, puis 28/12 05:00, 29/12 11:00, 30/12 05:00, ... dans l'ordre de production (28/12 13:00 USA, 29/12 05:00 Liam ep. 8 et 27/12 19:00 France restent reserves).
+- Retard TikTok : 1 a 4 jours (v95 Liam : Instagram 24/12, TikTok 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12, soit 4 jours).
