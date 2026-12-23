@@ -582,6 +582,10 @@
    {
     "video": "v16",
     "publication": "2026-11-16"
+   },
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
    }
   ]
  },
@@ -3308,6 +3312,10 @@
    {
     "video": "v46",
     "publication": "2026-11-22"
+   },
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
    }
   ]
  },
@@ -11343,6 +11351,332 @@
    {
     "video": "v93",
     "publication": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "eWf9UgO1vZM",
+  "fichier": "banque/photos/eWf9UgO1vZM.jpg",
+  "photographe": "Zhanbo",
+  "username": "zhanbooo",
+  "theme": "Storytime",
+  "description": "silhouette en voiture la nuit, main sur la tête, lumière bleue et rose (bonne couverture)",
+  "tags": [
+   "voiture",
+   "nuit",
+   "tristesse",
+   "pleurs",
+   "seule",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "xLLzI9Eou18",
+  "fichier": "banque/photos/xLLzI9Eou18.jpg",
+  "photographe": "Brad Starkey",
+  "username": "bradstarkey",
+  "theme": "Storytime",
+  "description": "voiture qui roule sur une route sombre la nuit, phares",
+  "tags": [
+   "voiture",
+   "nuit",
+   "route",
+   "phares",
+   "sombre"
+  ],
+  "largeur": 1620,
+  "hauteur": 2880,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "OgT7mUBD9xo",
+  "fichier": "banque/photos/OgT7mUBD9xo.jpg",
+  "photographe": "Tri Cao",
+  "username": "tmc3reation",
+  "theme": "Storytime",
+  "description": "voiture blanche phares allumés sur route du désert, arbres de Josué, crépuscule (logo flouté)",
+  "tags": [
+   "voiture",
+   "désert",
+   "route",
+   "crépuscule",
+   "arizona",
+   "phares"
+  ],
+  "largeur": 1620,
+  "hauteur": 2428,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "t9fwLWmEBtc",
+  "fichier": "banque/photos/t9fwLWmEBtc.jpg",
+  "photographe": "Anis Sabbagh",
+  "username": "anissabbagh",
+  "theme": "Storytime",
+  "description": "femme de profil en voiture la nuit, pensive",
+  "tags": [
+   "femme",
+   "voiture",
+   "nuit",
+   "pensive",
+   "seule"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "L70rE9UChmI",
+  "fichier": "banque/photos/L70rE9UChmI.jpg",
+  "photographe": "Rafi Mohammed",
+  "username": "iamrafimohammed",
+  "theme": "Storytime",
+  "description": "salle de cinéma vide, faisceau du projecteur",
+  "tags": [
+   "cinéma",
+   "salle",
+   "film",
+   "projecteur",
+   "vide"
+  ],
+  "largeur": 1620,
+  "hauteur": 2880,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "3zCOH9iZOQw",
+  "fichier": "banque/photos/3zCOH9iZOQw.jpg",
+  "photographe": "Javier Haro",
+  "username": "capturedbyjavi",
+  "theme": "Storytime",
+  "description": "voiture sombre dans un virage de nuit, phares",
+  "tags": [
+   "voiture",
+   "nuit",
+   "route",
+   "virage",
+   "phares",
+   "perdu"
+  ],
+  "largeur": 1620,
+  "hauteur": 2430,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gOQMwGlYe2I",
+  "fichier": "banque/photos/gOQMwGlYe2I.jpg",
+  "photographe": "Daniele Colucci",
+  "username": "daniele71043",
+  "theme": "Storytime",
+  "description": "désert immense au crépuscule, véhicule au loin, ciel étoilé",
+  "tags": [
+   "désert",
+   "crépuscule",
+   "route",
+   "piste",
+   "immense"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "7iQ51K6-AfU",
+  "fichier": "banque/photos/7iQ51K6-AfU.jpg",
+  "photographe": "Daffo Pics",
+  "username": "daffo_pics",
+  "theme": "Storytime",
+  "description": "jeune femme recroquevillée sur le siège passager la nuit, triste",
+  "tags": [
+   "femme",
+   "voiture",
+   "nuit",
+   "triste",
+   "seule"
+  ],
+  "largeur": 1620,
+  "hauteur": 2160,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "VsbdJGrjmp8",
+  "fichier": "banque/photos/VsbdJGrjmp8.jpg",
+  "photographe": "Nina Hill",
+  "username": "ninanaction",
+  "theme": "Storytime",
+  "description": "mains de deux personnes âgées qui se tiennent",
+  "tags": [
+   "mains",
+   "couple",
+   "âgés",
+   "tendresse",
+   "vieux"
+  ],
+  "largeur": 1620,
+  "hauteur": 2035,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "QUHiX6x_yDE",
+  "fichier": "banque/photos/QUHiX6x_yDE.jpg",
+  "photographe": "Annie Spratt",
+  "username": "anniespratt",
+  "theme": "Storytime",
+  "description": "couronne de Noël sur une porte noire",
+  "tags": [
+   "porte",
+   "noël",
+   "couronne",
+   "maison",
+   "frapper"
+  ],
+  "largeur": 1620,
+  "hauteur": 2535,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "GyE2Iuk3j9g",
+  "fichier": "banque/photos/GyE2Iuk3j9g.jpg",
+  "photographe": "Kateryna Hliznitsova",
+  "username": "kate_gliz",
+  "theme": "Storytime",
+  "description": "panier en osier, pain et vin, pique-nique sur l'herbe",
+  "tags": [
+   "panier",
+   "pique-nique",
+   "repas",
+   "pain"
+  ],
+  "largeur": 1620,
+  "hauteur": 2421,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "IKGYHwbWhPQ",
+  "fichier": "banque/photos/IKGYHwbWhPQ.jpg",
+  "photographe": "Dragon White Munthe",
+  "username": "fotomagi",
+  "theme": "Storytime",
+  "description": "table de fête avec guirlandes lumineuses et bougies",
+  "tags": [
+   "noël",
+   "table",
+   "repas",
+   "lumières",
+   "fête",
+   "couverture"
+  ],
+  "largeur": 1620,
+  "hauteur": 2434,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "TgdGlcJX75A",
+  "fichier": "banque/photos/TgdGlcJX75A.jpg",
+  "photographe": "Libby Penner",
+  "username": "libby_penner",
+  "theme": "Storytime",
+  "description": "couvert de Noël, assiette blanche, bougie rouge, fleurs",
+  "tags": [
+   "noël",
+   "table",
+   "couvert",
+   "bougie",
+   "repas"
+  ],
+  "largeur": 1620,
+  "hauteur": 2446,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "Ay2_l3Ax6Jc",
+  "fichier": "banque/photos/Ay2_l3Ax6Jc.jpg",
+  "photographe": "Erica Marsland Huynh",
+  "username": "partyintheshire",
+  "theme": "Storytime",
+  "description": "bougie allumée à une fenêtre, rue enneigée la nuit",
+  "tags": [
+   "bougie",
+   "fenêtre",
+   "neige",
+   "nuit",
+   "noël",
+   "solitude"
+  ],
+  "largeur": 1620,
+  "hauteur": 2162,
+  "utilisations": [
+   {
+    "video": "v96",
+    "publication": "2026-12-24"
    }
   ]
  }
