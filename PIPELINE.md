@@ -552,3 +552,8 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - YouTube : v92 (Noel, a sortir avant le 24) envoye a 22/12 17:00 avant l'Histoire Vraie du jour, qui passe au 23/12 17:00 (exception de date, l'ordre de priorite reste valable).
 - Versets utilises en plus (regle des 60 jours) : Matthieu 1:20 (23/12), Esaie 56:10 (Liam ep7, 24/12).
 - Credits au 22/12 16:10 : ElevenLabs 20 554 (seuil 23 jours x 890 = 20 470 : ca tient, de justesse) ; Kling 596 (Liam ~8 x 50 = 400 + Ayle t'encourage ~4 x 50 = 200 jusqu'au 20/01 : il manque ~4 credits, aucun clip Histoire Vraie).
+
+## NOTES DU 23/12 (tache de production)
+- v96 Storytime (jeudi 24/12 16:00) : rotation Storytime (apres v89 Motivation et v92 Humour). Credits ElevenLabs 20 236 au 23/12 15:00 (seuil 22 jours x 890 = 19 580 : ca tient). Kling non utilise (596).
+- YouTube : seulement 2 creneaux libres (23/12 17:00 et 24/12 09:00) ; v96 (video du jour, sujet de Noel) passe devant v90, qui sort au plus tot le 24/12 17:00.
+- generic_build : les temps de CAPS et FINS sont les temps de la VOIX (VO est ajoute par le script) ; les temps des scenes (T) et des HOOKS sont les temps de la video.

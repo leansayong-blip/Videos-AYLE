@@ -88,8 +88,11 @@ Regles :
 - 27/12 05:00 : Biblique v93 « Tu as deja prevu ta sortie. » Matthieu 1:20 (post 5ead4399, publication 4853556d-373e-4077-b976-a3b580100139) - PROGRAMME (22/12)
 - Note 22/12 : aucun echec TikTok (liste vidIQ du 22/12 au 26/12 : tout « scheduled »).
 
+- 27/12 11:00 : Storytime v96 « Perdue le soir de Noel » (post 3fe7a291, publication 200d7c44-e6dd-4e78-8a56-3bded557efac) - PROGRAMME (23/12)
+- Note 23/12 : aucun echec TikTok du 20/12 au 23/12.
+
 ## Creneaux reserves / prochain creneau libre
 - 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 27/12 11:00, puis 28/12 05:00, 29/12 11:00, 30/12 05:00, ... dans l'ordre de production (28/12 13:00 USA, 29/12 05:00 Liam ep. 8 et 27/12 19:00 France restent reserves).
-- Retard TikTok : 1 a 4 jours (v95 Liam : Instagram 24/12, TikTok 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12, soit 4 jours).
+- PROCHAIN CRENEAU LIBRE : 28/12 05:00, puis 29/12 11:00, 30/12 05:00, 30/12 11:00, ... dans l'ordre de production (28/12 13:00 USA, 29/12 05:00 Liam ep. 8 et 27/12 19:00 France restent reserves).
+- Retard TikTok : 1 a 4 jours (v95 Liam : 24/12 -> 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12 ; v96 : 24/12 -> 27/12, 3 jours).
