@@ -557,3 +557,9 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - v96 Storytime (jeudi 24/12 16:00) : rotation Storytime (apres v89 Motivation et v92 Humour). Credits ElevenLabs 20 236 au 23/12 15:00 (seuil 22 jours x 890 = 19 580 : ca tient). Kling non utilise (596).
 - YouTube : seulement 2 creneaux libres (23/12 17:00 et 24/12 09:00) ; v96 (video du jour, sujet de Noel) passe devant v90, qui sort au plus tot le 24/12 17:00.
 - generic_build : les temps de CAPS et FINS sont les temps de la VOIX (VO est ajoute par le script) ; les temps des scenes (T) et des HOOKS sont les temps de la video.
+
+## NOTES DU 24/12 (tache de production)
+- Connecteur Unsplash en panne (503) tout le run ; unsplash.com et api.unsplash.com bloques par le reseau (seul images.unsplash.com passe) et WebFetch refuse unsplash.com. v97 et v98 faites avec la banque (regle des 14 jours assouplie a 6 jours). Si ca recommence : banque d'abord, et prevenir Leans (il peut ajouter unsplash.com aux domaines autorises).
+- Versets utilises en plus (regle des 60 jours) : 2 Corinthiens 9:15 (25/12). Concept japonais suivant : shoganai (shikata ga nai) le vendredi 01/01.
+- Credits au 24/12 : ElevenLabs ~19 774 (seuil 21 jours x 890 = 18 690 : ca tient) ; Kling 596.
+- TikTok : etiquettes de marque sur les objets anciens (machines a ecrire : Underwood, Royal...) a flouter.

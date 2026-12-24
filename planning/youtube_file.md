@@ -84,8 +84,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 23/12 15:10 (tache de production) : 2 envois TheOne programmes (quota du 23/12 : 2 sur 3 ; pas d'autre creneau libre : jeudi 03:00 a moins de 3 h de Liam 05:55) : v94 Histoire Vraie treve de Noel 1914 23/12 17:00 (jyldMM_Ev0Y ; [fr] OK 22/12), v96 Storytime « Perdue le soir de Noel » 24/12 09:00 (bSZtOf2eFSQ ; [fr] OK 23/12 ; video du jour et sujet de Noel, passe devant v90). Prives jusqu'a l'heure. v90 attend (prochain creneau : 24/12 17:00).
 
+- 24/12 14:50-15:15 (tache de production) : 3 envois TheOne programmes (quota du 24/12 utilise) : v90 Chiffres en clair 1 24/12 17:00 (Q5pRZqhrItk ; [fr] OK 21/12), v97 2 Corinthiens 9:15 25/12 03:00 (HiPCsUZ_7u0 ; [fr] OK 24/12), v98 Wabi-sabi 25/12 09:00 (aMiTQZHeZrQ ; [fr] OK 24/12). Prives jusqu'a l'heure.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v90 Chiffres en clair 1 (post e4fdf01f-0107-4dd4-9963-d73e128b893d, publication TheOne c0081a66-0d8c-4a32-a50c-e7969c1bc7f3 ; [fr] OK 21/12) : 24/12 17:00 (le brouillon porte encore publishAt 24/12 09:00 : refaire draft_update avec le nouveau creneau avant de publier)
+(vide)
 
 ## File A : retard TheOne
 (vide)
@@ -119,3 +121,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°55 : v94 Histoire Vraie treve de Noel 1914 (post 7aef323a, publication Ayle&Co 7229a66f-ddd6-4c4c-864b-389559c6eee0 ; [fr] OK 22/12) - apres sa sortie TheOne
 - n°56 : v96 Storytime « Perdue le soir de Noel » (post 3fe7a291, publication Ayle&Co 0fe96fe2-6425-4ae3-aff2-b91861ac57bc ; [fr] OK 23/12) - apres sa sortie TheOne ; perime apres Noel
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
+- n°57 : v97 Biblique 2 Corinthiens 9:15 (post 707bad28, publication Ayle&Co 4d521db9-7b5b-4b6d-b893-ceb9fd49cd87 ; [fr] OK 24/12) - apres sa sortie TheOne ; sujet de Noel
+- n°58 : v98 Wabi-sabi (post bd343d2e, publication Ayle&Co 3ff27181-0c8d-4db2-8cd1-eb222ea6b6a0 ; [fr] OK 24/12) - apres sa sortie TheOne
