@@ -563,3 +563,10 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Versets utilises en plus (regle des 60 jours) : 2 Corinthiens 9:15 (25/12). Concept japonais suivant : shoganai (shikata ga nai) le vendredi 01/01.
 - Credits au 24/12 : ElevenLabs ~19 774 (seuil 21 jours x 890 = 18 690 : ca tient) ; Kling 596.
 - TikTok : etiquettes de marque sur les objets anciens (machines a ecrire : Underwood, Royal...) a flouter.
+
+## NOTES DU 25/12 (tache de production)
+- Samedi = pas de Biblique (4 par semaine : mardi, mercredi, vendredi, dimanche). Seule video du samedi 26/12 : Histoire Vraie v99 (casse de Nice 1976), Unsplash seul (banque).
+- Connecteur Unsplash encore en panne (503) tout le run : v99 faite avec la banque (regle des 14 jours assouplie). La banque manque de sujets precis (pas de manoir, d'Enigma, de journal, de billets en francs) : le sujet Bletchley Park (faits deja verifies, voir planning/2026-12-26.md) attend le retour d'Unsplash.
+- Melodies Divines n°1 (dimanche 27/12) : paroles dans planning/musique.md, en attente de validation de Leans ; rien n'est cree sur Suno avant son accord.
+- Artifact Business VYLE : c'est maintenant un artifact type « Data » (slug 6882b15b-23bb-4459-8a15-ab07069cb4da), journal = document datasets/videos -> blob videos.json (taille > 1 Mo avec les apercus base64, trop lourd a relire a chaque run). Non mis a jour depuis le 22/12. A decider avec Leans : alleger (sans apercus) ou abandonner la mise a jour quotidienne.
+- Credits au 25/12 : ElevenLabs ~19 360 (seuil 20 jours x 890 = 17 800 : ca tient) ; Kling 596 (non utilise).
