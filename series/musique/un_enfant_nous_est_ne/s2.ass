@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:03.08,L,,0,0,0,,{\fad(150,150)}Pas dans un palais, pas sous les projecteurs
+Dialogue: 0,0:00:03.60,0:00:06.42,L,,0,0,0,,{\fad(150,150)}Dans une mangeoire, le Roi a pris sa place
+Dialogue: 0,0:00:06.27,0:00:09.58,L,,0,0,0,,{\fad(150,150)}Il est venu pour ceux qu'on oublie
+Dialogue: 0,0:00:09.34,0:00:12.72,L,,0,0,0,,{\fad(150,150)}Pour celui qui pleure quand la fête est finie
+Dialogue: 0,0:00:13.19,0:00:16.39,L,,0,0,0,,{\fad(150,150)}{\c&H46C8FF&}Un enfant nous est né{\c&HFFFFFF&}, un Fils nous est donné
+Dialogue: 0,0:00:16.27,0:00:19.30,L,,0,0,0,,{\fad(150,150)}Admirable, Conseiller, Dieu puissant
+Dialogue: 0,0:00:19.32,0:00:23.05,L,,0,0,0,,{\fad(150,150)}Père éternel, {\c&H46C8FF&}Prince de la paix{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.17,0:00:26.31,L,,0,0,0,,{\fad(150,150)}Sur ses épaules, il porte le poids
+Dialogue: 0,0:00:26.44,0:00:29.22,L,,0,0,0,,{\fad(150,150)}La {\c&H46C8FF&}lumière{\c&HFFFFFF&} brille dans la nuit
+Dialogue: 0,0:00:29.79,0:00:32.97,L,,0,0,0,,{\fad(150,150)}Et la nuit ne l'a pas éteinte
