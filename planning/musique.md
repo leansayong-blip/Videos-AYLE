@@ -1,6 +1,6 @@
 # Musiques Ayle &Co (Suno) : journal et versets
 
-## Melodies Divines by Ayle&Co n°1 : dimanche 27/12/2026 21:00 (paroles ecrites le 25/12, EN ATTENTE DE VALIDATION DE LEANS)
+## Melodies Divines by Ayle&Co n°1 : dimanche 27/12/2026 21:00 (paroles VALIDEES par Leans le 25/12 au soir)
 - Titre propose : « Un enfant nous est né »
 - Versets (references a noter, sens fidele) : Esaie 9:5 (LSG 1910 : « Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l'appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix. ») ; Luc 2:8-14 (les bergers, « Ne craignez point ; car je vous annonce une bonne nouvelle, qui sera pour tout le peuple le sujet d'une grande joie », « Gloire à Dieu dans les lieux très hauts, Et paix sur la terre ») ; Jean 1:5 (« La lumière luit dans les ténèbres, et les ténèbres ne l'ont point reçue. »). Traduction Louis Segond 1910 (domaine public).
 - Style Suno propose : trap louange gospel francais, piano chaleureux, choeur doux, 808 discret, 76 BPM, voix masculine chaude et posee, refrain qui monte.
@@ -61,3 +61,8 @@ Un Fils nous est donné
 
 - Etapes apres validation : Suno audio-create (custom, 1 appel = 2 versions), choix par audio-analysis, son via audio-download (1er des 2 telechargements gratuits de decembre si non utilise), image Kling (~2 credits), video complete + 2 shorts de 35 s, apercu a Leans, puis programmation TikTok + Instagram @laterreduprince (jamais YouTube, jamais @ayraconte).
 - Delai : si la validation arrive apres samedi 26/12 midi, la sortie passe au dimanche suivant (03/01) ou a la date choisie par Leans.
+
+- 25/12 soir : chanson creee sur Suno (1 appel, 2 versions, 10 credits sur 100, modele v6-mini). Version retenue : ef5637ec-b020-4675-864a-6593ff29d494 (178 s, si bemol majeur, 73 BPM, piano, structure propre : intro / couplet 1 / refrain 38,7-56,1 s / couplet 2 / refrain 87,2-121,4 s / pont 121,4-137,8 s / refrain final 137,8-152,1 s / outro). Ecartee : 042a6f73-faa6-4b70-8562-8a4af550ab7b (184 s, guitare a la place du piano, ton plus « romantique », structure moins nette).
+- Son : 0 credit de telechargement Suno (plan gratuit) et cdn1/cdn2.suno.ai bloques par le reseau -> Leans doit telecharger la version retenue dans l'app Suno et l'envoyer en m4a dans le chat.
+- Cover : image Kling (2 credits, recuperee via vidIQ : upload_image + compose de 2 s, 2 credits vidIQ) ; affiche series/musique/un_enfant_nous_est_ne/poster.jpg.
+- Chanson <= 3 min : complete partout. Shorts prevus : short 1 = refrain final + pont (121,4 s -> ~156 s, demarre sur « Gloire à Dieu ») ou refrain 1 (38,7 s) ; short 2 = l'autre. Sorties proposees : complete dim 27/12 21:00, short 1 lun 28/12 21:00, short 2 mar 29/12 21:00 (Instagram @laterreduprince + TikTok, jamais YouTube).
