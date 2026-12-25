@@ -86,6 +86,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 24/12 14:50-15:15 (tache de production) : 3 envois TheOne programmes (quota du 24/12 utilise) : v90 Chiffres en clair 1 24/12 17:00 (Q5pRZqhrItk ; [fr] OK 21/12), v97 2 Corinthiens 9:15 25/12 03:00 (HiPCsUZ_7u0 ; [fr] OK 24/12), v98 Wabi-sabi 25/12 09:00 (aMiTQZHeZrQ ; [fr] OK 24/12). Prives jusqu'a l'heure.
 
+- 25/12 15:10 (tache de production) : 3 envois programmes (quota du 25/12 utilise) : Liam ep4 v71 Ayle&Co 25/12 17:00 (qAPS0OKdmr0, publication 83b0836c ; [fr] OK 14/12), Biblique v72 Galates 6:9 Ayle&Co 26/12 03:00 (zjHvaxoTqME, publication 0d6fe092 ; [fr] OK 14/12), v99 Histoire Vraie casse de Nice TheOne 26/12 09:00 (60t7Jo3GXwY ; [fr] OK 25/12). Prives jusqu'a l'heure.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 (vide)
 
@@ -93,8 +95,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-- n°30 : v71 Liam ep4 (post 4965ad2c, publication Ayle&Co 83b0836c-eba4-46bc-a565-716ce2d356ab ; [fr] OK 14/12)
-- n°31 : v72 Biblique Galates 6:9 (post d2ca46cb, publication Ayle&Co 0d6fe092-942d-4667-9a47-28fe39c0687d ; [fr] OK 14/12)
 - n°32 : v73 Motivation (post 942da891, publication Ayle&Co fd0abc05-0c94-49fb-ba6e-c24ccf30c7e5 ; [fr] OK 14/12)
 - n°33 : v75 Biblique Matthieu 11:28 (post 4cd65f72, publication Ayle&Co dd936929-ce19-4379-9b11-075ec1a1aeb0 ; [fr] OK 15/12)
 - n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
@@ -123,3 +123,4 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 (Ajouter ici chaque nouvelle video, dans l'ordre de sortie sur TheOne.)
 - n°57 : v97 Biblique 2 Corinthiens 9:15 (post 707bad28, publication Ayle&Co 4d521db9-7b5b-4b6d-b893-ceb9fd49cd87 ; [fr] OK 24/12) - apres sa sortie TheOne ; sujet de Noel
 - n°58 : v98 Wabi-sabi (post bd343d2e, publication Ayle&Co 3ff27181-0c8d-4db2-8cd1-eb222ea6b6a0 ; [fr] OK 24/12) - apres sa sortie TheOne
+- n°59 : v99 Histoire Vraie casse de Nice 1976 (post be2e6775, publication Ayle&Co 8edbca6b-ea22-4856-8452-58ccfdf68011 ; [fr] OK 25/12) - apres sa sortie TheOne

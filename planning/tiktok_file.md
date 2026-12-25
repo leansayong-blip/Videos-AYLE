@@ -93,9 +93,12 @@ Regles :
 - 28/12 05:00 : Biblique v97 « Rien pour toi sous le sapin ? » 2 Corinthiens 9:15 (post 707bad28, publication 6cbce96a-f159-4b25-bd2e-2a9b5ab6779e) - PROGRAMME (24/12)
 - 29/12 11:00 : Concept japonais v98 « Wabi-sabi » (post bd343d2e, publication 324a89fb-0538-4081-98e2-0e2ef24bbe5d) - PROGRAMME (24/12)
 - Note 24/12 : aucun echec TikTok du 21/12 au 24/12 (v89 et v92 sorties le 24/12).
+- 30/12 05:00 : Histoire Vraie v99 « Ils ont vide une banque sans un coup de feu » (post be2e6775, publication 1ebcfb0d-a681-439e-987d-1878bed84983) - PROGRAMME (25/12)
+- Note 25/12 : aucun echec TikTok du 24/12 au 25/12 (v95 Liam ep7 et v91 sorties le 25/12).
 
 ## Creneaux reserves / prochain creneau libre
 - 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : reserve USA ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : reserve France ; 29/12 05:00 : reserve Liam ep. 8.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE : 30/12 05:00, puis 30/12 11:00, 31/12 05:00, 31/12 11:00, ... dans l'ordre de production (28/12 13:00 USA, 29/12 05:00 Liam ep. 8, 27/12 19:00 France, 31/12 20:00 Ayle t'encourage ep. 2 restent reserves ; 01/01 05:00 pour Liam ep. 9 du jeudi 31/12).
+- PROCHAIN CRENEAU LIBRE : 30/12 11:00, puis 31/12 05:00, 31/12 11:00, 01/01 11:00, ... dans l'ordre de production (28/12 13:00 USA, 29/12 05:00 Liam ep. 8, 27/12 19:00 France, 31/12 20:00 Ayle t'encourage ep. 2 restent reserves ; 01/01 05:00 pour Liam ep. 9 du jeudi 31/12).
+- Retard TikTok (25/12) : v99 26/12 -> 30/12 (4 jours).
 - Retard TikTok (24/12) : v97 25/12 -> 28/12 (3 jours), v98 25/12 -> 29/12 (4 jours). Avant : 1 a 4 jours (v95 Liam : 24/12 -> 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12 ; v96 : 24/12 -> 27/12, 3 jours).
