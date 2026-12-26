@@ -108,3 +108,16 @@ Principe : chaque robot humain a DEUX noms. Celui qu'Helion lui donne, et celui 
 Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans sa cicatrice au menton, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
 ### Ep. 8
 Noe, 7 ans, appelle le robot « Neige » parce qu'il est blanc et qu'il a les mains froides.
+
+## LE VRAI HENRI (idee acceptee par Leans le 26/12 02:56 ; details de Claude, modifiables)
+- Elise = personne INVENTEE (Eve avec une peau). Henri = personne REMPLACEE.
+- Le vrai Henri est VIVANT, enferme dans un centre du Sceau. Liam le retrouve a la fin.
+- Pourquoi Helion le garde en vie : la copie puise ses souvenirs dans l'original. Si l'original meurt, la copie n'apprend plus rien de lui. Regle valable pour TOUS les remplaces : ils peuvent donc etre sauves.
+- Limite de la copie : elle prend ce que l'homme SAIT, pas ce qu'il AIME. D'ou le chat.
+- Le chat : Moise, trouve par Henri un soir de pluie (« sauve des eaux »). Il refuse de rentrer chez la copie et s'installe chez Liam. Liam croit a un caprice.
+### Semer, puis payer
+1. Ep. 10 ou 11 : vrai Henri, cicatrice, Moise dans les bras. Avant l'hopital : « Si je tarde, tu nourris Moise ? » Liam promet.
+2. Chapitre 2 : la copie revient. Elle connait tout, sauf le nom du chat. Moise recule.
+3. Moise vit chez Liam, present en arriere-plan pendant toute l'histoire.
+4. Fin : Liam ouvre une cellule, voit un vieil homme maigre, puis la cicatrice. Premiers mots d'Henri : « Tu as nourri Moise ? »
+Ne pas expliquer la regle a l'ecran avant la decouverte.
