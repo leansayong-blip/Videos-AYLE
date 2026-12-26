@@ -94,6 +94,7 @@ Avant CHAQUE publication ou reprogrammation : passer le texte dans `python3 outi
 
 
 ## Descriptions et hashtags (demande de Leans, 16/11/2026 : maximiser la portée, hashtags pertinents)
+**26/12 : TikTok limite aussi à 5 hashtags (capture de Leans). MAXIMUM 5 hashtags sur toutes les plateformes, #ayleco compris ; supprimer #pourtoi en premier.**
 Constat 2026 : Instagram limite les posts et Reels à **5 hashtags maximum** ; YouTube ignore tous les hashtags au-delà de 15 ; sur TikTok et Shorts, la pertinence compte plus que le nombre. Les mots-clés dans le texte comptent autant que les hashtags (Instagram et TikTok fonctionnent comme des moteurs de recherche).
 - **Toutes plateformes** : 1re ligne = accroche (vue avant « plus »), avec le mot-clé principal du sujet ; puis une question qui pousse à commenter ; 1 phrase d'appel à s'abonner. Hashtags à la fin, tous liés au contenu. Pas de #viral ; #fyp seulement sur TikTok (1 maximum).
 - **YouTube Shorts** : titre ≤ 70 caractères, accroche + mot-clé, `#shorts` en fin de titre. Description : accroche (2 lignes), question, abonnement, crédits photographes, puis **3 à 5 hashtags** (les 3 premiers s'affichent au-dessus du titre : #shorts + 1 de niche + #ayleco). Champ tags (invisible) : 10 à 12 mots-clés (larges + niche + expressions longues).

@@ -9,5 +9,7 @@ P=[r"\b(?:aide|assistance|help)\s+(?:de\s+|d['’]\s*|of\s+)"+IA,
 bad=[m.group(0) for x in P for m in re.finditer(x,t,re.I)]
 bad+=re.findall(r"\b(?:elevenlabs|vidiq|kling|suno|claude|chatgpt|unsplash|pexels|reddit|ai-generated)\b",t,re.I)
 bad+=re.findall(r"#(?:ia|ai|aigenerated|aiart|madewithai)\b",t,re.I)
+n=len(re.findall(r"#\w+",t))
+if n>5: bad.append(f"{n} hashtags, maximum 5")
 if bad: print("REFUSE :",bad); sys.exit(1)
 print("OK")
