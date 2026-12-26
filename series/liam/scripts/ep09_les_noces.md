@@ -24,5 +24,13 @@ A NE PAS DIRE : « conscients », « amoureux », « evades » (rapport : erreur
 ## Verset (a reverifier mot a mot, LSG 1910)
 Genese 6:2 : les fils de Dieu et les filles des hommes (les Veilleurs de la serie).
 
-## Clip Kling (5 s, Liam seul, bouche fermee, sans son)
-Liam la nuit devant un ecran, reflets de lanternes dorees sur le visage, puis la lumiere vire au blanc froid. Mara : de dos ou silhouette.
+## Images (Leans, 26/12 02:13 : s'inspirer d'une image de mariage de robots)
+Idee a reprendre : deux robots humanoides blancs qui se marient, une petite robote « leur fille », des robots invites.
+Scene ORIGINALE, ne pas copier l'image envoyee (ni la composition, ni l'arche de roses, ni la demande a genoux) et AUCUN logo ni nom d'entreprise :
+- Decor : la nuit, un pavillon de bois au bord d'un lac, lanternes dorees sur l'eau, brume.
+- Les maries debout face a face, mains jointes, vus de profil ; tenues ceremonielles sobres rouge profond et or ; la petite tient une lanterne.
+- Robots : le modele de la serie (humanoides blancs, visage lisse sans traits).
+- Dernier plan : le fond de la salle, une silhouette de lumiere blanche parmi les invites (le dix-huitieme), jamais nette.
+- C'est le monde virtuel vu sur l'ecran de Liam : leger grain d'ecran, car a l'ep. 9 un seul robot reel existe (ep. 8).
+Kling : 1 clip de 5 s (~50 credits) en plusieurs plans : mariage au bord du lac, la petite a la lanterne, la lumiere au fond. + 1 image Kling (2 credits) pour la couverture. Prompt : « no brand logos, no text, nobody speaks », enable_audio false.
+Liam devant son ecran la nuit : plan d'un clip precedent si disponible, sinon photo.
