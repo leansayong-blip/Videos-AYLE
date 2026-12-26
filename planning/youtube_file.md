@@ -90,7 +90,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 25/12 15:10 (tache de production) : 3 envois programmes (quota du 25/12 utilise) : Liam ep4 v71 Ayle&Co 25/12 17:00 (qAPS0OKdmr0, publication 83b0836c ; [fr] OK 14/12), Biblique v72 Galates 6:9 Ayle&Co 26/12 03:00 (zjHvaxoTqME, publication 0d6fe092 ; [fr] OK 14/12), v99 Histoire Vraie casse de Nice TheOne 26/12 09:00 (60t7Jo3GXwY ; [fr] OK 25/12). Prives jusqu'a l'heure.
 
-- 26/12 15:12-15:35 (tache de production) : 3 envois TheOne programmes (quota du 26/12 utilise) : v102 Psaume 40:3 27/12 03:00 (i5IUt77mll4 ; [fr] OK 26/12), v100 Liam ep8 28/12 05:55 (sytAEVZkcOg ; [fr] OK 26/12), v101 We The People Weekly France n°4 27/12 19:00 (publication ab98cddc ; [fr] OK 26/12). Prives jusqu'a l'heure. Creneaux 26/12 17:00 et 27/12 09:00 laisses vides (quota garde pour Liam et France). v103 Motivation attend (prochain creneau : 27/12 17:00).
+- 26/12 15:12-15:35 (tache de production) : 3 envois TheOne programmes (quota du 26/12 utilise) : v102 Psaume 40:3 27/12 03:00 (i5IUt77mll4 ; [fr] OK 26/12), v100 Liam ep8 28/12 05:55 (sytAEVZkcOg ; [fr] OK 26/12), v101 We The People Weekly France n°4 27/12 19:00 (3jjpycs1DCY ; [fr] OK 26/12). Prives jusqu'a l'heure. Creneaux 26/12 17:00 et 27/12 09:00 laisses vides (quota garde pour Liam et France). v103 Motivation attend (prochain creneau : 27/12 17:00).
 
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 - v103 Motivation « Ta liste de 10 resolutions ? » (post feaae6e7-943f-413c-8914-f2574c000c4f, publication TheOne fa862ccd-63e8-4f1f-be33-4d65f1f23b72 ; [fr] OK 26/12) -> 27/12 17:00 (apres sa sortie Instagram 16:00)
