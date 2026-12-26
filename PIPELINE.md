@@ -597,3 +597,10 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Jamais fixes a l'ecran : zoom lent, panoramique ou parallaxe, 2 a 4 s. Rapatrier les 5 images en UN seul vidiq_compose (~5 s, 2 credits vidIQ).
 - Mara, Theo, Adrien, Billy, Marie, la mere : pas encore de reference _pad. Avant leur premier plan de visage, creer la reference ; d'ici la, silhouette ou de dos. Mara apparait a l'ep. 9 : preparer mara_*_pad.jpg depuis personnages/.
 - Budget jusqu'au 20/01 (594 credits le 26/12) : 7 Liam x 60 = 420, 3 Ayle t'encourage x 50 = 150, covers musique ~6 : total ~576. Marge ~18 : AUCUN autre usage de Kling, pas de second essai de clip.
+
+## NOTES DU 26/12 (tache de production)
+- Kling : les URL raw.githubusercontent.com des references kling_ref sont acceptees aussi par image_to_image (kling-image-v4_0), pas besoin de file_upload. Rapatriement : UN vidiq_compose (clip 5 s keepNativeAudio false + 5 images de 1 s, 3 credits vidIQ), puis decoupe locale (clip = 0-5 s, image k = frame a 5+k-0,9 s).
+- Silence au moment cle (Liam) : couper la voix a l'endroit voulu et inserer 1,2 s de silence (ffmpeg concat) ; dans le cfg, decaler les temps avec S(t) (voir cfg_2026-12-26/v100.py).
+- Versets utilises en plus (regle des 60 jours) : Psaume 40:3 (27/12), Matthieu 24:24 (Liam ep8, 28/12).
+- Connecteur Unsplash toujours en panne (503) : tout fait avec la banque (regle des 14 jours assouplie). La banque n'a ni hopital interieur, ni timbre, ni gaz, ni dentiste : chiffres en gros a l'ecran a la place.
+- Credits au 26/12 : ElevenLabs ~17 640 (seuil 19 jours x 890 = 16 910 : ca tient) ; Kling 532 (Liam 6 x 60 = 360 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~22).
