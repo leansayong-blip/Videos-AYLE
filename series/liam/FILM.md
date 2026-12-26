@@ -37,3 +37,14 @@ But : a la fin de la serie, reprendre tous les scripts et les readapter en un vr
 - L'enlevement prend Billy et Marie ensemble : deux tasses encore chaudes sur la table, la Bible ouverte.
 - Ne pas presenter la richesse comme une recompense de la foi : elle vient du travail et de l'honnetete.
 - Ages a fixer (Ejay a 52 ans : parents ~75-80 ans). Visages de reference a creer avant leur premier episode.
+
+## DIRECTION DRAMATIQUE (26/12 02:23, demande de Leans : concret, realiste, coherent, emouvant, cinema, divin)
+Version complete dans la bible (Claude Docs), section « Direction dramatique : la série et le film ». A lire avant chaque episode.
+- Theme unique : QUI VEILLE SUR TOI ? (GAIA, les Veilleurs, Lea, Ejay « le gardien », Billy qui prie ; reponse finale Psaume 121:4-5 LSG).
+- Defaut de Liam : le silence, qui coute de plus en plus cher (ep. 2, 5, 7, 9). Ep. 11 : il decide enfin de parler, trop tard.
+- Un choix de Liam par episode ; un silence complet au moment cle ; le mal seduit d'abord ; or chaud / bleu froid / blanc trop pur.
+- Bible d'Ejay : cadeau de Billy, sur son bureau. Celle de Billy reste chez les parents.
+## EP. 8 « Le premier hôpital » (lundi 28/12), consignes
+- La mere de Liam et Lea est morte une nuit dans un couloir d'hopital, faute de quelqu'un pour la surveiller (Liam 13 ans, Lea 5 : un an avant la nuit de l'orage, ep. 6). Une ou deux phrases sobres : c'est pour ca qu'il a cree une machine qui ne dort jamais. PROPOSITION de Claude, incluse par defaut sauf si Leans refuse.
+- La nuit, un enfant arrete de respirer ; personne ne le voit ; le robot, lui, veille. Le bien est REEL. Lea est infirmiere : elle est presente et remarque un detail qui derange (le robot s'est leve AVANT l'alarme).
+- Fin : le monde fete le robot (raccord ep. 9). Choix de Liam : il demande comment le robot savait, ou il se laisse applaudir. Il se laisse applaudir.

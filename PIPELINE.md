@@ -572,6 +572,7 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Credits au 25/12 : ElevenLabs ~19 360 (seuil 20 jours x 890 = 17 800 : ca tient) ; Kling 596 (non utilise).
 
 ## LIAM EP. 9 = « LES NOCES » (idee de Leans, 26/12 02:12)
+- Avant TOUT episode de Liam : lire series/liam/FILM.md (direction dramatique, consignes ep. 8).
 - Jeudi 31/12 05:55 : utiliser le script series/liam/scripts/ep09_les_noces.md (il remplace et integre l'ep. 9 « Mara » de la bible). Ep. 8 (lundi 28/12) inchange : « Le premier hopital ». Ep. 10 « Le nom » : le dix-neuvieme invite, sans nom, donne son nom : Azael. Si Leans demande une modification du script, elle prevaut.
 
 ## LIAM : EXIGENCE DE SCENARIO ET DE MISE EN SCENE (Leans, 26/12 02:15), pour TOUS les episodes
