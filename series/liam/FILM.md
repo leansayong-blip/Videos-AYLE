@@ -70,3 +70,12 @@ Priorite : robot de la serie, mere de Liam, pere de Liam, Billy, Marie, puis Aza
 - azael_portrait_pad / azael_pied_pad : homme jeune, peau noire, tresses plaquees, yeux blancs, tunique blanche a col droit. Remplace l'Azael voile de la planche 2.
 - Mise en scene d'Azael : ne pas le montrer en entier trop tot. Ep. 9 : silhouette lumineuse floue. Ep. 10 : contre-jour, puis les yeux et la moitie du visage, au moment ou il dit son nom. Visage complet : reserve a un moment fort plus tard.
 - Il se presente comme un proche, calme, bienveillant : jamais menacant.
+
+## Generations de robots (Leans, 26/12 02:46 : robots vraiment humains, hommes, femmes, cheveux, habits, facon grand film de SF)
+Design ORIGINAL, sans copier un film existant.
+- GENERATION 1, blanche (ep. 4 a 11) : le premier corps, deja montre blanc a l'ep. 4. Ep. 8 : meme robot blanc, yeux ouverts, en tenue d'hopital simple (blouse claire).
+- GENERATION 2, humaine (a partir du chapitre 2, ep. 12, lundi 11/01) : peau, cheveux, habits, hommes et femmes, impossibles a distinguer. Raccord : la « peau synthetique » est dans les plans du reve des l'ep. 3. Raison dans l'histoire : le public a peur du blanc, Victor demande des visages « pour rassurer ».
+- Signes pour les reconnaitre (a semer sans expliquer) : pas de buee quand il fait froid ; ils clignent trop rarement ; aucune cicatrice ; la nuit, tous tournes vers le sol.
+- Sous la peau abimee : metal sombre et lumiere, jamais de sang.
+- Nouveau ressort : on ne sait plus qui est humain. Prevoir un personnage secondaire revele robot.
+- References a creer (prompt donne a Leans le 26/12).
