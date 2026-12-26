@@ -99,7 +99,7 @@ Principe : chaque robot humain a DEUX noms. Celui qu'Helion lui donne, et celui 
 | robot_infirmiere | Elise Morand | infirmiere de nuit, collegue de Lea, trop parfaite | Sariel (la lune) |
 | robot_securite / abime | Anton Reiss | bras droit de Mara, traque Liam ; endommage au chapitre 7, sa vraie nature eclate | Gadreel (les armes) |
 | robot_bureau | Hana Sato | assistante de Victor ; reecrit les archives et efface les preuves | Penemue (l'ecriture) |
-| robot_ouvrier | Joseph Kanda | chef de chantier aime de tous ; construit les centres du Sceau | Baraqiel (l'eclair) |
+| robot_ouvrier | Joseph Kanda | chef de chantier aime de tous ; construit les centres du Sceau | Baraqiel (l'astrologie : lire le destin dans les astres) |
 | robot_voisin | Henri Morel | voisin de Liam, passionne d'etoiles | Kokabiel (les etoiles) |
 | mere | Anne Manasse | mere de Liam et Lea, morte a 38 ans | - |
 | pere | Ezechias Manasse, dit Zek | pere, gardien de nuit. Clin d'oeil : dans la Bible, le roi Manasse est le fils d'Ezechias (2 Rois 20:21) | - |
