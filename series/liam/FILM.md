@@ -48,3 +48,7 @@ Version complete dans la bible (Claude Docs), section « Direction dramatique : 
 - La mere de Liam et Lea est morte une nuit dans un couloir d'hopital, faute de quelqu'un pour la surveiller (Liam 13 ans, Lea 5 : un an avant la nuit de l'orage, ep. 6). Une ou deux phrases sobres : c'est pour ca qu'il a cree une machine qui ne dort jamais. PROPOSITION de Claude, incluse par defaut sauf si Leans refuse.
 - La nuit, un enfant arrete de respirer ; personne ne le voit ; le robot, lui, veille. Le bien est REEL. Lea est infirmiere : elle est presente et remarque un detail qui derange (le robot s'est leve AVANT l'alarme).
 - Fin : le monde fete le robot (raccord ep. 9). Choix de Liam : il demande comment le robot savait, ou il se laisse applaudir. Il se laisse applaudir.
+
+## Visages a creer par Leans (prompts donnes le 26/12 02:28)
+Priorite : robot de la serie, mere de Liam, pere de Liam, Billy, Marie, puis Azael, Michel, un Veilleur sous sa vraie forme, Lea forme angelique.
+- PROPOSITION : le pere de Liam etait gardien de nuit. Il veillait sur des batiments vides la nuit ou sa femme est morte ; c'est aussi pour ca que Lea etait seule la nuit de l'orage (ep. 6).
