@@ -64,3 +64,9 @@ Priorite : robot de la serie, mere de Liam, pere de Liam, Billy, Marie, puis Aza
 - ETEINT : paupieres fermees -> robot_portrait_pad.jpg (comme le premier corps, ep. 4).
 - HABITE par un Veilleur, la nuit : yeux ouverts, faible lueur rouge. A garder pour la fin du chapitre 2 (« le premier robot eteint rouvre les yeux »). Ne pas l'utiliser avant.
 - Kling : 592 credits le 26/12 (marge ~16).
+
+## Casting 3 (Leans, 26/12 02:45) : personnages/planche_casting_3.png -> Billy et Azael VALIDES
+- billy_portrait_pad / billy_pied_pad : 79 ans, voute, cardigan beige. Remplace le Billy de la planche 2.
+- azael_portrait_pad / azael_pied_pad : homme jeune, peau noire, tresses plaquees, yeux blancs, tunique blanche a col droit. Remplace l'Azael voile de la planche 2.
+- Mise en scene d'Azael : ne pas le montrer en entier trop tot. Ep. 9 : silhouette lumineuse floue. Ep. 10 : contre-jour, puis les yeux et la moitie du visage, au moment ou il dit son nom. Visage complet : reserve a un moment fort plus tard.
+- Il se presente comme un proche, calme, bienveillant : jamais menacant.
