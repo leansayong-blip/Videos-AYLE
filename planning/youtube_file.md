@@ -1,3 +1,5 @@
+> **AVANT CHAQUE ENVOI (Leans, 26/12)** : les brouillons deja crees peuvent contenir une phrase sur l'IA. Lire le brouillon (vidiq_social_post_draft_get), passer son texte dans `python3 outils/check_mentions.py`, retirer la phrase avec vidiq_social_post_draft_update si besoin, puis publier avec la NOUVELLE revision.
+
 # YouTube : TheOne prioritaire, Ayle&Co en differe (decision de Leans le 21/11, 23:18)
 Quota vidIQ gratuit : 3 envois YouTube par jour AU TOTAL (toutes chaines), remise a zero 09:00 Paris.
 Regle : chaque jour, les envois servent dans cet ordre :

@@ -1,3 +1,5 @@
+> **AVANT CHAQUE ENVOI (Leans, 26/12)** : les brouillons deja crees peuvent contenir une phrase sur l'IA. Lire le brouillon (vidiq_social_post_draft_get), passer son texte dans `python3 outils/check_mentions.py`, retirer la phrase avec vidiq_social_post_draft_update si besoin, puis publier avec la NOUVELLE revision.
+
 # File TikTok (decisions de Leans du 21/11 et du 22/11 09:36)
 Regles :
 - TOUT ce qui sort sur YouTube sort aussi sur TikTok (en retard, ce n'est pas grave).
