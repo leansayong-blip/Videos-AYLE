@@ -137,3 +137,10 @@ References kling_ref : henri_portrait_pad, henri_chat_pad, henri_pied_pad, moise
 | Regard | sourit avec les yeux | fixe |
 | Moise | dans ses bras | recule |
 La cicatrice ne se voit pas en plan large : prevoir un gros plan du front AVANT l'hopital et un autre au retour. Cicatrice ancienne et claire dans les prompts (pas rouge).
+
+### Origine de la cicatrice (validee par Leans, 26/12 03:00)
+Un soir de pluie, Henri voit un chaton emporte dans un caniveau. Il glisse en l'attrapant et s'ouvre le front. Il garde le chat et l'appelle Moise, « sauve des eaux ». La cicatrice = la preuve de ce qu'il a fait par amour. La copie ne l'a pas : elle sait, elle n'aime pas.
+- A SEMER a l'ep. 11 (jeudi 07/01), en 2 phrases maximum : Liam regarde la cicatrice, Henri raconte en caressant Moise. Puis la promesse : « Si je tarde, tu nourris Moise ? »
+- A PAYER au retour de la copie : gros plan du front lisse, Moise qui recule. AUCUNE explication en voix off.
+- A PAYER a la fin : dans la cellule, Liam reconnait la cicatrice avant l'homme.
+Avant de produire l'ep. 11 : utiliser henri_portrait_pad, henri_chat_pad, moise_chat_pad. La copie n'apparait PAS avant l'ep. 12.
