@@ -52,3 +52,9 @@ Version complete dans la bible (Claude Docs), section « Direction dramatique : 
 ## Visages a creer par Leans (prompts donnes le 26/12 02:28)
 Priorite : robot de la serie, mere de Liam, pere de Liam, Billy, Marie, puis Azael, Michel, un Veilleur sous sa vraie forme, Lea forme angelique.
 - PROPOSITION : le pere de Liam etait gardien de nuit. Il veillait sur des batiments vides la nuit ou sa femme est morte ; c'est aussi pour ca que Lea etait seule la nuit de l'orage (ep. 6).
+
+## Planche de casting 2 (Leans, 26/12 02:39) : personnages/planche_casting_2.png
+- VALIDES comme references (kling_ref/<nom>_portrait_pad.jpg et _pied_pad.jpg) : robot (paupieres fermees = eteint), mere, pere (de Liam et Lea), marie, veilleur (portrait seul : crane nu ; ignorer la crete du profil et les cheveux du plan en pied).
+- A REFAIRE : Billy (parait 55-60 ans, presque identique a Ejay ; il faut 79 ans) ; Azael (voile et pose trop proches des images de la Vierge Marie, ailes en trop), necessaire pour l'ep. 10 (04/01).
+- Michel : armure et cape gardees ; coiffure differente entre les deux vues, a fixer avant la saison 2 ; toujours de dos.
+- Ep. 8 : utiliser robot_*_pad et mere_*_pad (en souvenir, lumiere chaude).
