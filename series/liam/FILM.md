@@ -88,3 +88,23 @@ Design ORIGINAL, sans copier un film existant.
 - Cadrage de structure_f : epaules et visage, de dos, ou en silhouette. Pas de plan sur le buste (public croyant, familles, et ton de la serie).
 - L'oeil du robot abime est blanc-bleu : garder. Le rouge reste reserve aux Veilleurs.
 - Voisin de Liam = robot : PROPOSITION, pas encore validee.
+
+## NOMS ET ROLES (demande de Leans, 26/12 02:52 ; choix de Claude, modifiables)
+Principe : chaque robot humain a DEUX noms. Celui qu'Helion lui donne, et celui du Veilleur qui l'habitera (noms tires du livre d'Henoch, texte ancien hors de la plupart des Bibles : ne jamais dire « la Bible dit »). Le second nom ne se revele qu'apres l'incarnation.
+| Reference | Nom | Role | Veilleur |
+|---|---|---|---|
+| robot (blanc) | Neige | 1er robot d'hopital, ep. 8. Surnom donne par Noe, 7 ans, l'enfant sauve | le premier habite, fin du chapitre 2 |
+| structure_f | Eve | prototype femme d'atelier ; recoit la peau et devient Elise (ep. 12) | - |
+| structure_h | Adam | prototype homme, garde sous cle par Victor : le corps reserve a Azael | Azael |
+| robot_infirmiere | Elise Morand | infirmiere de nuit, collegue de Lea, trop parfaite | Sariel (la lune) |
+| robot_securite / abime | Anton Reiss | bras droit de Mara, traque Liam ; endommage au chapitre 7, sa vraie nature eclate | Gadreel (les armes) |
+| robot_bureau | Hana Sato | assistante de Victor ; reecrit les archives et efface les preuves | Penemue (l'ecriture) |
+| robot_ouvrier | Joseph Kanda | chef de chantier aime de tous ; construit les centres du Sceau | Baraqiel (l'eclair) |
+| robot_voisin | Henri Morel | voisin de Liam, passionne d'etoiles | Kokabiel (les etoiles) |
+| mere | Anne Manasse | mere de Liam et Lea, morte a 38 ans | - |
+| pere | Ezechias Manasse, dit Zek | pere, gardien de nuit. Clin d'oeil : dans la Bible, le roi Manasse est le fils d'Ezechias (2 Rois 20:21) | - |
+| veilleur (pierre fissuree) | Gadreel | vraie forme de celui qui habite Anton | - |
+### Henri, coherence
+Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans sa cicatrice au menton, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
+### Ep. 8
+Noe, 7 ans, appelle le robot « Neige » parce qu'il est blanc et qu'il a les mains froides.
