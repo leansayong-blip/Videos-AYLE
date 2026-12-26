@@ -572,4 +572,12 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Credits au 25/12 : ElevenLabs ~19 360 (seuil 20 jours x 890 = 17 800 : ca tient) ; Kling 596 (non utilise).
 
 ## LIAM EP. 9 = « LES NOCES » (idee de Leans, 26/12 02:12)
-- Jeudi 31/12 05:55 : utiliser le script series/liam/scripts/ep09_les_noces.md (il remplace et integre l'ep. 9 « Mara » de la bible). Ep. 8 (lundi 28/12) inchange : « Le premier hopital ». Ep. 10 « Le nom » : l'invite sans nom du mariage donne son nom, Azael. Si Leans demande une modification du script, elle prevaut.
+- Jeudi 31/12 05:55 : utiliser le script series/liam/scripts/ep09_les_noces.md (il remplace et integre l'ep. 9 « Mara » de la bible). Ep. 8 (lundi 28/12) inchange : « Le premier hopital ». Ep. 10 « Le nom » : le dix-neuvieme invite, sans nom, donne son nom : Azael. Si Leans demande une modification du script, elle prevaut.
+
+## LIAM : EXIGENCE DE SCENARIO ET DE MISE EN SCENE (Leans, 26/12 02:15), pour TOUS les episodes
+- Avant d'ecrire : relire les textes reels des 3 derniers episodes (outils/modeles/cfg_*/v*.py, CAPS) et les notes de continuite. Verifier : qui sait quoi, tu/vous, dates et heures, objets, nombres, lieux.
+- Realisme : chaque evenement a une cause possible dans le monde de la serie (comment l'information arrive, comment une preuve disparait). Aucune facilite.
+- Scenario : une scene, un enjeu, un retournement au milieu, un detail qui prepare un episode futur, une derniere image forte. Montrer au lieu d'expliquer ; dialogues courts.
+- Mise en scene : ecrire un decoupage (plan par plan : cadre, lumiere, mouvement, son) avant de chercher les images ; une palette de couleurs par lieu ; un vrai silence au moment cle.
+- Ranger chaque script dans series/liam/scripts/epNN_titre.md (narration, coherence, decoupage).
+- Ep. 8 (28/12) : finir le soir ou le monde entier fete le robot qui a sauve l'enfant (raccord avec l'ep. 9).
