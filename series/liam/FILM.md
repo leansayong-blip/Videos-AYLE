@@ -105,7 +105,7 @@ Principe : chaque robot humain a DEUX noms. Celui qu'Helion lui donne, et celui 
 | pere | Ezechias Manasse, dit Zek | pere, gardien de nuit. Clin d'oeil : dans la Bible, le roi Manasse est le fils d'Ezechias (2 Rois 20:21) | - |
 | veilleur (pierre fissuree) | Gadreel | vraie forme de celui qui habite Anton | - |
 ### Henri, coherence
-Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans sa cicatrice au menton, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
+Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans la cicatrice qui coupe son sourcil gauche, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
 ### Ep. 8
 Noe, 7 ans, appelle le robot « Neige » parce qu'il est blanc et qu'il a les mains froides.
 
@@ -121,3 +121,8 @@ Noe, 7 ans, appelle le robot « Neige » parce qu'il est blanc et qu'il a les ma
 3. Moise vit chez Liam, present en arriere-plan pendant toute l'histoire.
 4. Fin : Liam ouvre une cellule, voit un vieil homme maigre, puis la cicatrice. Premiers mots d'Henri : « Tu as nourri Moise ? »
 Ne pas expliquer la regle a l'ecran avant la decouverte.
+
+## ROBOTS « PARMI NOUS » (planche de Leans, 26/12 02:56 : planche_robots_humains.png)
+References kling_ref/humain_<nom>_portrait_pad.jpg et _pied_pad.jpg : infirmiere (Elise), securite (Anton), bureau (Hana), ouvrier (Joseph), voisin (copie d'Henri), securite_manteau (Anton en civil).
+- Vie normale : TOUJOURS humain_*. Revelation : robot_* (metal visible), meme visage.
+- humain_voisin = la COPIE d'Henri (aucune cicatrice). Le VRAI Henri a une cicatrice au SOURCIL GAUCHE (pas au menton : la barbe la cacherait). Reference du vrai Henri avec le chat Moise : a recevoir de Leans.
