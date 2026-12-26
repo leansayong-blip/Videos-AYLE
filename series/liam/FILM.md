@@ -79,3 +79,12 @@ Design ORIGINAL, sans copier un film existant.
 - Sous la peau abimee : metal sombre et lumiere, jamais de sang.
 - Nouveau ressort : on ne sait plus qui est humain. Prevoir un personnage secondaire revele robot.
 - References a creer (prompt donne a Leans le 26/12).
+
+## Robots generation 2 (planches de Leans, 26/12 02:52) : ETAT « REVELE »
+- kling_ref/robot_<nom>_portrait_pad et _pied_pad : infirmiere, securite, bureau, ouvrier, voisin, abime (= securite endommage), structure_f et structure_h (corps de metal, avant la peau).
+- Ces images montrent le metal (cou, mains, tempes) : elles servent quand la verite apparait, pas avant.
+- ETAT « PARMI NOUS » (peau intacte, indetectable) : a creer avec le meme visage ; prompt donne a Leans. Meme personne, deux etats : c'est la revelation.
+- structure_f a le visage de l'infirmiere : on peut montrer sa fabrication a l'atelier d'Helion (ep. 12). structure_h : robot masculin d'atelier.
+- Cadrage de structure_f : epaules et visage, de dos, ou en silhouette. Pas de plan sur le buste (public croyant, familles, et ton de la serie).
+- L'oeil du robot abime est blanc-bleu : garder. Le rouge reste reserve aux Veilleurs.
+- Voisin de Liam = robot : PROPOSITION, pas encore validee.
