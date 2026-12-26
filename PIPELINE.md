@@ -570,3 +570,6 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Melodies Divines n°1 (dimanche 27/12) : paroles dans planning/musique.md, en attente de validation de Leans ; rien n'est cree sur Suno avant son accord.
 - Artifact Business VYLE : c'est maintenant un artifact type « Data » (slug 6882b15b-23bb-4459-8a15-ab07069cb4da), journal = document datasets/videos -> blob videos.json (taille > 1 Mo avec les apercus base64, trop lourd a relire a chaque run). Non mis a jour depuis le 22/12. A decider avec Leans : alleger (sans apercus) ou abandonner la mise a jour quotidienne.
 - Credits au 25/12 : ElevenLabs ~19 360 (seuil 20 jours x 890 = 17 800 : ca tient) ; Kling 596 (non utilise).
+
+## LIAM EP. 9 = « LES NOCES » (idee de Leans, 26/12 02:12)
+- Jeudi 31/12 05:55 : utiliser le script series/liam/scripts/ep09_les_noces.md (il remplace et integre l'ep. 9 « Mara » de la bible). Ep. 8 (lundi 28/12) inchange : « Le premier hopital ». Ep. 10 « Le nom » : l'invite sans nom du mariage donne son nom, Azael. Si Leans demande une modification du script, elle prevaut.
