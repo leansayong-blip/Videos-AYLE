@@ -581,3 +581,6 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Mise en scene : ecrire un decoupage (plan par plan : cadre, lumiere, mouvement, son) avant de chercher les images ; une palette de couleurs par lieu ; un vrai silence au moment cle.
 - Ranger chaque script dans series/liam/scripts/epNN_titre.md (narration, coherence, decoupage).
 - Ep. 8 (28/12) : finir le soir ou le monde entier fete le robot qui a sauve l'enfant (raccord avec l'ep. 9).
+
+## LIAM : FUTUR FILM (Leans, 26/12 02:16)
+- La serie sera readaptee en vrai film a la fin. A chaque episode : ecrire le script complet dans series/liam/scripts/, ajouter la ligne du tableau de series/liam/FILM.md, et verifier les elements « a payer » avant d'ecrire. Ne jamais laisser un mystere sans reponse prevue.
