@@ -105,7 +105,7 @@ Principe : chaque robot humain a DEUX noms. Celui qu'Helion lui donne, et celui 
 | pere | Ezechias Manasse, dit Zek | pere, gardien de nuit. Clin d'oeil : dans la Bible, le roi Manasse est le fils d'Ezechias (2 Rois 20:21) | - |
 | veilleur (pierre fissuree) | Gadreel | vraie forme de celui qui habite Anton | - |
 ### Henri, coherence
-Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans sa cicatrice au menton, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
+Le VRAI Henri est humain, voisin de Liam depuis dix ans. Chapitre 2 : il part a l'hopital, tres malade. Il revient gueri, sans sa cicatrice au front, et ne reconnait pas le chat. Liam est heureux pour lui. Le public comprend avant Liam. Semer un vrai Henri chaleureux avant (ep. 10 ou 11), cicatrice et chat visibles.
 ### Ep. 8
 Noe, 7 ans, appelle le robot « Neige » parce qu'il est blanc et qu'il a les mains froides.
 
@@ -125,15 +125,15 @@ Ne pas expliquer la regle a l'ecran avant la decouverte.
 ## ROBOTS « PARMI NOUS » (planche de Leans, 26/12 02:56 : planche_robots_humains.png)
 References kling_ref/humain_<nom>_portrait_pad.jpg et _pied_pad.jpg : infirmiere (Elise), securite (Anton), bureau (Hana), ouvrier (Joseph), voisin (copie d'Henri), securite_manteau (Anton en civil).
 - Vie normale : TOUJOURS humain_*. Revelation : robot_* (metal visible), meme visage.
-- humain_voisin = la COPIE d'Henri (aucune cicatrice). Le VRAI Henri a une cicatrice au MENTON, visible dans la barbe (decision finale).
+- humain_voisin = la COPIE d'Henri (aucune cicatrice). Le VRAI Henri a une cicatrice au FRONT, juste au-dessus du sourcil gauche (decision finale, 02:58).
 
-## VRAI HENRI ET MOISE (planche de Leans, 26/12 02:57 : planche_vrai_henri.png)
+## VRAI HENRI ET MOISE (planche de Leans, 26/12 02:58 : planche_vrai_henri.png ; la version _ancienne, yeux marron, n'est PAS a utiliser)
 References kling_ref : henri_portrait_pad, henri_chat_pad, henri_pied_pad, moise_chat_pad.
 | | Vrai Henri | Copie (humain_voisin) |
 |---|---|---|
-| Menton | cicatrice dans la barbe | rien |
+| Front | cicatrice au-dessus du sourcil gauche | rien |
 | Lunettes | rondes | rectangulaires (« on me les a changees a l'hopital ») |
-| Habits | gilet sans manches, chemise retroussee | pull ferme, impeccable |
+| Habits | vieux gilet beige troue, chemise retroussee | pull ferme, impeccable |
 | Regard | sourit avec les yeux | fixe |
 | Moise | dans ses bras | recule |
-La cicatrice ne se voit pas en plan large : prevoir un gros plan du menton AVANT l'hopital et un autre au retour. Cicatrice ancienne et claire dans les prompts (pas rouge).
+La cicatrice ne se voit pas en plan large : prevoir un gros plan du front AVANT l'hopital et un autre au retour. Cicatrice ancienne et claire dans les prompts (pas rouge).
