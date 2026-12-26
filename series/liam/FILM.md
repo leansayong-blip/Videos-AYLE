@@ -58,3 +58,9 @@ Priorite : robot de la serie, mere de Liam, pere de Liam, Billy, Marie, puis Aza
 - A REFAIRE : Billy (parait 55-60 ans, presque identique a Ejay ; il faut 79 ans) ; Azael (voile et pose trop proches des images de la Vierge Marie, ailes en trop), necessaire pour l'ep. 10 (04/01).
 - Michel : armure et cape gardees ; coiffure differente entre les deux vues, a fixer avant la saison 2 ; toujours de dos.
 - Ep. 8 : utiliser robot_*_pad et mere_*_pad (en souvenir, lumiere chaude).
+
+## Les yeux du robot (Leans, 26/12 02:41)
+- ALLUME, il travaille : yeux OUVERTS, normaux, gris-bleu, sans lueur -> robot_yeux_ouverts_pad.jpg + robot_pied_pad.jpg. C'est l'etat habituel (ep. 8 : quand il sauve l'enfant).
+- ETEINT : paupieres fermees -> robot_portrait_pad.jpg (comme le premier corps, ep. 4).
+- HABITE par un Veilleur, la nuit : yeux ouverts, faible lueur rouge. A garder pour la fin du chapitre 2 (« le premier robot eteint rouvre les yeux »). Ne pas l'utiliser avant.
+- Kling : 592 credits le 26/12 (marge ~16).
