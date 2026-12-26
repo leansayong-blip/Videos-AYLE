@@ -26,3 +26,14 @@ But : a la fin de la serie, reprendre tous les scripts et les readapter en un vr
 - Etapes PROPOSEES (a valider avec Leans) : 1) chapitre 3, un episode « La Bible de mon père » : il avoue a Liam qu'il n'a jamais cru pour lui-meme ; 2) chapitre 4, l'enlevement : son pere disparait, pas lui ; 3) chapitre 6 : il ouvre enfin la Bible et y trouve un mot de son pere ; il croit pour la premiere fois et fonde la resistance.
 - Ne pas faire de l'education chretienne le probleme : Lea a grandi dans la meme foi que Liam et l'a choisie. Le sujet est heriter ou choisir.
 - Rien ne contredit l'ep. 7 (20 ans pasteur, Bible toujours fermee).
+
+### Les parents d'Ejay (Leans, 26/12 02:22 : CANON)
+- Pere : Billy Baptiste, fervent homme de Dieu, l'a servi sans relache, un coeur pour l'Eternel. Parti pauvre, il a investi honnetement et reussi sa vie avec sa femme.
+- Mere : Marie Baptiste Dubonac.
+- Ejay a grandi dans la richesse. Il n'a jamais compris son pere et n'a jamais vraiment cherche une experience personnelle avec Jesus-Christ.
+### Propositions de Claude (A VALIDER)
+- Ejay n'a connu que la reussite, jamais les annees pauvres : il a cru que la foi etait un heritage, comme la maison.
+- Dans la Bible du pere : pas seulement un mot, mais des dates en marge, une par matin de priere. Partout le meme nom : Ejay.
+- L'enlevement prend Billy et Marie ensemble : deux tasses encore chaudes sur la table, la Bible ouverte.
+- Ne pas presenter la richesse comme une recompense de la foi : elle vient du travail et de l'honnetete.
+- Ages a fixer (Ejay a 52 ans : parents ~75-80 ans). Visages de reference a creer avant leur premier episode.
