@@ -604,3 +604,9 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Versets utilises en plus (regle des 60 jours) : Psaume 40:3 (27/12), Matthieu 24:24 (Liam ep8, 28/12).
 - Connecteur Unsplash toujours en panne (503) : tout fait avec la banque (regle des 14 jours assouplie). La banque n'a ni hopital interieur, ni timbre, ni gaz, ni dentiste : chiffres en gros a l'ecran a la place.
 - Credits au 26/12 : ElevenLabs ~17 640 (seuil 19 jours x 890 = 16 910 : ca tient) ; Kling 532 (Liam 6 x 60 = 360 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~22).
+
+## NOTES DU 27/12 (tache de production)
+- Connecteur Unsplash toujours en panne (503) : v104 et v105 faites avec la banque (regle des 14 jours assouplie a 6 jours pour les photos USA). Photo de station-service lP1RhcNrENM : enseigne de marque, floutee dans la video ; a flouter a chaque usage.
+- Video USA : pas de decision de la Cour supreme la semaine de Noel (rien a annoncer comme jugement). Toujours verifier la date exacte d'une conference (« could », jamais « will » si les sources divergent).
+- Credits au 27/12 : ElevenLabs 16 887 (seuil 18 jours x 890 = 16 020 : ca tient) ; Kling 532.
+

@@ -92,14 +92,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 26/12 15:12-15:35 (tache de production) : 3 envois TheOne programmes (quota du 26/12 utilise) : v102 Psaume 40:3 27/12 03:00 (i5IUt77mll4 ; [fr] OK 26/12), v100 Liam ep8 28/12 05:55 (sytAEVZkcOg ; [fr] OK 26/12), v101 We The People Weekly France n°4 27/12 19:00 (3jjpycs1DCY ; [fr] OK 26/12). Prives jusqu'a l'heure. Creneaux 26/12 17:00 et 27/12 09:00 laisses vides (quota garde pour Liam et France). v103 Motivation attend (prochain creneau : 27/12 17:00).
 
+- 27/12 14:58-15:25 (tache de production) : 3 envois programmes (quota du 27/12 utilise) : v103 Motivation TheOne 27/12 17:00 (9zKIwnNpIwk ; [fr] OK 26/12), file B n°32 v73 Motivation Ayle&Co 28/12 09:00 (4rGDqaTBGOA, publication fd0abc05 ; [fr] OK 14/12), v104 We The People Weekly USA n°4 TheOne 28/12 13:00 (publication b438f2ff, id a verifier ; [en] OK 27/12). Creneau 28/12 03:00 laisse vide (moins de 3 h avant Liam 05:55). v105 attend (28/12 17:00).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v103 Motivation « Ta liste de 10 resolutions ? » (post feaae6e7-943f-413c-8914-f2574c000c4f, publication TheOne fa862ccd-63e8-4f1f-be33-4d65f1f23b72 ; [fr] OK 26/12) -> 27/12 17:00 (apres sa sortie Instagram 16:00)
+- v105 Humour « Moi le 24 vs moi le 28 » (post ce4a1779-68e5-460c-a39e-49aee984ab39, publication TheOne 97c68ca1-2eac-4f36-ab32-6ef67e3f23bb ; [fr] OK 27/12) -> 28/12 17:00 (apres sa sortie Instagram 16:00)
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-- n°32 : v73 Motivation (post 942da891, publication Ayle&Co fd0abc05-0c94-49fb-ba6e-c24ccf30c7e5 ; [fr] OK 14/12)
 - n°33 : v75 Biblique Matthieu 11:28 (post 4cd65f72, publication Ayle&Co dd936929-ce19-4379-9b11-075ec1a1aeb0 ; [fr] OK 15/12)
 - n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
 - n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
@@ -132,3 +133,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°61 : v101 France n°4 (post ffc46c0d, publication Ayle&Co 15badd6a-4779-4172-b6c4-360f52aa8f4e ; [fr] OK 26/12) - apres sa sortie TheOne ; perime apres janvier
 - n°62 : v100 Liam ep8 (post 7cd4516e, publication Ayle&Co 036224b2-bc03-4b15-ba1f-99d8edfa207e ; [fr] OK 26/12) - apres sa sortie TheOne (28/12 05:55)
 - n°63 : v103 Motivation resolutions (post feaae6e7, publication Ayle&Co aaa9067e-f6b6-4863-9d13-9c5bfaecbe2b ; [fr] OK 26/12) - apres sa sortie TheOne
+- n°64 : v104 USA n°4 (post e635ebff, publication Ayle&Co 55bdd2da-eafe-4ca4-81c2-d3c85df31b00 ; [en] OK 27/12) - apres sa sortie TheOne (28/12 13:00) ; perime apres janvier
+- n°65 : v105 Humour moi le 24 vs le 28 (post ce4a1779, publication Ayle&Co 928f9b76-3c56-4f74-b08e-482ec1258893 ; [fr] OK 27/12) - apres sa sortie TheOne ; perime apres les fetes
