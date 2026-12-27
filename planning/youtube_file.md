@@ -92,7 +92,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 26/12 15:12-15:35 (tache de production) : 3 envois TheOne programmes (quota du 26/12 utilise) : v102 Psaume 40:3 27/12 03:00 (i5IUt77mll4 ; [fr] OK 26/12), v100 Liam ep8 28/12 05:55 (sytAEVZkcOg ; [fr] OK 26/12), v101 We The People Weekly France n°4 27/12 19:00 (3jjpycs1DCY ; [fr] OK 26/12). Prives jusqu'a l'heure. Creneaux 26/12 17:00 et 27/12 09:00 laisses vides (quota garde pour Liam et France). v103 Motivation attend (prochain creneau : 27/12 17:00).
 
-- 27/12 14:58-15:25 (tache de production) : 3 envois programmes (quota du 27/12 utilise) : v103 Motivation TheOne 27/12 17:00 (9zKIwnNpIwk ; [fr] OK 26/12), file B n°32 v73 Motivation Ayle&Co 28/12 09:00 (4rGDqaTBGOA, publication fd0abc05 ; [fr] OK 14/12), v104 We The People Weekly USA n°4 TheOne 28/12 13:00 (publication b438f2ff, id a verifier ; [en] OK 27/12). Creneau 28/12 03:00 laisse vide (moins de 3 h avant Liam 05:55). v105 attend (28/12 17:00).
+- 27/12 14:58-15:25 (tache de production) : 3 envois programmes (quota du 27/12 utilise) : v103 Motivation TheOne 27/12 17:00 (9zKIwnNpIwk ; [fr] OK 26/12), file B n°32 v73 Motivation Ayle&Co 28/12 09:00 (4rGDqaTBGOA, publication fd0abc05 ; [fr] OK 14/12), v104 We The People Weekly USA n°4 TheOne 28/12 13:00 (KtIOwjyVzzQ ; [en] OK 27/12). Creneau 28/12 03:00 laisse vide (moins de 3 h avant Liam 05:55). v105 attend (28/12 17:00).
 
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 - v105 Humour « Moi le 24 vs moi le 28 » (post ce4a1779-68e5-460c-a39e-49aee984ab39, publication TheOne 97c68ca1-2eac-4f36-ab32-6ef67e3f23bb ; [fr] OK 27/12) -> 28/12 17:00 (apres sa sortie Instagram 16:00)
