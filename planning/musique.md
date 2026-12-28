@@ -141,3 +141,7 @@ Até logo ! À bientôt !
 
 - 29/12 00:01 : « Um café, por favor » VALIDE (paroles) et CREE sur Suno (10 credits, reste 90). Version RETENUE : c6d0013b-585d-4b43-b19c-e1956f0cc504 (116 s, accent du Portugal). Ecartee : 95ca586b-f006-451e-bb83-d992d8af07fd (110 s, accent plutot bresilien, « À bientôt » coupe). Fin un peu coupee vers 1:52 : fondu de sortie. EN ATTENTE du m4a de Leans avant mardi 29/12 au soir ; des reception : complete mercredi 30/12 21:00 + shorts. Sinon mercredi 06/01.
 - « Olá, meu nome é » (paroles ci-dessus, bresilien) : NON validee ; a reprendre en portugais du PORTUGAL (tratamento « tu » : Como te chamas? De onde és? Vivo em..., Tenho 25 anos) et sans donnees personnelles, pour la 2e chanson de langue.
+
+- 29/12 00:12 : « Um café, por favor » RECREE en Pro (v6.1, droits commerciaux). VERSION RETENUE : a3f69013-130b-4115-b48d-f52adccf0a4a (141 s, accent du Portugal, fin propre). Telechargement DEBLOQUE (1 sur 20, reste 19). Fichier pas encore recupere : domaine suno-data-uploads.s3.amazonaws.com bloque, a autoriser par Leans. Short : 76,8 s -> 111,8 s (refrain 2 + pont). Remplace c6d0013b (gratuite). Autre version : 4e246f63.
+- Sortie : mercredi 30/12 21:00 Instagram @laterreduprince + TikTok + YouTube TheOne ; short samedi 02/01 21:00 (Instagram + TikTok).
+- A preparer : paroles Melodies Divines n°2 (dimanche 03/01) et n°3 (vendredi 08/01), A VALIDER par Leans ; musique drole n°1 lundi 04/01 (automatique) ; langue n°2 mercredi 06/01 (anglais, automatique).

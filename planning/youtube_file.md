@@ -1,5 +1,7 @@
 > **AVANT CHAQUE ENVOI (Leans, 26/12)** : les brouillons deja crees peuvent contenir une phrase sur l'IA. Lire le brouillon (vidiq_social_post_draft_get), passer son texte dans `python3 outils/check_mentions.py`, retirer la phrase avec vidiq_social_post_draft_update si besoin, puis publier avec la NOUVELLE revision.
 
+> MUSIQUES PRO : la version complete va sur TheOne a 21:00 le jour de sa sortie (1 envoi reserve), puis en bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
+
 # YouTube : TheOne prioritaire, Ayle&Co en differe (decision de Leans le 21/11, 23:18)
 Quota vidIQ gratuit : 3 envois YouTube par jour AU TOTAL (toutes chaines), remise a zero 09:00 Paris.
 Regle : chaque jour, les envois servent dans cet ordre :
