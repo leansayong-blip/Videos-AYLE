@@ -154,3 +154,19 @@ Até logo ! À bientôt !
 - Paroles identiques aux versions du 21/12 (metadata.lyrics de Suno). Affiches : series/musique/<nom>/poster.jpg deja faites. Par toi dure plus de 3 min : video normale, pas un Short (pas de #shorts).
 - Pas encore telechargees : 2 credits de la reserve (total 3 sur 20 avec Um cafe). Ne pas utiliser les anciens fichiers full.mp4 (son gratuit) ni leurs anciens brouillons YouTube.
 - Leans 29/12 00:19 : « je te laisse tout gerer, je t'autorise ». Par toi (paroles deja validees) peut sortir ; s'il fait une remarque apres ecoute, l'annuler. Les NOUVELLES Melodies Divines restent a lui presenter avant publication (regle du 29/12 00:14).
+
+## RUN DU 29/12 00:21 : etat et suite (a lire en premier au prochain run)
+- BLOQUE : suno-data-uploads.s3.amazonaws.com ET assets.vidiq.com refuses (403). Aucun son ni image recupere, RIEN de nouveau programme. Leans prevenu (message + push) : a autoriser avant le 29/12 19:00.
+- « Um café, por favor » (mercredi 30/12 21:00, short samedi 02/01 21:00) : PRET sauf son et image. Dossier series/musique/um_cafe_por_favor/ : build.py, render.sh, full.ass, short.ass, textes.md (textes controles). Mise en page verifiee sur apercu. Cover Kling : vidIQ imageId d3c37219-fafc-4e40-9f5a-d55902a1372a ; video de 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dj4zck933jvdbtscmjcbtk53.mp4 (1re image -> cover.jpg).
+  Suite : audio-download a3f69013 (deja debloque, gratuit) -> song.mp3 ; cover.jpg ; python3 build.py ; ./render.sh full 0 141 full.ass ; ./render.sh short 76.4 35.2 short.ass ; verifier des images ; pousser ; importer ; programmer. Si impossible avant mercredi 21:00 : reporter au mercredi 06/01 et prevenir Leans.
+- « La vie, c'est quoi ça ? » (Pro c1e84b68, YouTube 31/12) et « Par toi je suis fort » (Pro 1c673957, YouTube 02/01) : paroles calees lyr.json + full_pro.ass + render_pro.sh prets (poster.jpg existe). Non telechargees (2 credits a depenser seulement quand le domaine passe). Sorties : ./render_pro.sh full_pro 0 148.4 full_pro.ass ; ./render_pro.sh full_pro 0 268 full_pro.ass
+- Outil : outils/suno_lyr.py (sortie de audio-lyrics-alignment -> lyr.json).
+
+## Melodies Divines n°2 « Je ne le savais pas » : dimanche 03/01/2027 21:00 - EN ATTENTE DE VALIDATION (envoye a Leans le 29/12, rappel unique le samedi 02/01)
+- Versets : Genese 28:10-17 (LSG 1910 verifie sur blueletterbible.org/ls/gen/28) ; v. 15 « je suis avec toi, je te garderai partout où tu iras » ; v. 16 ; v. 17.
+- Version RETENUE : 7881db19-d5bd-47fa-929c-93ac2705e372 (215 s, 8/10, « moi » final audible, 12 s de piano, fin propre). Ecartees : 993f19f6 (mots flous), b3c67da5 et 3925fb71 (dernier mot coupe). 2 creations sur 3 utilisees. PAS telechargee.
+- Short propose : 99 s -> 134 s (refrain 2 + debut du pont), mardi 05/01 21:00.
+- Paroles : metadata.lyrics de Suno (audio-retrieve), identiques au message envoye. Duree > 3 min : video normale sur YouTube, pas de #shorts.
+- Cover Kling (2 credits) : generationId AW8m39VWuQsh18LmJ3X28HCp6Q_guBjD1OlFjGdmZ0_x-P6C_alewz7b6emKCgRyiMewT3CD (Jacob endormi, echelle de lumiere) ; imageId vidIQ 68ff18f1-4f36-43b6-be7f-646fcae4eb2c ; video 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dsuzakh3meyibz803ewajwe3.mp4 (image verifiee, OK)
+- Soldes 29/12 00:35 : Suno 2450 credits, 19 telechargements ; Kling 528 ; vidIQ 179.
+- A faire ensuite : lundi 04/01 musique drole n°1 ; mercredi 06/01 anglais n°1 ; vendredi 08/01 Melodies Divines n°3 (a presenter au plus tard le 04/01).

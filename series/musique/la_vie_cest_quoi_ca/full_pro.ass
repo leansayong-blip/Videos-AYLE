@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1A0028,&H8C1A0028,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.61,0:00:03.34,L,,0,0,0,,{\fad(120,120)}Wesh…
+Dialogue: 0,0:00:03.69,0:00:05.04,L,,0,0,0,,{\fad(120,120)}La vie, franchement…
+Dialogue: 0,0:00:05.35,0:00:06.81,L,,0,0,0,,{\fad(120,120)}On court après l'argent
+Dialogue: 0,0:00:07.87,0:00:09.77,L,,0,0,0,,{\fad(120,120)}Mais l'argent court plus vite que nous !
+Dialogue: 0,0:00:09.85,0:00:11.59,L,,0,0,0,,{\fad(120,120)}Haha ! Yeah !
+Dialogue: 0,0:00:12.73,0:00:13.97,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&} (Hey !)
+Dialogue: 0,0:00:14.05,0:00:15.67,L,,0,0,0,,{\fad(120,120)}J'ai pas compris le programme ! (Brrr !)
+Dialogue: 0,0:00:15.75,0:00:17.06,L,,0,0,0,,{\fad(120,120)}Je veux devenir millionnaire
+Dialogue: 0,0:00:17.14,0:00:19.01,L,,0,0,0,,{\fad(120,120)}Mais mon compte fait du cinéma !
+Dialogue: 0,0:00:19.38,0:00:20.20,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.28,0:00:22.07,L,,0,0,0,,{\fad(120,120)}J'ai des projets, mais pas les moyens !
+Dialogue: 0,0:00:22.15,0:00:23.40,L,,0,0,0,,{\fad(120,120)}Je veux toucher les étoiles
+Dialogue: 0,0:00:23.48,0:00:25.73,L,,0,0,0,,{\fad(120,120)}Mais j'arrive même pas à la fin du mois !
+Dialogue: 0,0:00:26.15,0:00:28.96,L,,0,0,0,,{\fad(120,120)}Le réveil sonne, je négocie cinq minutes
+Dialogue: 0,0:00:29.46,0:00:32.33,L,,0,0,0,,{\fad(120,120)}Une heure après, je suis toujours sous la couette !
+Dialogue: 0,0:00:32.67,0:00:35.49,L,,0,0,0,,{\fad(120,120)}Je regarde l'heure, je commence à transpirer
+Dialogue: 0,0:00:35.91,0:00:38.83,L,,0,0,0,,{\fad(120,120)}Même mes chaussures savent que je vais arriver en retard !
+Dialogue: 0,0:00:39.01,0:00:42.00,L,,0,0,0,,{\fad(120,120)}J'ai dit : « Cette année, je vais économiser ! »
+Dialogue: 0,0:00:42.08,0:00:45.42,L,,0,0,0,,{\fad(120,120)}Mais j'ai vu une paire de baskets, j'ai tout oublié !
+Dialogue: 0,0:00:45.83,0:00:48.63,L,,0,0,0,,{\fad(120,120)}Mon compte bancaire m'a envoyé un message :
+Dialogue: 0,0:00:48.71,0:00:52.11,L,,0,0,0,,{\fad(120,120)}« Mon frère, doucement, on n'est pas à la plage ! »
+Dialogue: 0,0:00:52.41,0:00:54.09,L,,0,0,0,,{\fad(120,120)}Je veux faire du sport, avoir des abdos
+Dialogue: 0,0:00:54.17,0:00:55.54,L,,0,0,0,,{\fad(120,120)}Mais mon canapé connaît trop bien mon dos !
+Dialogue: 0,0:00:55.62,0:00:57.40,L,,0,0,0,,{\fad(120,120)}J'ai acheté des haltères, ils prennent la poussière
+Dialogue: 0,0:00:57.48,0:00:59.07,L,,0,0,0,,{\fad(120,120)}Même les araignées font du sport dessus, c'est clair !
+Dialogue: 0,0:00:59.15,0:01:00.75,L,,0,0,0,,{\fad(120,120)}Je suis célibataire, mais j'ai des exigences
+Dialogue: 0,0:01:00.83,0:01:02.45,L,,0,0,0,,{\fad(120,120)}Je veux une princesse avec zéro turbulence !
+Dialogue: 0,0:01:02.53,0:01:03.87,L,,0,0,0,,{\fad(120,120)}Elle veut un homme riche, beau et attentionné
+Dialogue: 0,0:01:03.95,0:01:06.68,L,,0,0,0,,{\fad(120,120)}Moi je cherche encore comment repasser mon T-shirt froissé !
+Dialogue: 0,0:01:07.36,0:01:08.64,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&} (Hey !)
+Dialogue: 0,0:01:08.72,0:01:10.28,L,,0,0,0,,{\fad(120,120)}J'ai pas compris le programme !
+Dialogue: 0,0:01:10.36,0:01:11.69,L,,0,0,0,,{\fad(120,120)}Je veux devenir millionnaire
+Dialogue: 0,0:01:11.77,0:01:13.72,L,,0,0,0,,{\fad(120,120)}Mais mon compte fait du cinéma !
+Dialogue: 0,0:01:13.97,0:01:14.85,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.93,0:01:16.70,L,,0,0,0,,{\fad(120,120)}J'ai des projets, mais pas les moyens !
+Dialogue: 0,0:01:16.78,0:01:18.05,L,,0,0,0,,{\fad(120,120)}Je veux toucher les étoiles
+Dialogue: 0,0:01:18.13,0:01:20.38,L,,0,0,0,,{\fad(120,120)}Mais j'arrive même pas à la fin du mois !
+Dialogue: 0,0:01:20.51,0:01:22.12,L,,0,0,0,,{\fad(120,120)}Quand maman dit : « Viens, on doit parler »
+Dialogue: 0,0:01:22.20,0:01:23.76,L,,0,0,0,,{\fad(120,120)}Même le cœur commence à accélérer !
+Dialogue: 0,0:01:23.84,0:01:25.43,L,,0,0,0,,{\fad(120,120)}Quand elle dit : « Je suis pas fâchée »
+Dialogue: 0,0:01:25.51,0:01:27.02,L,,0,0,0,,{\fad(120,120)}Tu sais déjà que tu vas être interrogé !
+Dialogue: 0,0:01:27.10,0:01:28.75,L,,0,0,0,,{\fad(120,120)}Je dis que je suis occupé, très demandé
+Dialogue: 0,0:01:28.83,0:01:31.23,L,,0,0,0,,{\fad(120,120)}Mais je suis sur mon lit à regarder des vidéos !
+Dialogue: 0,0:01:31.31,0:01:33.06,L,,0,0,0,,{\fad(120,120)}J'ai quinze onglets ouverts dans ma tête
+Dialogue: 0,0:01:33.14,0:01:35.12,L,,0,0,0,,{\fad(120,120)}Mais aucun ne veut terminer sa quête !
+Dialogue: 0,0:01:35.65,0:01:37.52,L,,0,0,0,,{\fad(120,120)}Moi : Cette fois, je vais devenir sérieux
+Dialogue: 0,0:01:37.64,0:01:40.10,L,,0,0,0,,{\fad(120,120)}Mon cerveau : On regarde juste une petite vidéo ?
+Dialogue: 0,0:01:40.18,0:01:40.85,L,,0,0,0,,{\fad(120,120)}Moi : Non !
+Dialogue: 0,0:01:40.95,0:01:42.59,L,,0,0,0,,{\fad(120,120)}Mon cerveau : Juste cinq minutes ?
+Dialogue: 0,0:01:42.67,0:01:44.19,L,,0,0,0,,{\fad(120,120)}Moi : Bon… d'accord
+Dialogue: 0,0:01:44.27,0:01:45.49,L,,0,0,0,,{\fad(120,120)}Cinq minutes deviennent trois heures !
+Dialogue: 0,0:01:45.57,0:01:47.18,L,,0,0,0,,{\fad(120,120)}J'ai perdu le temps, j'ai perdu mes heures !
+Dialogue: 0,0:01:47.26,0:01:48.99,L,,0,0,0,,{\fad(120,120)}J'avais des objectifs, j'avais des ambitions
+Dialogue: 0,0:01:49.07,0:01:50.44,L,,0,0,0,,{\fad(120,120)}Maintenant je connais toutes les vidéos de la saison !
+Dialogue: 0,0:01:50.52,0:01:51.37,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&} (Hey !)
+Dialogue: 0,0:01:51.45,0:01:52.97,L,,0,0,0,,{\fad(120,120)}Personne m'a donné le mode d'emploi !
+Dialogue: 0,0:01:53.05,0:01:54.67,L,,0,0,0,,{\fad(120,120)}On fait des plans, on change de voie
+Dialogue: 0,0:01:54.75,0:01:56.61,L,,0,0,0,,{\fad(120,120)}On tombe, on rit, et puis on y croit !
+Dialogue: 0,0:01:57.01,0:01:57.96,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.04,0:01:59.43,L,,0,0,0,,{\fad(120,120)}On veut le luxe, on commence en bas !
+Dialogue: 0,0:01:59.51,0:02:01.14,L,,0,0,0,,{\fad(120,120)}Même si demain reste un mystère
+Dialogue: 0,0:02:01.22,0:02:03.26,L,,0,0,0,,{\fad(120,120)}Aujourd'hui on danse, on verra après !
+Dialogue: 0,0:02:03.67,0:02:05.08,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:02:06.96,0:02:08.39,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.25,0:02:11.67,L,,0,0,0,,{\fad(120,120)}{\c&H28C4FF&}La vie, c'est quoi ça ?{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.56,0:02:15.03,L,,0,0,0,,{\fad(120,120)}Demain, nouvelle vie
+Dialogue: 0,0:02:15.27,0:02:16.83,L,,0,0,0,,{\fad(120,120)}Nouvelle discipline
+Dialogue: 0,0:02:17.02,0:02:17.92,L,,0,0,0,,{\fad(120,120)}Nouveau départ
+Dialogue: 0,0:02:18.00,0:02:19.42,L,,0,0,0,,{\fad(120,120)}Enfin… lundi prochain !
+Dialogue: 0,0:02:19.50,0:02:21.17,L,,0,0,0,,{\fad(120,120)}Haha ! Brrr !

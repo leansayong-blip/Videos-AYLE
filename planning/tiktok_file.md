@@ -121,3 +121,4 @@ Regles :
 - Retard TikTok (26/12) : v102 27/12 -> 30/12 (3 jours), v103 27/12 -> 31/12 (4 jours) ; Liam ep. 8 et France n°4 a l'heure (creneaux reserves).
 - Retard TikTok (25/12) : v99 26/12 -> 30/12 (4 jours).
 - Retard TikTok (24/12) : v97 25/12 -> 28/12 (3 jours), v98 25/12 -> 29/12 (4 jours). Avant : 1 a 4 jours (v95 Liam : 24/12 -> 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12 ; v96 : 24/12 -> 27/12, 3 jours).
+- Musique (29/12 00:35) : creneaux 21:00 RESERVES, non programmes : 30/12 « Um café, por favor », 02/01 son short, 03/01 Melodies Divines n°2 (si validee). Deja programmes : 29/12 et 01/01 shorts « Un enfant nous est né ».

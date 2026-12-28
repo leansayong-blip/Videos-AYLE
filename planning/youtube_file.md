@@ -141,3 +141,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°65 : v105 Humour moi le 24 vs le 28 (post ce4a1779, publication Ayle&Co 928f9b76-3c56-4f74-b08e-482ec1258893 ; [fr] OK 27/12) - apres sa sortie TheOne ; perime apres les fetes
 - n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne
+
+## MUSIQUES PRO : pas encore envoyables (note du 29/12 00:35, brouillons a creer quand le son est recupere)
+- « Um café, por favor » : TheOne mercredi 30/12 21:00, puis file B. Video non rendue (domaines audio et image bloques).
+- « La vie, c'est quoi ça ? » (Pro) : TheOne jeudi 31/12 21:00, puis file B. Non rendue.
+- « Par toi je suis fort » (Pro) : TheOne samedi 02/01 21:00, puis file B. Non rendue.
+- Melodies Divines n°2 « Je ne le savais pas » : TheOne dimanche 03/01 21:00 SEULEMENT si « VALIDÉ » dans planning/musique.md.
+- Tant qu'aucun numero de post n'est inscrit ici, il n'y a rien a envoyer.

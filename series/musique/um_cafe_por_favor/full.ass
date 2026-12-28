@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.30,0:00:14.06,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Bom dia !\N{\c&HFFFFFF&\fs54}Bonjour !
+Dialogue: 0,0:00:14.20,0:00:18.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Bom dia !\N{\c&HFFFFFF&\fs54}Bonjour !
+Dialogue: 0,0:00:19.70,0:00:24.36,L,,0,0,0,,{\fad(120,100)}{\fs62}J'arrive à Lisbonne, soleil sur la rue
+Dialogue: 0,0:00:24.60,0:00:28.66,L,,0,0,0,,{\fad(120,100)}{\fs62}J'ouvre la porte d'un café inconnu
+Dialogue: 0,0:00:29.00,0:00:33.76,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Queria um café\N{\c&HFFFFFF&\fs54}Je voudrais un café
+Dialogue: 0,0:00:33.90,0:00:37.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Por favor\N{\c&HFFFFFF&\fs54}S'il vous plaît
+Dialogue: 0,0:00:38.05,0:00:40.41,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:00:40.45,0:00:43.16,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:00:43.25,0:00:45.66,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs54}Et un pastel de nata
+Dialogue: 0,0:00:45.75,0:00:47.86,L,,0,0,0,,{\fad(120,100)}{\fs62}Et je suis comblé
+Dialogue: 0,0:00:48.00,0:00:50.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs54}Merci, merci
+Dialogue: 0,0:00:50.50,0:00:52.96,L,,0,0,0,,{\fad(120,100)}{\fs62}Merci, je reviendrai
+Dialogue: 0,0:00:58.40,0:01:02.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Quanto custa?\N{\c&HFFFFFF&\fs54}Combien ça coûte ?
+Dialogue: 0,0:01:03.00,0:01:07.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um euro e cinquenta\N{\c&HFFFFFF&\fs54}Un euro cinquante
+Dialogue: 0,0:01:07.60,0:01:12.16,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Onde é a casa de banho?\N{\c&HFFFFFF&\fs54}Où sont les toilettes ?
+Dialogue: 0,0:01:12.25,0:01:16.76,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}A conta, por favor\N{\c&HFFFFFF&\fs54}L'addition, s'il vous plaît
+Dialogue: 0,0:01:16.85,0:01:19.21,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:01:19.25,0:01:21.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:01:22.05,0:01:24.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs54}Et un pastel de nata
+Dialogue: 0,0:01:24.55,0:01:26.66,L,,0,0,0,,{\fad(120,100)}{\fs62}Et je suis comblé
+Dialogue: 0,0:01:26.80,0:01:29.26,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs54}Merci, merci
+Dialogue: 0,0:01:29.30,0:01:31.76,L,,0,0,0,,{\fad(120,100)}{\fs62}Merci, je reviendrai
+Dialogue: 0,0:01:36.00,0:01:38.41,L,,0,0,0,,{\fad(120,100)}{\fs54}Un homme dit :\N{\fs76\c&H32CEFF&}Obrigado
+Dialogue: 0,0:01:38.50,0:01:40.86,L,,0,0,0,,{\fad(120,100)}{\fs54}Une femme dit :\N{\fs76\c&H32CEFF&}Obrigada
+Dialogue: 0,0:01:40.95,0:01:43.26,L,,0,0,0,,{\fad(120,100)}{\fs54}Un homme dit :\N{\fs76\c&H32CEFF&}Obrigado
+Dialogue: 0,0:01:43.35,0:01:45.81,L,,0,0,0,,{\fad(120,100)}{\fs54}Une femme dit :\N{\fs76\c&H32CEFF&}Obrigada
+Dialogue: 0,0:01:45.85,0:01:48.21,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:01:48.25,0:01:50.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:01:51.05,0:01:53.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs54}Et un pastel de nata
+Dialogue: 0,0:01:53.55,0:01:55.66,L,,0,0,0,,{\fad(120,100)}{\fs62}Et je suis comblé
+Dialogue: 0,0:01:55.80,0:01:58.26,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs54}Merci, merci
+Dialogue: 0,0:01:58.30,0:02:00.76,L,,0,0,0,,{\fad(120,100)}{\fs62}Merci, je reviendrai
+Dialogue: 0,0:02:03.10,0:02:06.36,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Até logo!\N{\c&HFFFFFF&\fs54}À bientôt !
+Dialogue: 0,0:02:06.45,0:02:09.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Até logo!\N{\c&HFFFFFF&\fs54}À bientôt !
