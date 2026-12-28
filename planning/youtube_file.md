@@ -94,8 +94,10 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 27/12 14:58-15:25 (tache de production) : 3 envois programmes (quota du 27/12 utilise) : v103 Motivation TheOne 27/12 17:00 (9zKIwnNpIwk ; [fr] OK 26/12), file B n°32 v73 Motivation Ayle&Co 28/12 09:00 (4rGDqaTBGOA, publication fd0abc05 ; [fr] OK 14/12), v104 We The People Weekly USA n°4 TheOne 28/12 13:00 (KtIOwjyVzzQ ; [en] OK 27/12). Creneau 28/12 03:00 laisse vide (moins de 3 h avant Liam 05:55). v105 attend (28/12 17:00).
 
+- 28/12 15:05 (tache de production) : 3 envois TheOne programmes (quota du 28/12 utilise) : v105 Humour 28/12 17:00 (publication 97c68ca1 ; [fr] OK 27/12), v106 Proverbes 24:16 29/12 03:00 (publication b82fa5b0 ; [fr] OK 28/12), v107 Storytime 7 $ 29/12 09:00 (publication da6d23df ; [fr] OK 28/12). Ids YouTube : voir plus bas (IDS_28_12).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-- v105 Humour « Moi le 24 vs moi le 28 » (post ce4a1779-68e5-460c-a39e-49aee984ab39, publication TheOne 97c68ca1-2eac-4f36-ab32-6ef67e3f23bb ; [fr] OK 27/12) -> 28/12 17:00 (apres sa sortie Instagram 16:00)
+(vide)
 
 ## File A : retard TheOne
 (vide)
@@ -135,3 +137,5 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°63 : v103 Motivation resolutions (post feaae6e7, publication Ayle&Co aaa9067e-f6b6-4863-9d13-9c5bfaecbe2b ; [fr] OK 26/12) - apres sa sortie TheOne
 - n°64 : v104 USA n°4 (post e635ebff, publication Ayle&Co 55bdd2da-eafe-4ca4-81c2-d3c85df31b00 ; [en] OK 27/12) - apres sa sortie TheOne (28/12 13:00) ; perime apres janvier
 - n°65 : v105 Humour moi le 24 vs le 28 (post ce4a1779, publication Ayle&Co 928f9b76-3c56-4f74-b08e-482ec1258893 ; [fr] OK 27/12) - apres sa sortie TheOne ; perime apres les fetes
+- n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
+- n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne

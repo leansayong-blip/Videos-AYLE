@@ -66,3 +66,32 @@ Un Fils nous est donné
 - Son : 0 credit de telechargement Suno (plan gratuit) et cdn1/cdn2.suno.ai bloques par le reseau -> Leans doit telecharger la version retenue dans l'app Suno et l'envoyer en m4a dans le chat.
 - Cover : image Kling (2 credits, recuperee via vidIQ : upload_image + compose de 2 s, 2 credits vidIQ) ; affiche series/musique/un_enfant_nous_est_ne/poster.jpg.
 - Chanson <= 3 min : complete partout. Shorts prevus : short 1 = refrain final + pont (121,4 s -> ~156 s, demarre sur « Gloire à Dieu ») ou refrain 1 (38,7 s) ; short 2 = l'autre. Sorties proposees : complete dim 27/12 21:00, short 1 lun 28/12 21:00, short 2 mar 29/12 21:00 (Instagram @laterreduprince + TikTok, jamais YouTube).
+
+## Apprends le portugais en chantant n°1 « Olá, meu nome é » (se presenter) - mercredi 30/12 21:00 si valide avant mardi 29/12 midi, sinon mercredi 06/01
+- Statut (28/12) : paroles PROPOSEES a Leans, en attente de validation. Portugais du Bresil. Style propose : bossa nova / afro-pop doux, ~100 BPM, voix masculine chaleureuse, refrain repete.
+- Melodies Divines n°1 « Un enfant nous est ne » : toujours en attente du m4a (version ef5637ec) envoye par Leans.
+
+[Refrain]
+Bonjour, je m'appelle... / Olá, meu nome é...
+Enchanté, ça fait plaisir / Muito prazer, que bom te ver
+Comment tu t'appelles ? / Como você se chama?
+Tu viens d'où ? / De onde você é?
+
+[Couplet 1]
+Je viens de Libreville / Eu sou de Libreville
+J'habite à Paris / Eu moro em Paris
+J'ai vingt-cinq ans / Eu tenho vinte e cinco anos
+Je parle un peu portugais / Eu falo um pouco de português
+
+[Couplet 2]
+Je travaille dans la musique / Eu trabalho com música
+J'aime danser / Eu gosto de dançar
+Tu peux répéter ? / Você pode repetir?
+Plus lentement, s'il te plaît / Mais devagar, por favor
+
+[Pont]
+Merci (un homme) / Obrigado
+Merci (une femme) / Obrigada
+Salut, à plus tard / Tchau, até logo
+
+[Refrain final]

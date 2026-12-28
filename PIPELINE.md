@@ -610,3 +610,10 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Video USA : pas de decision de la Cour supreme la semaine de Noel (rien a annoncer comme jugement). Toujours verifier la date exacte d'une conference (« could », jamais « will » si les sources divergent).
 - Credits au 27/12 : ElevenLabs 16 887 (seuil 18 jours x 890 = 16 020 : ca tient) ; Kling 532.
 
+
+## NOTES DU 28/12 (tache de production)
+- Connecteur Unsplash toujours en panne (503) : v106 et v107 faites avec la banque (regle des 14 jours assouplie a 6 jours). Verifier la DEVISE des billets dans les photos (roupies refusees sur une histoire en dollars).
+- Versets utilises en plus (regle des 60 jours) : Proverbes 24:16 (29/12).
+- Point du lundi : ElevenLabs 16 405 apres production (seuil 17 jours x 890 = 15 130 : ca tient) ; Kling 532 (Liam 6 x 60 = 360 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~22).
+- « Apprends le portugais en chantant » n°1 : paroles proposees le 28/12 (planning/musique.md), en attente de validation de Leans ; rien n'est cree sur Suno avant son accord.
+- File B Ayle&Co : 35 videos (n°33 a 67).
