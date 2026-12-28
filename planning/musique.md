@@ -138,3 +138,6 @@ Une femme dit : obrigada
 
 [Outro]
 Até logo ! À bientôt !
+
+- 29/12 00:01 : « Um café, por favor » VALIDE (paroles) et CREE sur Suno (10 credits, reste 90). Version RETENUE : c6d0013b-585d-4b43-b19c-e1956f0cc504 (116 s, accent du Portugal). Ecartee : 95ca586b-f006-451e-bb83-d992d8af07fd (110 s, accent plutot bresilien, « À bientôt » coupe). Fin un peu coupee vers 1:52 : fondu de sortie. EN ATTENTE du m4a de Leans avant mardi 29/12 au soir ; des reception : complete mercredi 30/12 21:00 + shorts. Sinon mercredi 06/01.
+- « Olá, meu nome é » (paroles ci-dessus, bresilien) : NON validee ; a reprendre en portugais du PORTUGAL (tratamento « tu » : Como te chamas? De onde és? Vivo em..., Tenho 25 anos) et sans donnees personnelles, pour la 2e chanson de langue.

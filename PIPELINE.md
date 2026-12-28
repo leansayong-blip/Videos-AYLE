@@ -620,3 +620,10 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 
 ## REGLE 28/12 (Leans) : TOUJOURS PROGRAMMER DES QUE C'EST FAIT
 « Faut toujours planifier une fois que je te fais le truc. » Musiques : Leans valide les PAROLES, puis envoie le m4a. Des que le m4a est recu : monter la video complete et les 2 shorts, controler, PROGRAMMER tout de suite au prochain creneau 21:00, puis lui envoyer l'apercu en indiquant la date. Ne plus attendre une 2e validation (remplace la regle du 21/12) ; s'il veut changer quelque chose, modifier la programmation. Noter aussitot l'etat dans planning/musique.md ET dans le planning du jour. Chaque jour a 14:47, chercher dans series/musique/ les videos pretes et non programmees.
+
+## DECISION 29/12 00:00 (Leans) : 2 FOIS PLUS DE MUSIQUES, PAR THEME = 4 CHANSONS PAR SEMAINE
+- A partir du dimanche 03/01 : Melodies Divines DIMANCHE et VENDREDI 21:00 ; « Apprends ... en chantant » LUNDI et MERCREDI 21:00 (rotation portugais / anglais / japonais). Instagram @laterreduprince + TikTok, jamais YouTube, jamais @ayraconte.
+- Shorts : nombre par chanson A CONFIRMER par Leans (propose : 1 le meilleur, mardi, jeudi, samedi 21:00 et samedi 16:00). Verifier le pacing TikTok ; jamais de rafale.
+- Suno gratuit : 10 credits par chanson, 40 par semaine. Le compteur etait revenu a 100 entre le 25/12 et le 29/12 : rythme de recharge inconnu. Verifier account-usage avant chaque creation, noter le solde ; si les credits manquent, garder d'abord les Melodies Divines et prevenir Leans. N'achete jamais.
+- Kling : 2 credits par cover, 8 par semaine ; solde 532 le 29/12. Liam et Ayle t'encourage restent prioritaires ; sinon photo du depot.
+- Paroles : envoyer les 4 textes de la semaine EN UNE FOIS le mercredi precedent (notification push), pour que Leans valide et envoie tous les m4a en une seule session.
