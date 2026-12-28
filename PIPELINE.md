@@ -623,7 +623,9 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 
 ## DECISION 29/12 00:00 (Leans) : 2 FOIS PLUS DE MUSIQUES, PAR THEME = 4 CHANSONS PAR SEMAINE
 - A partir du dimanche 03/01 : Melodies Divines DIMANCHE et VENDREDI 21:00 ; « Apprends ... en chantant » LUNDI et MERCREDI 21:00 (rotation portugais / anglais / japonais). Instagram @laterreduprince + TikTok, jamais YouTube, jamais @ayraconte.
-- Shorts : nombre par chanson A CONFIRMER par Leans (propose : 1 le meilleur, mardi, jeudi, samedi 21:00 et samedi 16:00). Verifier le pacing TikTok ; jamais de rafale.
+- Shorts : UN SEUL par chanson, le meilleur passage (confirme par Leans 29/12 00:02 ; remplace les 2 shorts), a partir des chansons du 03/01 et de « Um cafe ». Creneaux : mardi, jeudi, samedi 21:00 et samedi 16:00. Verifier le pacing TikTok ; jamais de rafale.
 - Suno gratuit : 10 credits par chanson, 40 par semaine. Le compteur etait revenu a 100 entre le 25/12 et le 29/12 : rythme de recharge inconnu. Verifier account-usage avant chaque creation, noter le solde ; si les credits manquent, garder d'abord les Melodies Divines et prevenir Leans. N'achete jamais.
 - Kling : 2 credits par cover, 8 par semaine ; solde 532 le 29/12. Liam et Ayle t'encourage restent prioritaires ; sinon photo du depot.
 - Paroles : envoyer les 4 textes de la semaine EN UNE FOIS le mercredi precedent (notification push), pour que Leans valide et envoie tous les m4a en une seule session.
+
+- 29/12 00:05 : telechargement Suno. Depuis le 03/09/2026, le plan gratuit donne 7 telechargements d'essai AU TOTAL (help.suno.com), usage non commercial ; le compteur du compte affiche 0 restant. Pro : 20 par mois (~9-10 EUR), droits commerciaux. NE PAS utiliser de telechargeur tiers (murekadownloader propose par Leans) : contraire aux conditions de Suno, risque de fermeture du compte, exige un lien public que Leans refuse, site bloque ici et sans API. Decision d'abonnement : a Leans. N'achete jamais.
