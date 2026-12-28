@@ -617,3 +617,6 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 - Point du lundi : ElevenLabs 16 405 apres production (seuil 17 jours x 890 = 15 130 : ca tient) ; Kling 532 (Liam 6 x 60 = 360 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~22).
 - « Apprends le portugais en chantant » n°1 : paroles proposees le 28/12 (planning/musique.md), en attente de validation de Leans ; rien n'est cree sur Suno avant son accord.
 - File B Ayle&Co : 35 videos (n°33 a 67).
+
+## REGLE 28/12 (Leans) : TOUJOURS PROGRAMMER DES QUE C'EST FAIT
+« Faut toujours planifier une fois que je te fais le truc. » Musiques : Leans valide les PAROLES, puis envoie le m4a. Des que le m4a est recu : monter la video complete et les 2 shorts, controler, PROGRAMMER tout de suite au prochain creneau 21:00, puis lui envoyer l'apercu en indiquant la date. Ne plus attendre une 2e validation (remplace la regle du 21/12) ; s'il veut changer quelque chose, modifier la programmation. Noter aussitot l'etat dans planning/musique.md ET dans le planning du jour. Chaque jour a 14:47, chercher dans series/musique/ les videos pretes et non programmees.

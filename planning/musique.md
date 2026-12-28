@@ -95,3 +95,46 @@ Merci (une femme) / Obrigada
 Salut, à plus tard / Tchau, até logo
 
 [Refrain final]
+
+- 28/12 : PROGRAMME a 21:00 sur Instagram @laterreduprince + TikTok (la sortie du 27/12 avait ete oubliee : le planning disait « en attente du m4a » alors que la video etait prete depuis le 25/12). Complete lundi 28/12 (post 028626ce), short 1 mardi 29/12 (post 14ee5015), short 2 vendredi 01/01 (post 54be88ae).
+
+## Apprends le portugais en chantant n°1 : mercredi 30/12/2026 21:00 (paroles EN ATTENTE DE VALIDATION de Leans, envoyees le 28/12)
+- Titre : « Um café, por favor ». Situation : au cafe. Portugais du PORTUGAL (queria, casa de banho), pas du Bresil.
+- Style Suno propose : afro-pop solaire, guitare portugaise legere, percussions, 100 BPM, voix masculine souriante, refrain tres simple a repeter.
+
+[Intro]
+Bom dia ! Bonjour !
+Bom dia ! Bonjour !
+
+[Couplet 1]
+J'arrive à Lisbonne, soleil sur la rue
+J'ouvre la porte d'un café inconnu
+Je voudrais un café : queria um café
+S'il vous plaît, on dit : por favor
+
+[Refrain]
+Um café, por favor
+Un café, s'il vous plaît
+E um pastel de nata
+Et je suis comblé
+Obrigado, obrigado
+Merci, je reviendrai
+
+[Couplet 2]
+Combien ça coûte ? Quanto custa ?
+Un euro cinquante : um euro e cinquenta
+Où sont les toilettes ? Onde é a casa de banho ?
+L'addition s'il vous plaît : a conta, por favor
+
+[Refrain]
+
+[Pont]
+Un homme dit : obrigado
+Une femme dit : obrigada
+Un homme dit : obrigado
+Une femme dit : obrigada
+
+[Refrain final]
+
+[Outro]
+Até logo ! À bientôt !
