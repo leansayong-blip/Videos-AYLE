@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:01.66,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Quand {\kf31}maman {\kf23}dit\h: {\kf34}«\hViens, on {\kf18}doit {\kf38}parler\h»
+Dialogue: 0,0:00:01.69,0:00:03.45,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Même {\kf9}le {\kf21}cœur {\kf32}commence {\kf16}à {\k1}{\kf69}accélérer !
+Dialogue: 0,0:00:03.48,0:00:05.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Quand {\kf23}elle {\kf23}dit\h: {\kf14}«\hJe {\kf20}suis {\kf8}pas {\kf43}fâchée\h»
+Dialogue: 0,0:00:05.03,0:00:06.58,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Tu {\kf22}sais {\kf11}déjà {\kf14}que {\kf18}tu {\kf9}vas {\kf18}être {\kf48}interrogé !
+Dialogue: 0,0:00:06.61,0:00:08.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Je {\kf8}dis {\kf11}que {\kf8}je {\kf22}suis {\kf75}occupé, très {\kf46}demandé
+Dialogue: 0,0:00:08.36,0:00:10.36,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Mais {\kf15}je suis {\kf21}sur {\kf9}mon {\kf23}lit {\kf8}à {\kf34}regarder {\kf11}des {\kf47}vidéos !
+Dialogue: 0,0:00:10.39,0:00:12.16,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}J'ai {\k2}{\kf18}quinze {\kf37}onglets {\kf35}ouverts {\kf8}dans {\kf21}ma {\k2}{\kf31}tête
+Dialogue: 0,0:00:12.19,0:00:13.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Mais {\kf30}aucun {\kf8}ne {\kf16}veut {\kf42}terminer {\kf24}sa {\kf39}quête !
+Dialogue: 0,0:00:14.00,0:00:15.66,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Moi\h: {\k13}{\kf16}Cette {\kf24}fois, je {\kf15}vais {\kf30}devenir {\kf44}sérieux
+Dialogue: 0,0:00:15.69,0:00:18.23,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Mon {\kf38}cerveau\h: {\k23}{\kf15}On {\kf28}regarde {\kf28}juste {\kf10}une {\kf29}petite {\kf43}vidéo\h?
+Dialogue: 0,0:00:18.26,0:00:18.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Moi\h: {\kf24}Non !
+Dialogue: 0,0:00:19.00,0:00:20.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}Mon {\kf45}cerveau\h: {\k16}{\kf18}Juste {\kf26}cinq {\kf45}minutes\h?
+Dialogue: 0,0:00:20.59,0:00:21.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf10}Moi\h: {\kf89}Bon… d'accord
+Dialogue: 0,0:00:21.59,0:00:22.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Cinq {\kf34}minutes {\kf38}deviennent {\kf20}trois {\kf21}heures !
+Dialogue: 0,0:00:22.95,0:00:24.61,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf24}perdu {\kf14}le {\kf42}temps, j'ai {\kf25}perdu {\kf24}mes {\k0}{\kf19}heures !
+Dialogue: 0,0:00:24.64,0:00:26.37,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}J'avais {\kf11}des {\kf82}objectifs, j'avais {\kf13}des {\kf45}ambitions
+Dialogue: 0,0:00:26.40,0:00:29.11,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}Maintenant {\kf12}je {\kf25}connais {\kf22}toutes {\kf11}les {\kf38}vidéos {\kf8}de {\kf14}la {\kf43}saison !

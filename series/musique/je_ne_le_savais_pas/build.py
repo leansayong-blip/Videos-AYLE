@@ -32,6 +32,7 @@ def ass(t0,t1,nom):
     open(nom,'w',encoding='utf-8').write("\n".join(o)+"\n")
 if __name__=="__main__":
     A.poster('cover.jpg','poster.jpg',None,'JE NE LE','SAVAIS PAS',"Et si Dieu était là, cette nuit-là ?",flag=None,ombre=(3,8,30))
+    import shutil; P='/tmp/affiche_'+os.path.basename(os.getcwd())+'.jpg'; shutil.copy('poster.jpg',P)
     A.particules('/tmp/p_js.mp4',(255,190,90),54)
     for n,a,d in (('full',0,215),('short',99.4,35.2),('short2',138,43.6),('short3',38.4,35.5)):
-        ass(a,a+d,n+'.ass'); A.rendu('poster.jpg','/tmp/p_js.mp4','song.mp3',a,d,n+'.ass',n+'.mp4')
+        ass(a,a+d,n+'.ass'); A.rendu(P,'/tmp/p_js.mp4','song.mp3',a,d,n+'.ass',n+'.mp4')

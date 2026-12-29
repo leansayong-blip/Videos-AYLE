@@ -45,5 +45,6 @@ if __name__=="__main__":
     # short3 = couplet 2 (58.2-76.80) + refrain final (105.834-121.4), raccord sur le temps (12 mesures)
     L[:]=[(a-58.2,min(b,76.80)-58.2,p,f) for a,b,p,f in L if 58.2<=a<76.7]+[(a-105.834+18.6,b-105.834+18.6,p,f) for a,b,p,f in L if 105.8<=a<121]
     ass(0,34.1,'short3.ass')
+    import shutil; P='/tmp/affiche_'+os.path.basename(os.getcwd())+'.jpg'; shutil.copy('poster.jpg',P)
     A.particules('/tmp/p_um.mp4',(255,225,160),40)
-    for n,son,a,d in (('full','song.mp3',0,141),('short','song.mp3',76.4,35.2),('short2','song.mp3',19.5,34),('short3','short3.mp3',0,34.1)): A.rendu('poster.jpg','/tmp/p_um.mp4',son,a,d,n+'.ass',n+'.mp4')
+    for n,son,a,d in (('full','song.mp3',0,141),('short','song.mp3',76.4,35.2),('short2','song.mp3',19.5,34),('short3','short3.mp3',0,34.1)): A.rendu(P,'/tmp/p_um.mp4',son,a,d,n+'.ass',n+'.mp4')

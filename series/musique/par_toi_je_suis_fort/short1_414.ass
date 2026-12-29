@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:05.09,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf232}Jésus, par {\kf39}toi {\k10}{\kf38}je {\kf45}suis {\k16}{\kf42}pur
+Dialogue: 0,0:00:05.26,0:00:08.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Par {\k2}{\kf19}ton {\kf71}sang, je {\kf53}suis {\kf70}lavé
+Dialogue: 0,0:00:11.23,0:00:16.18,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf220}Jésus, par {\k5}{\kf47}toi {\k9}{\kf38}je {\kf49}suis {\kf51}fort
+Dialogue: 0,0:00:16.32,0:00:19.42,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf28}Même {\kf23}quand {\kf32}je {\kf40}suis {\kf111}éprouvé
+Dialogue: 0,0:00:19.83,0:00:22.96,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Par {\kf49}toi, je {\k11}{\kf29}peux {\kf25}me {\kf105}relever
+Dialogue: 0,0:00:23.52,0:00:26.83,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Par {\kf54}toi, je {\k6}{\kf30}peux {\kf31}tout {\kf117}affronter
+Dialogue: 0,0:00:27.16,0:00:30.40,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Quand {\kf26}les {\kf97}ténèbres {\kf134}m'environnent
+Dialogue: 0,0:00:30.43,0:00:34.04,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf35}Ta {\kf36}lumière {\kf16}me {\kf126}ramène {\k0}{\kf26}à {\kf47}toi

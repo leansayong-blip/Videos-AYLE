@@ -79,7 +79,7 @@ def serie_divine(im):
     return im
 def serie_humour(im):   # « TRAP HUMOUR by Ayle&Co »
     om=(22,4,40); f=ImageFont.truetype(ANTON,128); mot='TRAP HUMOUR'; sp=9; w=f.getlength(mot)+sp*(len(mot)-1); x=(W-w)/2; base=318
-    b=_lettrage(im,mot,f,x,base,((255,120,220),(150,60,255)),(255,255,255),5,10,om,sp); _script(im,'by Ayle&Co',76,W-250,base+42,4,((255,240,170),(255,186,40)),om); return im
+    b=_lettrage(im,mot,f,x,base,((255,120,220),(150,60,255)),(255,255,255),5,10,om,sp); _script(im,'by Ayle',80,W-240,base+42,4,((255,240,170),(255,186,40)),om); return im
 def poster(cover,out,badge,l1,l2,hook,grad=((255,232,120),(255,160,20)),flag='PT',ombre=(4,18,48),sat=1.12,y0t=268):
     im=Image.open(cover).convert('RGB').resize((W,H),Image.LANCZOS)
     im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(sat)).enhance(1.06).filter(ImageFilter.UnsharpMask(2,60,2))

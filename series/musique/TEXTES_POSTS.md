@@ -122,3 +122,43 @@ Prière chantée : tu es là, et maintenant je le sais. Ici, c'est la porte des 
 Écris « Tu es là » si tu y crois.
 Le chant complet est sur la chaîne, abonne-toi.
 #shorts #louange #ayleco
+
+## vie_ig
+Chanson drôle pour bien commencer l'année : millionnaire... à partir de lundi 😅
+Le réveil, les économies, le sport, maman qui dit « Viens, on doit parler »... tout y passe.
+Nouvelle affiche, nouvelle version de « La vie, c'est quoi ça ? », paroles à l'écran.
+Quelle phrase te ressemble le plus ? Écris-la en commentaire.
+Envoie-la à celui qui recommence tout « lundi prochain ».
+#chansondrole #humour #rapfr #relatable #ayleco
+
+## vie_tt
+Chanson drôle pour bien commencer l'année : millionnaire... à partir de lundi 😅 Le réveil, les économies, maman qui veut parler... Quelle phrase te ressemble le plus ? Tague celui qui recommence tout lundi. #chansondrole #humour #rapfr #relatable #ayleco
+
+## vie_s1
+Chanson drôle du réveil : « je négocie cinq minutes ». Une heure après, toujours sous la couette 😅 Ton record de retard, c'est combien ? Avoue en commentaire. #chansondrole #humour #reveil #relatable #ayleco
+
+## vie_s2
+Humour : quand maman dit « Viens, on doit parler », même le cœur accélère 😅 La tienne disait quoi ? Écris-le en commentaire et tague ton frère ou ta sœur. #humour #chansondrole #maman #relatable #ayleco
+
+## par_ig
+Chant de louange pour les jours où tu n'as plus de force : « Par toi je suis fort ».
+Jésus, par toi je suis fort. Plus fort que les ténèbres autour de moi.
+Nouvelle version, paroles à l'écran. Mélodies Divines by Ayle&Co.
+Tu as besoin de force pour quoi en ce moment ? Écris-le en commentaire.
+Envoie-le à quelqu'un qui traverse une tempête.
+#louange #adoration #priere #jesus #ayleco
+
+## par_tt
+Chant de louange pour les jours où tu n'as plus de force : « Jésus, par toi je suis fort ». Tu as besoin de force pour quoi en ce moment ? Écris-le en commentaire. Mélodies Divines by Ayle&Co. #louange #adoration #priere #jesus #ayleco
+
+## par_s1
+Prière chantée : « Même quand je suis éprouvé, par toi je peux me relever. » Écris « Relève-moi » si tu en as besoin aujourd'hui. Le chant complet est sur le compte. #louange #priere #foi #jesus #ayleco
+
+## par_s2
+Louange : « Jésus, tu es ma victoire, à jamais je suis à toi. » Écris « Ma victoire » si tu y crois. Le chant complet est sur le compte. #louange #adoration #jesus #chantchretien #ayleco
+
+## ys_vie
+Chanson drôle : quand maman dit « Viens, on doit parler », même le cœur accélère.
+Ta mère disait quoi, la tienne ? Écris-le en commentaire.
+La chanson complète est sur la chaîne, abonne-toi.
+#shorts #humour #ayleco

@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.27,0:00:03.14,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf86}Jésus, par {\kf34}toi {\kf21}je {\kf34}suis {\k13}{\kf24}pur
+Dialogue: 0,0:00:03.95,0:00:07.01,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf86}Jésus, par {\kf34}toi {\kf15}je {\kf47}suis {\kf48}fort
+Dialogue: 0,0:00:07.64,0:00:10.41,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}Plus {\kf34}fort {\kf31}que {\kf31}toutes {\kf24}les {\kf99}ténèbres
+Dialogue: 0,0:00:10.44,0:00:14.26,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}Plus {\kf36}fort {\kf31}que {\kf28}tout {\kf21}ce {\kf23}qui {\kf77}m'éloigne {\kf31}de {\kf47}toi
+Dialogue: 0,0:00:14.60,0:00:18.18,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Par {\k12}{\kf90}toi {\kf30}je {\kf34}suis {\kf114}libre
+Dialogue: 0,0:00:18.21,0:00:21.52,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Par {\kf33}toi {\kf28}je {\kf33}suis {\kf149}renouvelé
+Dialogue: 0,0:00:21.81,0:00:25.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf122}Jésus, tu {\k2}{\kf18}es {\kf43}ma {\kf93}victoire
+Dialogue: 0,0:00:25.52,0:00:28.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf38}À {\kf45}jamais {\kf22}je {\kf52}suis {\kf60}à {\kf48}toi

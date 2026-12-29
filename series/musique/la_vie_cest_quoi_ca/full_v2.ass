@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.18,0:00:03.32,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf39}Wesh…
+Dialogue: 0,0:00:03.64,0:00:05.14,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}La {\kf74}vie, franchement…
+Dialogue: 0,0:00:05.17,0:00:06.75,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}On {\kf26}court {\kf25}après {\kf66}l'argent
+Dialogue: 0,0:00:06.78,0:00:08.51,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Mais {\kf36}l'argent {\kf28}court {\kf13}plus {\kf26}vite {\kf13}que {\kf32}nous !
+Dialogue: 0,0:00:08.54,0:00:11.51,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf70}Haha {\k75}{\kf77}! Yeah !
+Dialogue: 0,0:00:12.72,0:00:14.12,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}La {\kf38}vie, c'est {\kf20}quoi {\kf25}ça {\k27}{\kf18}? (Hey !)
+Dialogue: 0,0:00:14.15,0:00:15.74,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf18}pas {\kf38}compris {\kf8}le {\kf49}programme {\k14}{\kf18}! (Brrr !)
+Dialogue: 0,0:00:15.77,0:00:17.09,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Je {\kf16}veux {\kf44}devenir {\kf69}millionnaire
+Dialogue: 0,0:00:17.12,0:00:19.35,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Mais {\kf21}mon {\kf25}compte {\kf19}fait {\kf12}du {\kf63}cinéma !
+Dialogue: 0,0:00:19.38,0:00:20.35,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}La {\kf41}vie, c'est {\kf15}quoi {\kf23}ça\h?
+Dialogue: 0,0:00:20.38,0:00:22.42,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}J'ai {\kf19}des {\kf66}projets, mais {\kf11}pas {\kf19}les {\kf49}moyens !
+Dialogue: 0,0:00:22.45,0:00:23.74,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Je {\k2}{\kf23}veux {\kf29}toucher {\kf15}les {\kf43}étoiles
+Dialogue: 0,0:00:23.77,0:00:26.46,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}Mais {\kf35}j'arrive {\kf26}même {\kf14}pas {\kf8}à {\kf24}la {\kf27}fin {\kf20}du {\kf32}mois !
+Dialogue: 0,0:00:26.92,0:00:29.87,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf10}Le {\kf35}réveil {\kf46}sonne, je {\kf50}négocie {\kf24}cinq {\kf56}minutes
+Dialogue: 0,0:00:30.40,0:00:33.23,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Une {\kf22}heure {\kf30}après, je {\kf28}suis {\kf24}toujours {\kf23}sous {\kf25}la {\kf38}couette !
+Dialogue: 0,0:00:33.60,0:00:36.47,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Je {\kf29}regarde {\kf38}l'heure, je {\kf28}commence {\kf19}à {\kf72}transpirer
+Dialogue: 0,0:00:36.69,0:00:39.79,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Même {\kf14}mes {\kf38}chaussures {\kf34}savent {\kf10}que {\kf8}je {\kf30}vais {\kf39}arriver {\kf16}en {\kf31}retard !
+Dialogue: 0,0:00:40.04,0:00:43.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}J'ai {\kf20}dit\h: {\kf25}«\hCette {\kf87}année, je {\k3}{\kf18}vais {\kf110}économiser !\h»
+Dialogue: 0,0:00:43.03,0:00:46.89,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}Mais {\kf22}j'ai {\kf22}vu {\kf20}une {\kf25}paire {\kf21}de {\k3}{\kf98}baskets, j'ai {\kf34}tout {\kf56}oublié !
+Dialogue: 0,0:00:46.92,0:00:50.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf23}Mon {\kf24}compte {\kf65}bancaire {\k11}{\kf17}m'a {\kf58}envoyé {\kf15}un {\kf64}message :
+Dialogue: 0,0:00:50.23,0:00:53.66,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}«\hMon {\kf134}frère, doucement, on {\k8}{\kf28}n'est {\kf16}pas {\kf17}à {\kf29}la {\k2}{\kf39}plage !\h»
+Dialogue: 0,0:00:53.69,0:00:55.37,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Je {\kf11}veux {\kf21}faire {\kf17}du {\kf67}sport, avoir {\kf13}des {\kf34}abdos
+Dialogue: 0,0:00:55.40,0:00:56.90,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Mais {\kf15}mon {\kf44}canapé {\kf26}connaît {\kf13}trop {\kf15}bien {\kf15}mon {\kf10}dos !
+Dialogue: 0,0:00:56.93,0:00:58.74,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}J'ai {\kf32}acheté {\kf8}des {\kf68}haltères, ils {\kf27}prennent {\kf8}la {\kf35}poussière
+Dialogue: 0,0:00:58.77,0:01:01.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}Même {\kf13}les {\kf49}araignées {\kf11}font {\kf9}du {\kf28}sport {\kf59}dessus, c'est {\kf33}clair !
+Dialogue: 0,0:01:01.16,0:01:03.58,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Je {\kf11}suis {\kf75}célibataire, mais {\kf18}j'ai {\kf14}des {\kf76}exigences
+Dialogue: 0,0:01:03.61,0:01:06.78,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Je {\k2}{\kf16}veux {\kf16}une {\kf60}princesse {\k20}{\kf26}avec {\kf43}zéro {\kf91}turbulence !
+Dialogue: 0,0:01:06.81,0:01:09.73,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}Elle {\kf22}veut {\kf16}un {\k0}{\kf25}homme {\kf91}riche, beau {\kf25}et {\kf66}attentionné
+Dialogue: 0,0:01:09.76,0:01:13.69,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Moi {\kf26}je {\kf33}cherche {\kf31}encore {\kf39}comment {\kf48}repasser {\kf24}mon {\kf50}T-shirt {\kf54}froissé !
+Dialogue: 0,0:01:13.72,0:01:15.22,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}La {\kf44}vie, c'est {\kf13}quoi {\kf34}ça {\k18}{\kf23}? (Hey !)
+Dialogue: 0,0:01:15.25,0:01:16.80,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}J'ai {\kf14}pas {\kf40}compris {\kf48}le programme !
+Dialogue: 0,0:01:16.83,0:01:18.17,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Je {\kf16}veux {\kf40}devenir {\kf69}millionnaire
+Dialogue: 0,0:01:18.20,0:01:20.42,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Mais {\kf27}mon {\k1}{\kf16}compte {\kf26}fait {\kf13}du {\kf64}cinéma !
+Dialogue: 0,0:01:20.45,0:01:21.49,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}La {\kf42}vie, c'est {\kf15}quoi {\kf23}ça\h?
+Dialogue: 0,0:01:21.52,0:01:23.55,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}J'ai {\kf19}des {\kf64}projets, mais {\k1}{\kf14}pas {\kf18}les {\kf43}moyens !
+Dialogue: 0,0:01:23.58,0:01:24.86,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Je {\k1}{\kf23}veux {\kf29}toucher {\kf16}les {\kf42}étoiles
+Dialogue: 0,0:01:24.89,0:01:27.29,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf10}Mais {\kf37}j'arrive {\kf19}même {\kf14}pas {\kf11}à {\kf24}la {\kf25}fin {\kf21}du {\kf32}mois !
+Dialogue: 0,0:01:27.32,0:01:28.86,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Quand {\kf31}maman {\kf23}dit\h: {\kf34}«\hViens, on {\kf18}doit {\kf38}parler\h»
+Dialogue: 0,0:01:28.89,0:01:30.65,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Même {\kf9}le {\kf21}cœur {\kf32}commence {\kf16}à {\k1}{\kf69}accélérer !
+Dialogue: 0,0:01:30.68,0:01:32.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Quand {\kf23}elle {\kf23}dit\h: {\kf14}«\hJe {\kf20}suis {\kf8}pas {\kf43}fâchée\h»
+Dialogue: 0,0:01:32.23,0:01:33.78,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Tu {\kf22}sais {\kf11}déjà {\kf14}que {\kf18}tu {\kf9}vas {\kf18}être {\kf48}interrogé !
+Dialogue: 0,0:01:33.81,0:01:35.53,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Je {\kf8}dis {\kf11}que {\kf8}je {\kf22}suis {\kf75}occupé, très {\kf46}demandé
+Dialogue: 0,0:01:35.56,0:01:37.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Mais {\kf15}je suis {\kf21}sur {\kf9}mon {\kf23}lit {\kf8}à {\kf34}regarder {\kf11}des {\kf47}vidéos !
+Dialogue: 0,0:01:37.59,0:01:39.36,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}J'ai {\k2}{\kf18}quinze {\kf37}onglets {\kf35}ouverts {\kf8}dans {\kf21}ma {\k2}{\kf31}tête
+Dialogue: 0,0:01:39.39,0:01:41.17,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Mais {\kf30}aucun {\kf8}ne {\kf16}veut {\kf42}terminer {\kf24}sa {\kf39}quête !
+Dialogue: 0,0:01:41.20,0:01:42.86,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Moi\h: {\k13}{\kf16}Cette {\kf24}fois, je {\kf15}vais {\kf30}devenir {\kf44}sérieux
+Dialogue: 0,0:01:42.89,0:01:45.43,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Mon {\kf38}cerveau\h: {\k23}{\kf15}On {\kf28}regarde {\kf28}juste {\kf10}une {\kf29}petite {\kf43}vidéo\h?
+Dialogue: 0,0:01:45.46,0:01:46.17,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Moi\h: {\kf24}Non !
+Dialogue: 0,0:01:46.20,0:01:47.76,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}Mon {\kf45}cerveau\h: {\k16}{\kf18}Juste {\kf26}cinq {\kf45}minutes\h?
+Dialogue: 0,0:01:47.79,0:01:48.76,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf10}Moi\h: {\kf89}Bon… d'accord
+Dialogue: 0,0:01:48.79,0:01:50.12,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Cinq {\kf34}minutes {\kf38}deviennent {\kf20}trois {\kf21}heures !
+Dialogue: 0,0:01:50.15,0:01:51.81,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf24}perdu {\kf14}le {\kf42}temps, j'ai {\kf25}perdu {\kf24}mes {\k0}{\kf19}heures !
+Dialogue: 0,0:01:51.84,0:01:53.57,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}J'avais {\kf11}des {\kf82}objectifs, j'avais {\kf13}des {\kf45}ambitions
+Dialogue: 0,0:01:53.60,0:01:56.31,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}Maintenant {\kf12}je {\kf25}connais {\kf22}toutes {\kf11}les {\kf38}vidéos {\kf8}de {\kf14}la {\kf43}saison !
+Dialogue: 0,0:01:57.89,0:01:59.02,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}La {\kf43}vie, c'est {\kf15}quoi {\kf22}ça {\k14}{\kf10}? (Hey !)
+Dialogue: 0,0:01:59.05,0:02:00.79,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf40}Personne {\kf15}m'a {\kf28}donné {\kf20}le {\kf19}mode {\kf47}d'emploi !
+Dialogue: 0,0:02:00.82,0:02:02.46,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}On {\k0}{\kf22}fait {\kf21}des {\kf31}plans, on {\kf33}change {\kf18}de {\kf25}voie
+Dialogue: 0,0:02:02.49,0:02:04.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}On {\k1}{\kf37}tombe, on {\kf37}rit, et {\k2}{\kf11}puis {\kf13}on {\kf22}y {\kf30}croit !
+Dialogue: 0,0:02:04.59,0:02:05.58,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}La {\kf45}vie, c'est {\kf16}quoi {\kf20}ça\h?
+Dialogue: 0,0:02:05.61,0:02:07.49,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}On {\kf13}veut {\kf14}le {\kf56}luxe, on {\kf42}commence {\kf18}en {\k3}{\kf24}bas !
+Dialogue: 0,0:02:07.52,0:02:09.14,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Même {\kf24}si {\kf35}demain {\kf31}reste {\kf13}un {\kf39}mystère
+Dialogue: 0,0:02:09.17,0:02:11.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Aujourd'hui {\kf35}on {\kf29}danse, on {\kf46}verra {\kf40}après !
+Dialogue: 0,0:02:11.11,0:02:13.03,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf117}Bref…
+Dialogue: 0,0:02:13.30,0:02:14.91,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf105}Demain, nouvelle {\kf25}vie
+Dialogue: 0,0:02:14.94,0:02:16.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf41}Nouvelle {\kf80}discipline
+Dialogue: 0,0:02:16.51,0:02:17.82,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf30}Nouveau {\kf47}départ
+Dialogue: 0,0:02:17.85,0:02:19.51,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf94}Enfin… lundi {\kf63}prochain !
+Dialogue: 0,0:02:19.54,0:02:21.55,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf68}Haha {\k57}{\kf8}! Brrr !

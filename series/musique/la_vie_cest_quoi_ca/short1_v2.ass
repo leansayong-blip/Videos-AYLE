@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:01.62,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}La {\kf38}vie, c'est {\kf20}quoi {\kf25}ça {\k27}{\kf18}? (Hey !)
+Dialogue: 0,0:00:01.65,0:00:03.24,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf18}pas {\kf38}compris {\kf8}le {\kf49}programme {\k14}{\kf18}! (Brrr !)
+Dialogue: 0,0:00:03.27,0:00:04.59,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf8}Je {\kf16}veux {\kf44}devenir {\kf69}millionnaire
+Dialogue: 0,0:00:04.62,0:00:06.85,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf12}Mais {\kf21}mon {\kf25}compte {\kf19}fait {\kf12}du {\kf63}cinéma !
+Dialogue: 0,0:00:06.88,0:00:07.85,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}La {\kf41}vie, c'est {\kf15}quoi {\kf23}ça\h?
+Dialogue: 0,0:00:07.88,0:00:09.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}J'ai {\kf19}des {\kf66}projets, mais {\kf11}pas {\kf19}les {\kf49}moyens !
+Dialogue: 0,0:00:09.95,0:00:11.24,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Je {\k2}{\kf23}veux {\kf29}toucher {\kf15}les {\kf43}étoiles
+Dialogue: 0,0:00:11.27,0:00:13.96,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf11}Mais {\kf35}j'arrive {\kf26}même {\kf14}pas {\kf8}à {\kf24}la {\kf27}fin {\kf20}du {\kf32}mois !
+Dialogue: 0,0:00:14.42,0:00:17.37,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf10}Le {\kf35}réveil {\kf46}sonne, je {\kf50}négocie {\kf24}cinq {\kf56}minutes
+Dialogue: 0,0:00:17.90,0:00:20.73,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Une {\kf22}heure {\kf30}après, je {\kf28}suis {\kf24}toujours {\kf23}sous {\kf25}la {\kf38}couette !
+Dialogue: 0,0:00:21.10,0:00:23.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Je {\kf29}regarde {\kf38}l'heure, je {\kf28}commence {\kf19}à {\kf72}transpirer
+Dialogue: 0,0:00:24.19,0:00:27.29,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Même {\kf14}mes {\kf38}chaussures {\kf34}savent {\kf10}que {\kf8}je {\kf30}vais {\kf39}arriver {\kf16}en {\kf31}retard !
