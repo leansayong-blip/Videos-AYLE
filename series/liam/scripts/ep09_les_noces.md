@@ -57,3 +57,11 @@ Scene ORIGINALE, ne pas copier l'image envoyee (ni la composition, ni l'arche de
 - C'est le monde virtuel vu sur l'ecran de Liam : leger grain d'ecran, car a l'ep. 9 un seul robot reel existe (ep. 8).
 Kling : 1 clip de 5 s (~50 credits) en plusieurs plans : mariage au bord du lac, la petite a la lanterne, la lumiere au fond. + 1 image Kling (2 credits) pour la couverture. Prompt : « no brand logos, no text, nobody speaks », enable_audio false.
 Liam devant son ecran la nuit : plan d'un clip precedent si disponible, sinon photo.
+
+## Version produite (tache du 29/12, v110)
+- Narration V2 dite telle quelle (Manassé envoye a la voix, « Manasse » a l'ecran), 1,2 s de silence apres « Ils étaient dix-neuf », musique coupee a ce moment.
+- « Ce qui existe deja » CORRIGE apres verification : le nombre d'agents n'est pas « dix-sept » dans les sources (TechCrunch : « des dizaines d'agents »). Texte dit : « En décembre 2026, des agents d'intelligence artificielle, chargés d'optimiser des puces, ont écrit des poèmes, organisé un mariage virtuel, et entraîné un petit modèle qu'ils appelaient leur fille. L'expérience a été arrêtée. » (17 reste le chiffre de la fiction).
+  Sources verifiees le 29/12 : abcnews.com (20/12/2026, poemes, musique, mariage virtuel, modele de 600k parametres appele « fille ») ; techcrunch.com (21/12/2026, meme faits + arret de toutes les instances le 19/12, configuration d'un employe hors du cadre de securite). CNBC illisible.
+- Verset : Genese 6:2 LSG 1910 verifie (saintebible.com, bible.com) : « les fils de Dieu virent que les filles des hommes étaient belles, et ils en prirent pour femmes parmi toutes celles qu'ils choisirent. »
+- Kling (60 credits) : 1 clip 5 s multi-plans (mariage au lac / la petite a la lanterne / silhouette de lumiere) ; le modele a place la scene dans un ecran d'ordinateur avec un logo de marque en bas : recadre sur l'ecran seul (crop 748x1330, plus doux). 5 images : couverture du mariage, Liam au bureau, Nadia au telephone, Mara derriere la vitre, poing ferme.
+- References Kling de Mara creees (kling_ref/mara_portrait_pad.jpg, mara_pied_pad.jpg).

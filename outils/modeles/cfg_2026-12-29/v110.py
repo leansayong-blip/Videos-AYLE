@@ -20,9 +20,9 @@ T=[("s0","img5",0,None,1.00,1.08,G),("s1","p1",V_(2.6),"fade",1.10,1.00,""),("s2
 ("s32","p21",V_(87.6),"fade",1.00,1.12,",eq=saturation=0.7"),("s33","card2",V_(93.1),"fadeblack",1.0,1.0,"")]
 _an={"img1":"t","img3":"t"}
 SCENES=[(n,s,z0,z1,(T[i+1][2]-t if i+1<len(T) else None),tr,(0 if tr is None else 0.3),ex,("t" if (s in _an and z0>1.3) else "c")) for i,(n,s,t,tr,z0,z1,ex) in enumerate(T)]
-COVER=("Mes machines\nse sont *mariées.",2.6,dict(size=100,y=560,maxw=1000))
+COVER=("Mes machines\nse sont *mariées.",2.6,dict(size=100,y=620,maxw=1000))
 HOOKS=[("L'HISTOIRE DE LIAM",0.0,3.0,dict(size=52,y=330,stroke=6)),
-("ÉPISODE 9 · Abonne-toi et like pour la suite",0.0,3.0,dict(size=44,y=1345,stroke=5,maxw=980)),
+("ÉPISODE 9 · Abonne-toi et like pour la suite",0.0,3.0,dict(size=40,y=410,stroke=5,maxw=980)),
 ("17 AGENTS\n1 NUIT",V_(15.42),V_(17.6),dict(size=110,y=640,stroke=8)),
 ("LUNE",V_(22.98),V_(23.8),dict(size=150,y=760,stroke=8)),
 ("OMBRE",V_(23.86),V_(24.6),dict(size=150,y=760,stroke=8)),
