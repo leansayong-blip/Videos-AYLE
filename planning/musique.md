@@ -184,3 +184,18 @@ Nouvelles affiches VALIDEES par Leans, paroles mot par mot, textes optimises (se
 
 ## Par toi je suis fort : NOUVELLE AFFICHE (29/12 14:45)
 style anime (rayon qui respire, etincelles des chaines, poussieres dorees, paroles mot par mot) : series/musique/par_toi_je_suis_fort/build_v2.py (fonction lumiere() reutilisable). full_v2.mp4, short_v2.mp4 (203,45 s), short_v2_55s.mp4 (55 s). YouTube uniquement, voir youtube_file.md.
+
+## CHOIX DE LEANS (29/12 apres-midi) : PRIME SUR LES SECTIONS PRECEDENTES
+- « La vie, c'est quoi ça ? » : version 2:27 (Suno 30d83303). « Par toi je suis fort » : version 4:14 (Suno 3e87866d). Nouvelles affiches, 1 complete + 2 shorts chacune. Instagram + TikTok PROGRAMMES :
+| Sortie (Paris) | Video | post |
+|---|---|---|
+| lun 04/01 18:30 | La vie, complete | 2a74bd6a-1b68-4138-9cfe-0bb8b06e97a3 |
+| mer 06/01 18:30 | La vie, short maman | e219bd2d-52f3-4582-8d80-6402557d40fd |
+| jeu 07/01 21:00 | Par toi, complete 4:14 | 38815a60-c4c2-4ed0-8b92-d2c9cd73faee |
+| ven 08/01 18:30 | La vie, short reveil | d08af2b7-54b3-4a1d-bc13-53374ccb71a7 |
+| dim 10/01 14:00 | Par toi, short relever | 0827e331-d39b-4179-a934-d202105980aa |
+| mar 12/01 21:00 | Par toi, short victoire | 0ee3d901-6e4f-46d1-99e0-ee23c0cf02f4 |
+- YouTube La vie : brouillons 73c5ab5d et 3aae695f passes a la version 2:27, toujours en differe.
+- YouTube Par toi : brouillons encore en version 4:28 (affiche aux chaines). QUESTION POSEE A LEANS : les passer en 4:14 (medias vidIQ prets : complete 2cbc6e6a-a38b-4b1d-83e5-34c934723506, relever ce312037-27d4-49b9-9b3c-18aa31bf99aa, victoire 99a0a812-5fb1-432a-a911-c00a90d3e559) ? NE PAS ENVOYER avant sa reponse.
+- Soldes : 14 telechargements Suno sur 20 (renouvellement 28/01/2027).
+- Modele de montage Melodies Divines : je_ne_le_savais_pas/build.py ou par_toi_je_suis_fort/build_414.py.
