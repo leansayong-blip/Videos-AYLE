@@ -651,10 +651,9 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 
 ## MUSIQUE : 3 SHORTS PAR CHANSON (Leans, 29/12 11:30 ; remplace « un seul short par chanson » et « YouTube : pas les shorts »)
 - INSTAGRAM @laterreduprince + TIKTOK : 1 version complete + TOUJOURS 3 shorts (~35 s, jusqu'a ~45 s pour finir une phrase), les 3 meilleurs passages, tous differents, debut sur une phrase forte, fin sur une fin de phrase.
-- YOUTUBE : version complete + 1 SEUL short (le meilleur), TheOne puis Ayle&Co (file B). Jamais 2 videos a la meme heure.
+- YOUTUBE (Leans 29/12, derniere decision) : UNIQUEMENT la version complete, TheOne puis Ayle&Co (file B). AUCUN short de musique sur YouTube.
 - Creneaux des shorts Instagram + TikTok (12 par semaine) : mardi, jeudi, samedi 21:00 ; 18:30 lundi, mardi, mercredi, vendredi, samedi ; mardi et jeudi 13:30 ; samedi 16:00 ; dimanche 14:00. Pas de musique le jeudi a 18:30 (Ayle t'encourage a 20:00). Verifier que le creneau est libre ; etaler les 3 shorts d'une chanson sur des jours differents, apres la complete.
-- Creneaux des shorts YouTube TheOne : mardi, jeudi, samedi 21:00, et un 4e samedi 13:00.
-- QUOTA YOUTUBE : 4 chansons = 8 videos par semaine et par chaine, soit 16 des 21 envois hebdomadaires si les deux chaines sont servies. La complete et le short sur TheOne passent d'abord ; la file B (Ayle&Co) attend.
+- QUOTA YOUTUBE : 4 completes par semaine et par chaine, soit 8 des 21 envois hebdomadaires. TheOne d'abord, la file B attend.
 
 ## TIKTOK @ayletapprend : COMPTE LANGUES (Leans, 29/12 11:15)
 - Nouveau compte TikTok @ayletapprend : UNIQUEMENT les videos « Apprends ... en chantant » (complete + 3 shorts). Rien d'autre dessus.
