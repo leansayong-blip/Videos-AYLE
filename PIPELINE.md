@@ -696,3 +696,13 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Zones sures : rien d'important sous y=1540 (interface TikTok) ; titre entre y=240 et y=1680 (grille Instagram).
 - Premiere image de la video = affiche complete et lisible (elle sert de couverture).
 - Avant de publier : regarder l'affiche reduite a 200 px de large ; le titre doit rester lisible.
+
+## CHOIX DES CHANSONS PAR LEANS (29/12 14:10 ; PRIME sur « VALIDATION DES MELODIES DIVINES » et sur les langues « automatiques »)
+- LE DIMANCHE (passage de 19:17) : creer TOUTES les chansons de la semaine suivante (du lundi au dimanche : 3 langues + 2 Melodies Divines), 1 creation = 2 versions par chanson. N'en creer AUCUNE les autres jours, sauf demande de Leans.
+- Puis lui envoyer UN message avec, pour chaque chanson : titre, serie, date de sortie, lien Suno VERSION A et VERSION B avec leur DUREE (il designe les versions par la duree, ex. « 4:14 »), mon avis en une ligne ; paroles completes et versets pour les Melodies Divines. Il choisit A ou B pour chacune.
+- NE RIEN TELECHARGER, MONTER NI PROGRAMMER avant son choix (evite de gaspiller les telechargements). Ne jamais choisir a sa place.
+- TANT QU'IL N'A PAS REPONDU : une notification toutes les 2 heures (PushNotification courte : quelles chansons attendent), entre 08:00 et 23:00, heure de Paris. Outil : send_later (delay_minutes 120) dans la session qui a envoye la liste, a reprogrammer a chaque rappel ; arreter des qu'il a tout choisi.
+- Reponse partielle : lancer les chansons choisies, continuer les rappels pour les autres. Pas de choix a l'heure de sortie : reporter la chanson.
+- Quand il ecoute, il peut preferer une version ecartee : garder les liens des deux versions dans planning/musique.md.
+- REPUBLICATION : quand Leans prefere une autre version ou une nouvelle affiche, republier sur les TROIS reseaux : Instagram, TikTok et YouTube.
+- « Trap humour » : affiche avec badge='HUMOUR' dans outils/affiche.py. Plus de nouvelles musiques droles, sauf demande.

@@ -77,6 +77,9 @@ def serie_divine(im):
         a=W/2+s*(w/2+34); z=W/2+s*(w/2+210); [d.line((a+(z-a)*k/60,y-10,a+(z-a)*(k+1)/60,y-10),fill=(255,int(205-k),int(110-k)),width=3 if k<40 else 2) for k in range(60)]
         q=11; d.polygon([(a,y-10-q),(a+4,y-14),(a+q,y-10),(a+4,y-6),(a,y-10+q),(a-4,y-6),(a-q,y-10),(a-4,y-14)],fill=(255,226,140))
     return im
+def serie_humour(im):   # « TRAP HUMOUR by Ayle&Co »
+    om=(22,4,40); f=ImageFont.truetype(ANTON,128); mot='TRAP HUMOUR'; sp=9; w=f.getlength(mot)+sp*(len(mot)-1); x=(W-w)/2; base=318
+    b=_lettrage(im,mot,f,x,base,((255,120,220),(150,60,255)),(255,255,255),5,10,om,sp); _script(im,'by Ayle&Co',76,W-250,base+42,4,((255,240,170),(255,186,40)),om); return im
 def poster(cover,out,badge,l1,l2,hook,grad=((255,232,120),(255,160,20)),flag='PT',ombre=(4,18,48),sat=1.12,y0t=268):
     im=Image.open(cover).convert('RGB').resize((W,H),Image.LANCZOS)
     im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(sat)).enhance(1.06).filter(ImageFilter.UnsharpMask(2,60,2))
@@ -90,7 +93,7 @@ def poster(cover,out,badge,l1,l2,hook,grad=((255,232,120),(255,160,20)),flag='PT
     k=.52; lw,lh=int(W*k),int(420*k); lx,ly=(W-lw)//2,1876-lh
     yy,xx=np.mgrid[0:H,0:W]; om=np.clip(1.25-(((xx-W/2)/430)**2+((yy-1790)/150)**2),0,1)*.80; im=Image.composite(Image.new('RGB',(W,H),ombre),im,Image.fromarray((om*255).astype('uint8')).filter(ImageFilter.GaussianBlur(22)))   # ombre douce : lisible sur toute image
     c=Image.new('RGB',(W,H)); c.paste(im.crop((lx,ly,lx+lw,ly+lh)).resize((W,420),Image.LANCZOS))
-    c=serie_langue(c,badge,flag) if isinstance(flag,str) else serie_divine(c)
+    c=serie_langue(c,badge,flag) if isinstance(flag,str) else (serie_humour(c) if badge=='HUMOUR' else serie_divine(c))
     im.paste(c.crop((0,0,W,420)).resize((lw,lh),Image.LANCZOS),(lx,ly))
     y=_titre(im,l1,_fit(l1,XB,920,170),y0t,((255,255,255),(214,226,245)),ombre)
     y=_titre(im,l2,_fit(l2,XB,960,170),y+46,grad,ombre)
