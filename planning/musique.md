@@ -155,23 +155,21 @@ Até logo ! À bientôt !
 - Pas encore telechargees : 2 credits de la reserve (total 3 sur 20 avec Um cafe). Ne pas utiliser les anciens fichiers full.mp4 (son gratuit) ni leurs anciens brouillons YouTube.
 - Leans 29/12 00:19 : « je te laisse tout gerer, je t'autorise ». Par toi (paroles deja validees) peut sortir ; s'il fait une remarque apres ecoute, l'annuler. Les NOUVELLES Melodies Divines restent a lui presenter avant publication (regle du 29/12 00:14).
 
-## ETAT AU 29/12 11:45 (a lire en premier au prochain run ; remplace les statuts precedents)
-Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 dans chaque dossier), montees, verifiees. Um café : videos refaites avec le nom « Apprends le portugais avec Ayle » et reprogrammees dans les memes posts. NE RIEN REFAIRE de ce qui suit.
-| Sortie (Paris) | Video | Instagram + TikTok |
+## ETAT AU 29/12 12:15 (a lire en premier ; remplace les statuts precedents) : NE RIEN REFAIRE
+Nouvelles affiches VALIDEES par Leans, paroles mot par mot, textes optimises (series/musique/TEXTES_POSTS.md). Instagram + TikTok PROGRAMMES :
+| Sortie (Paris) | Video | post |
 |---|---|---|
-| mer 30/12 21:00 | Um café, por favor, complete | PROGRAMME (post 33286a7b-6f11-4bb4-a0f7-93e8605cfab2) |
-| sam 02/01 21:00 | Um café, short 76,4 s | PROGRAMME (post b59e87e3-c65e-4755-a6be-2d64d1acc226) |
-| dim 03/01 21:00 | Je ne le savais pas, complete | PROGRAMME (post 5e88aed2-9c22-488f-b41f-0676a0150e2d) |
-| mar 05/01 21:00 | Je ne le savais pas, extrait 1 (99,4 s) | PROGRAMME (post 97081c75-615b-422e-a054-263f74fdb624) |
-| sam 09/01 16:00 | Je ne le savais pas, extrait 2 (2:18, demande de Leans) | PROGRAMME (post 49593a88-ba01-429f-a85d-4f4573557950) |
-| ven 01/01 18:30 | Um café, short 2 (couplet 1 + refrain) | PROGRAMME (post cbfb2698-4f1e-4936-b10b-64f50e033573) |
-| lun 04/01 18:30 | Um café, short 3 (couplet 2 + refrain final) | PROGRAMME (post 1e0c411a-89bc-431c-aec5-c31053529b0a) |
-| jeu 07/01 13:30 | Je ne le savais pas, extrait 3 (38,4 s, « Je suis avec toi » + refrain) | PROGRAMME (post 1e356b5d-1d94-453a-b40c-c479cd5a1256) |
-- ANCIENNE REGLE, remplacee par 2 shorts :  complete + 3 shorts ; YouTube = complete + 1 short, en differe. Voir PIPELINE.md « MUSIQUE : 3 SHORTS PAR CHANSON ».
-- YouTube (complete + 1 short, en differe) : brouillons inscrits dans planning/youtube_file.md, envoi par la tache de 14:47. La vie (post 73c5ab5d) et Par toi (post 9fea11af) : YouTube uniquement.
-- Soldes 29/12 11:20 : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ 179.
+| mer 30/12 21:00 | Um café, complete | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 |
+| ven 01/01 18:30 | Um café, short 2 (premiere phrase) | cbfb2698-4f1e-4936-b10b-64f50e033573 |
+| sam 02/01 21:00 | Um café, short 1 (obrigado / obrigada) | b59e87e3-c65e-4755-a6be-2d64d1acc226 |
+| dim 03/01 21:00 | Je ne le savais pas, complete | 5e88aed2-9c22-488f-b41f-0676a0150e2d |
+| mar 05/01 21:00 | Je ne le savais pas, extrait 1 | 97081c75-615b-422e-a054-263f74fdb624 |
+| sam 09/01 16:00 | Je ne le savais pas, extrait 2 (2:18) | 49593a88-ba01-429f-a85d-4f4573557950 |
+- RESERVE, non programmes (regle = 2 shorts) : Um café short 3 (1e0c411a, raccord audio a 18,6 s a faire ecouter a Leans avant usage), Je ne le savais pas extrait 3 (1e356b5d).
+- YouTube (complete + 1 short, en differe) : brouillons sans date dans planning/youtube_file.md.
+- Soldes : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ ~149.
 - RESTE A FAIRE (voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends l'anglais avec Ayle » n°1 ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; sam 09/01 « Learn Japanese with Ayle » n°1 ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
-- Creneaux de shorts deja pris : 05/01 21:00, 07/01 13:30, 09/01 16:00 (Je ne le savais pas), 04/01 18:30 (Um café). Les 3es shorts deja programmes restent.
+- Creneaux de shorts deja pris : 05/01 21:00, 09/01 16:00.
 - Methode : audio-download -> song.mp3 ; audio-lyrics-alignment -> outils/suno_lyr.py -> lyr.json ; build.py ; render.sh ; git push ; import vidIQ par URL raw.githubusercontent.com/leansayong-blip/Videos-AYLE/main/...
 - PLAYLISTS (question de Leans, 29/12) : impossibles avec les outils actuels (ni YouTube ni TikTok) ; a faire a la main.
 

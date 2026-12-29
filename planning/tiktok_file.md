@@ -121,4 +121,4 @@ Regles :
 - Retard TikTok (26/12) : v102 27/12 -> 30/12 (3 jours), v103 27/12 -> 31/12 (4 jours) ; Liam ep. 8 et France n°4 a l'heure (creneaux reserves).
 - Retard TikTok (25/12) : v99 26/12 -> 30/12 (4 jours).
 - Retard TikTok (24/12) : v97 25/12 -> 28/12 (3 jours), v98 25/12 -> 29/12 (4 jours). Avant : 1 a 4 jours (v95 Liam : 24/12 -> 25/12 ; v94 : 23/12 -> 26/12 ; v93 : 23/12 -> 27/12 ; v96 : 24/12 -> 27/12, 3 jours).
-- Musique PROGRAMMEE (29/12 11:40) : 01/01 18:30 Um café short 2 (cbfb2698) ; 04/01 18:30 Um café short 3 (1e0c411a) ; 07/01 13:30 Je ne le savais pas extrait 3 (1e356b5d) ; 30/12 21:00 Um café (post 33286a7b) ; 02/01 21:00 son short (b59e87e3) ; 03/01 21:00 Je ne le savais pas (5e88aed2) ; 05/01 21:00 extrait 1 (97081c75) ; 09/01 16:00 extrait 2 (49593a88). Deja programmes : 29/12 et 01/01 21:00 shorts « Un enfant nous est né ».
+- Musique PROGRAMMEE (29/12 12:15) : 30/12 21:00 (33286a7b), 01/01 18:30 (cbfb2698), 02/01 21:00 (b59e87e3), 03/01 21:00 (5e88aed2), 05/01 21:00 (97081c75), 09/01 16:00 (49593a88), plus les shorts « Un enfant nous est né » 29/12 et 01/01 21:00.
