@@ -155,16 +155,24 @@ Até logo ! À bientôt !
 - Pas encore telechargees : 2 credits de la reserve (total 3 sur 20 avec Um cafe). Ne pas utiliser les anciens fichiers full.mp4 (son gratuit) ni leurs anciens brouillons YouTube.
 - Leans 29/12 00:19 : « je te laisse tout gerer, je t'autorise ». Par toi (paroles deja validees) peut sortir ; s'il fait une remarque apres ecoute, l'annuler. Les NOUVELLES Melodies Divines restent a lui presenter avant publication (regle du 29/12 00:14).
 
-## RUN DU 29/12 00:21 : etat et suite (a lire en premier au prochain run)
-- BLOQUE : suno-data-uploads.s3.amazonaws.com ET assets.vidiq.com refuses (403). Aucun son ni image recupere, RIEN de nouveau programme. Leans prevenu (message + push) : a autoriser avant le 29/12 19:00.
-- « Um café, por favor » (mercredi 30/12 21:00, short samedi 02/01 21:00) : PRET sauf son et image. Dossier series/musique/um_cafe_por_favor/ : build.py, render.sh, full.ass, short.ass, textes.md (textes controles). Mise en page verifiee sur apercu. Cover Kling : vidIQ imageId d3c37219-fafc-4e40-9f5a-d55902a1372a ; video de 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dj4zck933jvdbtscmjcbtk53.mp4 (1re image -> cover.jpg).
-  Suite : audio-download a3f69013 (deja debloque, gratuit) -> song.mp3 ; cover.jpg ; python3 build.py ; ./render.sh full 0 141 full.ass ; ./render.sh short 76.4 35.2 short.ass ; verifier des images ; pousser ; importer ; programmer. Si impossible avant mercredi 21:00 : reporter au mercredi 06/01 et prevenir Leans.
-- « La vie, c'est quoi ça ? » (Pro c1e84b68, YouTube 31/12) et « Par toi je suis fort » (Pro 1c673957, YouTube 02/01) : paroles calees lyr.json + full_pro.ass + render_pro.sh prets (poster.jpg existe). Non telechargees (2 credits a depenser seulement quand le domaine passe). Sorties : ./render_pro.sh full_pro 0 148.4 full_pro.ass ; ./render_pro.sh full_pro 0 268 full_pro.ass
-- Outil : outils/suno_lyr.py (sortie de audio-lyrics-alignment -> lyr.json).
+## ETAT AU 29/12 11:20 (a lire en premier au prochain run ; remplace les statuts precedents)
+Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 dans chaque dossier), montees, verifiees. NE RIEN REFAIRE de ce qui suit.
+| Sortie (Paris) | Video | Instagram + TikTok |
+|---|---|---|
+| mer 30/12 21:00 | Um café, por favor, complete | PROGRAMME (post 33286a7b-6f11-4bb4-a0f7-93e8605cfab2) |
+| sam 02/01 21:00 | Um café, short 76,4 s | PROGRAMME (post b59e87e3-c65e-4755-a6be-2d64d1acc226) |
+| dim 03/01 21:00 | Je ne le savais pas, complete | PROGRAMME (post 5e88aed2-9c22-488f-b41f-0676a0150e2d) |
+| mar 05/01 21:00 | Je ne le savais pas, extrait 1 (99,4 s) | PROGRAMME (post 97081c75-615b-422e-a054-263f74fdb624) |
+| sam 09/01 16:00 | Je ne le savais pas, extrait 2 (2:18, demande de Leans) | PROGRAMME (post 49593a88-ba01-429f-a85d-4f4573557950) |
+- YouTube (complete seulement) : brouillons inscrits dans planning/youtube_file.md, envoi par la tache de 14:47. La vie (post 73c5ab5d) et Par toi (post 9fea11af) : YouTube uniquement.
+- Soldes 29/12 11:20 : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ 179.
+- RESTE A FAIRE : musique drole n°1 lundi 04/01 (short jeudi 07/01 21:00) ; anglais n°1 mercredi 06/01 (short samedi 09/01 21:00) ; Melodies Divines n°3 vendredi 08/01, a presenter a Leans au plus tard le 04/01 (short mardi 12/01 21:00).
+- Methode : audio-download -> song.mp3 ; audio-lyrics-alignment -> outils/suno_lyr.py -> lyr.json ; build.py ; render.sh ; git push ; import vidIQ par URL raw.githubusercontent.com/leansayong-blip/Videos-AYLE/main/...
+- PLAYLISTS (question de Leans, 29/12) : impossibles avec les outils actuels (ni YouTube ni TikTok) ; a faire a la main.
 
-## Melodies Divines n°2 « Je ne le savais pas » : dimanche 03/01/2027 21:00 - VALIDÉ par Leans le 29/12 (« Je valide les sons »), chanson et paroles : telecharger 7881db19, monter, programmer
+## Melodies Divines n°2 « Je ne le savais pas » : dimanche 03/01/2027 21:00 - VALIDÉ par Leans le 29/12 (« Je valide les sons »), chanson et paroles : TELECHARGE, MONTE ET PROGRAMME
 - Versets : Genese 28:10-17 (LSG 1910 verifie sur blueletterbible.org/ls/gen/28) ; v. 15 « je suis avec toi, je te garderai partout où tu iras » ; v. 16 ; v. 17.
-- Version RETENUE : 7881db19-d5bd-47fa-929c-93ac2705e372 (215 s, 8/10, « moi » final audible, 12 s de piano, fin propre). Ecartees : 993f19f6 (mots flous), b3c67da5 et 3925fb71 (dernier mot coupe). 2 creations sur 3 utilisees. PAS telechargee.
+- Version RETENUE : 7881db19-d5bd-47fa-929c-93ac2705e372 (215 s, 8/10, « moi » final audible, 12 s de piano, fin propre). Ecartees : 993f19f6 (mots flous), b3c67da5 et 3925fb71 (dernier mot coupe). 2 creations sur 3 utilisees. Telechargee le 29/12.
 - Short propose : 99 s -> 134 s (refrain 2 + debut du pont), mardi 05/01 21:00.
 - Paroles : metadata.lyrics de Suno (audio-retrieve), identiques au message envoye. Duree > 3 min : video normale sur YouTube, pas de #shorts.
 - Cover Kling (2 credits) : generationId AW8m39VWuQsh18LmJ3X28HCp6Q_guBjD1OlFjGdmZ0_x-P6C_alewz7b6emKCgRyiMewT3CD (Jacob endormi, echelle de lumiere) ; imageId vidIQ 68ff18f1-4f36-43b6-be7f-646fcae4eb2c ; video 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dsuzakh3meyibz803ewajwe3.mp4 (image verifiee, OK)

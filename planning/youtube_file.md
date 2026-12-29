@@ -142,9 +142,12 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne
 
-## MUSIQUES PRO : pas encore envoyables (note du 29/12 00:35, brouillons a creer quand le son est recupere)
-- « Um café, por favor » : TheOne mercredi 30/12 21:00, puis file B. Video non rendue (domaines audio et image bloques).
-- « La vie, c'est quoi ça ? » (Pro) : TheOne jeudi 31/12 21:00, puis file B. Non rendue.
-- « Par toi je suis fort » (Pro) : TheOne samedi 02/01 21:00, puis file B. Non rendue.
-- Melodies Divines n°2 « Je ne le savais pas » : TheOne dimanche 03/01 21:00 SEULEMENT si « VALIDÉ » dans planning/musique.md.
-- Tant qu'aucun numero de post n'est inscrit ici, il n'y a rien a envoyer.
+## MUSIQUES PRO : brouillons PRETS (29/12 11:20), a envoyer par la tache de 14:47
+Envoyer le jour meme de la sortie (1 envoi reserve sur les 3 du quota) avec vidiq_social_post_draft_get (revision) puis vidiq_social_post_publish(postId, revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part.
+| Chanson | postId | TheOne (publishAt deja regle) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
+|---|---|---|---|
+| Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | mer 30/12 21:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |
+| La vie, c'est quoi ça ? (Pro) | 73c5ab5d-3145-4b0c-8ec4-b0977db1e842 | jeu 31/12 21:00 : d5a01a46-fc7d-43eb-868e-1a7e1b406cdf | 96a89c29-50a6-420e-b063-591fba52fd09 |
+| Par toi je suis fort (Pro, 4 min 28, pas un Short) | 9fea11af-a7aa-42ca-8843-cdc049bcea75 | sam 02/01 21:00 : 72de8bbe-8813-4a08-9ca9-a822c90a87cb | 80756c2f-baaa-4630-8b05-a0c74a106b32 |
+| Je ne le savais pas (VALIDÉ par Leans, 3 min 35, pas un Short) | 5e88aed2-9c22-488f-b41f-0676a0150e2d | dim 03/01 21:00 : 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |
+Dans la file B : apres le n°67, dans cet ordre (n°68 a n°71), chacune apres sa sortie TheOne.
