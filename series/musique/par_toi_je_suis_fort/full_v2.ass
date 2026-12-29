@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.05,0:00:12.40,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus…
+Dialogue: 0,0:00:17.41,0:00:19.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf140}Jésus…
+Dialogue: 0,0:00:21.14,0:00:23.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf28}Tout {\kf34}vient {\kf28}de {\kf41}toi…
+Dialogue: 0,0:00:24.84,0:00:27.02,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Tout {\kf33}est {\kf34}en {\kf47}toi…
+Dialogue: 0,0:00:29.49,0:00:34.30,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus, {\k35}{\kf30}par {\kf50}toi {\kf37}je {\kf63}suis {\kf31}pur
+Dialogue: 0,0:00:34.57,0:00:37.80,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Par {\kf20}ton {\kf50}sang, {\kf20}je {\kf52}suis {\kf81}lavé
+Dialogue: 0,0:00:44.20,0:00:49.10,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus, {\k36}{\kf30}par {\kf55}toi {\kf32}je {\kf56}suis {\kf46}fort
+Dialogue: 0,0:00:49.30,0:00:52.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf28}Même {\kf24}quand {\kf39}je {\kf33}suis {\kf104}éprouvé
+Dialogue: 0,0:00:56.07,0:00:59.63,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Par {\kf33}toi, {\kf27}je {\kf37}peux {\kf46}me {\kf124}relever
+Dialogue: 0,0:00:59.76,0:01:03.28,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Par {\kf32}toi, {\kf28}je {\kf37}peux {\kf47}tout {\kf119}affronter
+Dialogue: 0,0:01:03.88,0:01:06.86,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Quand {\kf24}les {\kf70}ténèbres {\kf110}m'environnent
+Dialogue: 0,0:01:07.08,0:01:10.26,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf36}Ta {\kf36}lumière {\kf17}me {\kf85}ramène {\kf25}à {\kf44}toi
+Dialogue: 0,0:01:13.73,0:01:18.12,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus, {\k41}{\kf31}par {\kf56}toi {\kf32}je {\kf60}suis {\kf38}pur
+Dialogue: 0,0:01:18.15,0:01:21.86,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf129}Jésus, {\kf29}par {\kf56}toi {\kf32}je {\kf48}suis {\kf44}fort
+Dialogue: 0,0:01:21.89,0:01:25.69,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf91}Jésus, {\kf21}par {\kf43}toi {\kf21}je {\kf52}suis {\kf38}plus {\kf39}fort
+Dialogue: 0,0:01:26.06,0:01:29.23,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Que {\kf25}les {\kf80}ténèbres {\kf53}autour {\kf10}de {\kf58}moi
+Dialogue: 0,0:01:30.50,0:01:33.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Par {\kf34}toi {\kf20}je {\kf52}suis {\kf37}plus {\kf42}fort
+Dialogue: 0,0:01:33.88,0:01:36.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Que {\kf48}toutes {\kf47}mes {\kf56}pensées
+Dialogue: 0,0:01:36.87,0:01:40.50,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Plus {\kf28}fort {\kf20}que {\kf28}mes {\kf85}désirs {\kf105}mauvais
+Dialogue: 0,0:01:40.79,0:01:43.94,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf31}Car {\kf38}ta {\kf68}vie {\kf48}vit {\kf20}en {\kf35}moi
+Dialogue: 0,0:01:55.99,0:01:59.09,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf28}Quand {\kf28}mes {\kf34}pensées {\kf29}veulent {\kf116}m'emporter
+Dialogue: 0,0:01:59.72,0:02:02.76,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Quand {\kf24}mes {\kf44}désirs {\kf24}veulent {\kf22}me {\kf93}détourner
+Dialogue: 0,0:02:03.36,0:02:06.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf24}Je {\kf25}me {\kf59}rappelle {\kf9}que {\kf19}je {\kf42}suis {\kf28}à {\kf31}toi
+Dialogue: 0,0:02:06.89,0:02:10.15,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Et {\kf22}que {\kf29}ta {\kf67}puissance {\kf55}agit {\kf28}en {\kf32}moi
+Dialogue: 0,0:02:10.48,0:02:13.94,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Je {\kf11}ne {\kf30}suis {\kf34}plus {\kf56}esclave {\kf38}de {\kf52}mes {\kf30}peurs
+Dialogue: 0,0:02:14.45,0:02:17.65,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf30}Tu {\kf11}as {\kf121}transformé {\kf49}mon {\kf34}cœur
+Dialogue: 0,0:02:17.84,0:02:21.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf42}Ce {\kf9}que {\kf28}je {\kf28}ne {\kf39}peux {\kf64}vaincre {\kf44}seul
+Dialogue: 0,0:02:21.36,0:02:24.84,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Je {\kf26}le {\kf47}dépose {\kf22}à {\kf43}tes {\kf38}pieds, {\kf72}Seigneur
+Dialogue: 0,0:02:27.57,0:02:31.94,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus, {\k35}{\kf37}par {\kf49}toi {\kf31}je {\kf62}suis {\kf43}pur
+Dialogue: 0,0:02:31.97,0:02:35.62,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf123}Jésus, {\kf29}par {\kf57}toi {\kf32}je {\kf55}suis {\kf47}fort
+Dialogue: 0,0:02:35.65,0:02:39.49,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf97}Jésus, {\kf16}par {\kf49}toi {\kf21}je {\kf47}suis {\kf43}plus {\kf36}fort
+Dialogue: 0,0:02:39.83,0:02:42.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Que {\kf25}les {\kf80}ténèbres {\kf57}autour {\kf18}de {\kf38}moi
+Dialogue: 0,0:02:44.25,0:02:47.16,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Par {\kf34}toi {\kf15}je {\kf52}suis {\kf43}plus {\kf43}fort
+Dialogue: 0,0:02:47.63,0:02:50.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Que {\kf50}toutes {\kf45}mes {\kf56}pensées
+Dialogue: 0,0:02:50.61,0:02:54.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Plus {\kf29}fort {\kf19}que {\kf28}mes {\kf91}désirs {\kf80}mauvais
+Dialogue: 0,0:02:54.47,0:02:57.58,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf31}Car {\kf45}ta {\kf64}vie {\kf46}vit {\kf19}en {\kf31}moi
+Dialogue: 0,0:02:59.03,0:03:01.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Ce {\kf31}n'est {\kf24}pas {\kf38}par {\kf43}ma {\kf53}force
+Dialogue: 0,0:03:02.47,0:03:05.41,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Ce {\kf30}n'est {\kf24}pas {\kf22}par {\kf41}mon {\kf77}pouvoir
+Dialogue: 0,0:03:05.96,0:03:09.12,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}C'est {\kf27}ton {\kf41}Esprit {\kf21}qui {\kf17}me {\kf110}fortifie
+Dialogue: 0,0:03:09.58,0:03:12.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}C'est {\kf13}ta {\kf36}grâce {\kf22}qui {\kf14}me {\kf51}fait {\kf74}tenir
+Dialogue: 0,0:03:12.16,0:03:15.80,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf37}Par {\kf160}toi… {\k29}{\kf35}je {\kf55}suis {\kf34}pur
+Dialogue: 0,0:03:15.83,0:03:19.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf38}Par {\kf160}toi… {\k28}{\kf36}je {\kf48}suis {\kf42}fort
+Dialogue: 0,0:03:19.51,0:03:23.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf31}Par {\kf160}toi… {\k34}{\kf36}je {\kf42}suis {\kf64}libre
+Dialogue: 0,0:03:23.51,0:03:26.27,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf97}Jésus… {\kf37}je {\kf53}suis {\kf35}à {\kf32}toi
+Dialogue: 0,0:03:26.30,0:03:30.60,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf160}Jésus, {\k32}{\kf30}par {\kf52}toi {\kf37}je {\kf54}suis {\kf24}pur
+Dialogue: 0,0:03:30.63,0:03:34.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf120}Jésus, {\kf30}par {\kf59}toi {\kf36}je {\kf49}suis {\kf36}fort
+Dialogue: 0,0:03:34.36,0:03:37.88,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf33}Plus {\kf53}fort {\kf22}que {\kf63}toutes {\kf48}les {\kf99}ténèbres
+Dialogue: 0,0:03:37.91,0:03:41.53,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Plus {\kf30}fort {\kf21}que {\kf20}tout {\kf27}ce {\kf38}qui {\kf76}m'éloigne {\kf20}de {\kf33}toi
+Dialogue: 0,0:03:42.81,0:03:45.72,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Par {\kf56}toi {\kf38}je {\kf40}suis {\kf70}libre
+Dialogue: 0,0:03:45.75,0:03:48.87,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Par {\kf28}toi {\kf19}je {\kf42}suis {\kf134}renouvelé
+Dialogue: 0,0:03:49.10,0:03:52.78,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf141}Jésus, {\kf27}tu {\kf16}es {\kf29}ma {\kf80}victoire
+Dialogue: 0,0:03:53.03,0:03:56.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf37}À {\kf34}jamais {\kf56}je {\kf54}suis {\kf18}à {\kf36}toi
+Dialogue: 0,0:04:01.05,0:04:03.83,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf36}Par {\kf56}toi {\kf33}je {\kf54}suis {\kf24}pur…
+Dialogue: 0,0:04:04.82,0:04:07.81,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf35}Par {\kf49}toi {\kf32}je {\kf55}suis {\kf53}fort…
+Dialogue: 0,0:04:08.58,0:04:11.80,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf35}Par {\kf50}toi {\kf38}je {\kf50}suis {\kf74}libre…
+Dialogue: 0,0:04:13.17,0:04:15.43,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf151}Jésus…
+Dialogue: 0,0:04:16.87,0:04:19.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf79}Seulement {\kf64}par {\kf43}toi…
+Dialogue: 0,0:04:20.83,0:04:21.98,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf40}Jésus…
+Dialogue: 0,0:04:23.57,0:04:26.18,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf110}Seulement {\kf34}par {\kf42}toi…
