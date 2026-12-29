@@ -6,15 +6,15 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.16,0:00:04.00,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}maison de Dieu{\c&HFFFFFF&}
-Dialogue: 0,0:00:04.44,0:00:07.27,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}porte des cieux{\c&HFFFFFF&}
-Dialogue: 0,0:00:07.72,0:00:10.59,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}porte des cieux{\c&HFFFFFF&}
-Dialogue: 0,0:00:14.14,0:00:19.09,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu es là{\c&HFFFFFF&}, et maintenant je le sais
-Dialogue: 0,0:00:20.30,0:00:25.25,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veilles sur moi
-Dialogue: 0,0:00:26.83,0:00:31.78,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
-Dialogue: 0,0:00:33.84,0:00:36.95,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu es là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu es là{\c&HFFFFFF&}
-Dialogue: 0,0:00:37.15,0:00:42.10,L,,0,0,0,,{\fad(120,120)}Et maintenant, je le sais
+Dialogue: 0,0:00:01.01,0:00:04.25,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf55}Ici, c'est {\kf25}la {\kf77}maison {\kf40}de {\kf53}Dieu
+Dialogue: 0,0:00:04.29,0:00:07.52,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf55}Ici, c'est {\kf27}la {\k0}{\kf71}porte {\kf33}des {\kf62}cieux
+Dialogue: 0,0:00:07.57,0:00:10.84,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf53}Ici, c'est {\kf26}la {\kf70}porte {\kf103}des cieux
+Dialogue: 0,0:00:13.99,0:00:19.37,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf39}Tu {\k3}{\kf32}es {\kf170}là, et {\kf78}maintenant {\kf45}je {\k1}{\kf35}le {\kf59}sais
+Dialogue: 0,0:00:20.15,0:00:25.66,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Dans {\kf22}ma {\kf25}nuit {\kf23}la {\kf29}plus {\kf211}longue, tu {\kf72}veilles {\kf43}sur {\kf34}moi
+Dialogue: 0,0:00:26.68,0:00:32.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf48}Partout {\kf32}où {\kf245}j'irai, tu {\kf39}me {\kf112}garderas
+Dialogue: 0,0:00:33.69,0:00:36.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf38}Tu {\k3}{\kf33}es {\kf132}là, tu {\k1}{\kf34}es {\kf35}là
+Dialogue: 0,0:00:37.00,0:00:42.56,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\k13}{\kf333}maintenant, je {\kf36}le {\kf83}sais

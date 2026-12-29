@@ -22,34 +22,19 @@ L=[(9.3,14.1,"Bom dia !","Bonjour !"),(14.2,19.0,"Bom dia !","Bonjour !"),
  (100.95,103.3,"Obrigado","Un homme dit"),(103.35,105.85,"Obrigada","Une femme dit"),
  *R(67.8),
  (123.1,126.4,"Até logo!","À bientôt !"),(126.45,129.5,"Até logo!","À bientôt !")]
-def poster():
-    bg=Image.open('cover.jpg').convert('RGB').resize((W,H))
-    ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
-    for y in range(760): d.line([(0,y),(W,y)],fill=(0,20,60,int(150*(1-y/760))))
-    for y in range(H-450,H): d.line([(0,y),(W,y)],fill=(0,15,45,int(180*((y-(H-450))/450))))
-    im=Image.alpha_composite(bg.convert('RGBA'),ov); d=ImageDraw.Draw(im)
-    def ctext(t,f,y,fill,sp=0,stroke=0):
-        w=d.textlength(t,font=f)+sp*(len(t)-1); x=(W-w)/2
-        for ch in t:
-            d.text((x+4,y+6),ch,font=f,fill=(0,0,0,160)); d.text((x,y),ch,font=f,fill=fill,stroke_width=stroke,stroke_fill=(0,25,60,255)); x+=d.textlength(ch,font=f)+sp
-    ctext("UM CAFÉ,",ImageFont.truetype(XB,136),225,(255,255,255,255),stroke=3)
-    ctext("POR FAVOR",ImageFont.truetype(XB,136),370,(255,206,50,255),stroke=3)
-    ctext("AYLE &CO",ImageFont.truetype(MED,38),535,(245,245,245,240),sp=14)
-    ctext("APPRENDS LE PORTUGAIS AVEC AYLE",ImageFont.truetype(MED,32),H-150,(245,245,245,230),sp=5)
-    logo=Image.open('../../../outils/logo/ayleco_overlay.png').convert('RGBA')
-    im.alpha_composite(logo.resize((300,147)),((W-300)//2,60))
-    im.convert('RGB').save('poster.jpg',quality=95)
+import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../outils')); import affiche as A
+def poster(): A.poster('cover.jpg','poster.jpg',('APPRENDS LE','PORTUGAIS','avec Ayle'),'UM CAFÉ','POR FAVOR','Commande ton café à Lisbonne')
 def ass(t0,t1,name):
     def ts(s):
         s=max(0,s); m=int(s//60); return f"0:{m:02d}:{s%60:05.2f}"
     out=["[Script Info]","ScriptType: v4.00+","PlayResX: 1080","PlayResY: 1920","WrapStyle: 0","",
     "[V4+ Styles]","Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    "Style: L,Inter ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1","",
+    "Style: L,Inter ExtraBold,82,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,16,0,2,70,70,390,1","",
     "[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for a,b,pt,fr in L:
         if b<=t0 or a>=t1: continue
-        y="{\\c&H32CEFF&}"; w="{\\c&HFFFFFF&\\fs54}"
-        if pt and fr.endswith(" dit"): x="{\\fs54}"+fr+" :\\N{\\fs76\\c&H32CEFF&}"+pt
+        y="{\\c&H32CEFF&}"; w="{\\c&HFFFFFF&\\fs58}"
+        if pt and fr.endswith(" dit"): x="{\\fs58}"+fr+" :\\N{\\fs82\\c&H32CEFF&}"+pt
         elif pt: x=y+pt+"\\N"+w+fr
         else: x="{\\fs62}"+fr
         out.append(f"Dialogue: 0,{ts(a-t0)},{ts(min(b,t1)-t0-0.04)},L,,0,0,0,,{{\\fad(120,100)}}{x}")
@@ -60,3 +45,5 @@ if __name__=="__main__":
     # short3 = couplet 2 (58.2-76.80) + refrain final (105.834-121.4), raccord sur le temps (12 mesures)
     L[:]=[(a-58.2,min(b,76.80)-58.2,p,f) for a,b,p,f in L if 58.2<=a<76.7]+[(a-105.834+18.6,b-105.834+18.6,p,f) for a,b,p,f in L if 105.8<=a<121]
     ass(0,34.1,'short3.ass')
+    A.particules('/tmp/p_um.mp4',(255,225,160),40)
+    for n,son,a,d in (('full','song.mp3',0,141),('short','song.mp3',76.4,35.2),('short2','song.mp3',19.5,34),('short3','short3.mp3',0,34.1)): A.rendu('poster.jpg','/tmp/p_um.mp4',son,a,d,n+'.ass',n+'.mp4')

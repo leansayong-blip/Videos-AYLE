@@ -6,17 +6,17 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+Style: L,Inter ExtraBold,82,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,16,0,2,70,70,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.20,0:00:04.76,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Quanto custa?\N{\c&HFFFFFF&\fs54}Combien ça coûte ?
-Dialogue: 0,0:00:04.80,0:00:09.26,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um euro e cinquenta\N{\c&HFFFFFF&\fs54}Un euro cinquante
-Dialogue: 0,0:00:09.40,0:00:13.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Onde é a casa de banho?\N{\c&HFFFFFF&\fs54}Où sont les toilettes ?
-Dialogue: 0,0:00:14.05,0:00:18.56,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}A conta, por favor\N{\c&HFFFFFF&\fs54}L'addition, s'il vous plaît
-Dialogue: 0,0:00:18.62,0:00:20.98,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
-Dialogue: 0,0:00:21.02,0:00:23.73,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
-Dialogue: 0,0:00:23.82,0:00:26.23,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs54}Et un pastel de nata
+Dialogue: 0,0:00:00.20,0:00:04.76,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Quanto custa?\N{\c&HFFFFFF&\fs58}Combien ça coûte ?
+Dialogue: 0,0:00:04.80,0:00:09.26,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um euro e cinquenta\N{\c&HFFFFFF&\fs58}Un euro cinquante
+Dialogue: 0,0:00:09.40,0:00:13.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Onde é a casa de banho?\N{\c&HFFFFFF&\fs58}Où sont les toilettes ?
+Dialogue: 0,0:00:14.05,0:00:18.56,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}A conta, por favor\N{\c&HFFFFFF&\fs58}L'addition, s'il vous plaît
+Dialogue: 0,0:00:18.62,0:00:20.98,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs58}Un café, s'il vous plaît
+Dialogue: 0,0:00:21.02,0:00:23.73,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs58}Un café, s'il vous plaît
+Dialogue: 0,0:00:23.82,0:00:26.23,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs58}Et un pastel de nata
 Dialogue: 0,0:00:26.32,0:00:28.43,L,,0,0,0,,{\fad(120,100)}{\fs62}Et je suis comblé
-Dialogue: 0,0:00:28.57,0:00:31.03,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs54}Merci, merci
+Dialogue: 0,0:00:28.57,0:00:31.03,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs58}Merci, merci
 Dialogue: 0,0:00:31.07,0:00:33.53,L,,0,0,0,,{\fad(120,100)}{\fs62}Merci, je reviendrai

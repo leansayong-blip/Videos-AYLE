@@ -6,15 +6,14 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.19,L,,0,0,0,,{\fad(120,120)}Il croyait que cette nuit, personne ne la voyait
-Dialogue: 0,0:00:00.27,0:00:02.92,L,,0,0,0,,{\fad(120,120)}Mais dans son rêve, une échelle touchait le ciel
-Dialogue: 0,0:00:03.00,0:00:06.88,L,,0,0,0,,{\fad(120,120)}Et la voix de Dieu disait : « {\c&H5ACEFF&}Je suis avec toi{\c&HFFFFFF&} »
-Dialogue: 0,0:00:08.76,0:00:13.56,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, et je ne le savais pas
-Dialogue: 0,0:00:15.00,0:00:19.95,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veillais sur moi
-Dialogue: 0,0:00:21.60,0:00:26.55,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
-Dialogue: 0,0:00:28.55,0:00:31.74,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu étais là{\c&HFFFFFF&}
-Dialogue: 0,0:00:31.96,0:00:35.01,L,,0,0,0,,{\fad(120,120)}Et moi, je ne le savais pas
+Dialogue: 0,0:00:00.12,0:00:02.82,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Mais {\kf16}dans {\kf28}son {\kf58}rêve, une {\kf49}échelle {\k0}{\kf34}touchait {\kf12}le {\kf40}ciel
+Dialogue: 0,0:00:02.85,0:00:07.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf15}la {\kf23}voix {\kf21}de {\kf26}Dieu {\kf44}disait\h: {\k20}{\kf24}«\hJe {\kf66}suis {\kf61}avec {\kf36}toi\h»
+Dialogue: 0,0:00:08.61,0:00:13.81,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Tu {\k4}{\kf48}étais {\kf166}là, et {\kf26}je {\kf27}ne {\kf33}le {\kf82}savais {\k6}{\kf28}pas
+Dialogue: 0,0:00:14.85,0:00:20.42,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Dans {\kf23}ma {\kf21}nuit {\kf20}la {\k1}{\kf32}plus {\k2}{\kf213}longue, tu {\k4}{\kf70}veillais {\kf48}sur {\kf30}moi
+Dialogue: 0,0:00:21.45,0:00:27.03,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf49}Partout {\kf32}où {\kf240}j'irai, tu {\kf47}me {\kf115}garderas
+Dialogue: 0,0:00:28.40,0:00:31.78,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf23}Tu {\k4}{\kf54}étais {\kf109}là, tu {\k3}{\kf55}étais {\kf36}là
+Dialogue: 0,0:00:31.81,0:00:35.26,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\k11}{\kf67}moi, je {\kf25}ne {\kf33}le {\kf82}savais {\k7}{\kf29}pas

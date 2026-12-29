@@ -6,14 +6,14 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.42,0:00:05.23,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, et je ne le savais pas
-Dialogue: 0,0:00:06.61,0:00:11.56,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veillais sur moi
-Dialogue: 0,0:00:13.17,0:00:18.12,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
-Dialogue: 0,0:00:20.11,0:00:23.19,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu étais là{\c&HFFFFFF&}
-Dialogue: 0,0:00:23.43,0:00:26.18,L,,0,0,0,,{\fad(120,120)}Et moi, je ne le savais pas
-Dialogue: 0,0:00:26.26,0:00:28.07,L,,0,0,0,,{\fad(120,120)}Tu ne m'abandonnes pas
-Dialogue: 0,0:00:32.75,0:00:34.63,L,,0,0,0,,{\fad(120,120)}Tu ne m'abandonnes pas
+Dialogue: 0,0:00:00.27,0:00:05.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf23}Tu {\k3}{\kf55}étais {\kf160}là, et {\kf25}je {\kf28}ne {\kf33}le {\kf82}savais {\k7}{\kf31}pas
+Dialogue: 0,0:00:06.46,0:00:11.99,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}Dans {\kf16}ma {\k3}{\kf23}nuit {\kf17}la {\k5}{\kf30}plus {\kf211}longue, tu {\k3}{\kf79}veillais {\kf39}sur {\kf34}moi
+Dialogue: 0,0:00:13.02,0:00:18.57,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Partout {\kf37}où {\kf239}j'irai, tu {\kf45}me {\kf115}garderas
+Dialogue: 0,0:00:19.96,0:00:23.25,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Tu {\k3}{\kf50}étais {\kf115}là, tu {\k3}{\kf51}étais {\kf30}là
+Dialogue: 0,0:00:23.28,0:00:26.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\k11}{\kf68}moi, je {\kf26}ne {\kf32}le {\kf83}savais {\kf24}pas
+Dialogue: 0,0:00:26.11,0:00:28.32,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Tu {\kf20}ne {\kf81}m'abandonnes {\k3}{\kf24}pas
+Dialogue: 0,0:00:32.60,0:00:34.88,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Tu {\kf20}ne {\k3}{\kf84}m'abandonnes {\k3}{\kf24}pas

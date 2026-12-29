@@ -686,3 +686,13 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - MOTS-CLES MESURES (vidIQ, 29/12 ; recherches YouTube par mois) : France : bible 107 000, histoire vraie 73 000, adoration 42 000, la bible 36 000, priere 36 000, louange 31 000, apprendre l'anglais 27 000, documentaire histoire vraie 16 000, psaumes 8 900, louange et adoration 5 100, priere du matin 3 000, chant de louange 2 600. Monde : learn french 542 000, french for beginners 231 000, how to learn french 75 000, learn french for beginners 33 000, learn french with songs 3 200 (concurrence faible).
 - Nouvelle serie : 1 recherche de mots-cles vidIQ (5 credits, une seule fois par serie), resultat ajoute ici. Pas de recherche par video.
 - MESURE : le dimanche, comparer les vues des 7 derniers jours (stats vidIQ, 0 credit) ; garder les accroches et tags des 3 meilleures videos, abandonner ceux des 3 moins bonnes, le noter ici.
+
+## AFFICHES ET RENDU DES MUSIQUES : NIVEAU MAXIMUM (Leans, 29/12 : « j'aime le style, sois encore plus excellent », « mets les vrais drapeaux »)
+- TOUJOURS utiliser outils/affiche.py (poster, particules, rendu). Modeles : series/musique/um_cafe_por_favor/build.py (langues), series/musique/je_ne_le_savais_pas/build.py (chant, paroles allumees mot par mot avec words.json).
+- REPARTITION (validee par Leans) : HAUT = logo Ayle&Co petit + titre + promesse, RIEN d'autre ; MILIEU = l'image ; paroles vers y=1350-1540 ; LOGO DE SERIE EN PETIT, TOUT EN BAS (y=1660-1876) sur une ombre douce.
+- Affiche : LOGO DE SERIE (plus jamais de badge blanc, Leans ne l'aime pas) : langues = vrai drapeau qui flotte + mot de la langue rempli aux couleurs du drapeau + signature doree « avec Ayle » / « with Ayle » (parametre badge = ('APPRENDS LE','PORTUGAIS','avec Ayle'), ('LEARN','FRENCH','with Ayle'), ...) ; Mélodies Divines = lettrage calligraphie dore (badge=None, flag=None) ; titre en relief avec degrade (2 lignes courtes), promesse de 3 a 7 mots sous le titre (elle contient le mot-cle ou une question), image Kling 3D.
+- VRAIS DRAPEAUX (parametre flag) : portugais 'PT', anglais 'GB', Learn French 'FR', japonais 'JP', mandarin 'CN'. Jamais un rond de couleurs.
+- Image Kling : personnage expressif face ou de trois quarts, UN objet symbole, 3 plans de profondeur, lumiere forte, 2 couleurs dominantes en contraste avec le jaune du titre, haut de l'image calme (tiers superieur), tete du personnage sous y=760.
+- Zones sures : rien d'important sous y=1540 (interface TikTok) ; titre entre y=240 et y=1680 (grille Instagram).
+- Premiere image de la video = affiche complete et lisible (elle sert de couverture).
+- Avant de publier : regarder l'affiche reduite a 200 px de large ; le titre doit rester lisible.
