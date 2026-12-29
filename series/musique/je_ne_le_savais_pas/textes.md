@@ -18,3 +18,5 @@ Genèse 28:16 : « Certainement, l'Éternel est en ce lieu, et moi, je ne le sav
 Quand as-tu compris que Dieu était là ? Raconte en commentaire.
 Abonne-toi pour un nouveau chant chaque dimanche et chaque vendredi.
 #louange #chantchretien #ayleco
+## Extrait 3 (jeudi 07/01 13:30)
+Dans son rêve, une échelle touchait le ciel, et Dieu disait : « Je suis avec toi. » Genèse 28:15. Écris « Amen » si tu en as besoin aujourd'hui. #louange #chantchretien #jesus #bible #ayleco

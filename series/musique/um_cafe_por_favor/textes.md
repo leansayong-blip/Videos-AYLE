@@ -15,3 +15,7 @@ Commande ton café à Lisbonne en chantant. Portugais du Portugal, paroles et tr
 Tu apprends le portugais pour quoi : voyage, travail, amour ? Dis-le en commentaire.
 Abonne-toi pour la prochaine langue.
 #shorts #portugais #ayleco
+## Short 2 (vendredi 01/01 18:30)
+Première phrase à savoir au Portugal : « Queria um café, por favor. » Répète-la avec moi. Tu pars où en 2027 ? #portugais #lisbonne #apprendreleportugais #voyage #ayleco
+## Short 3 (lundi 04/01 18:30)
+Le prix, les toilettes, l'addition : 4 phrases en portugais qui sauvent ton voyage. Laquelle tu ne connaissais pas ? #portugais #lisbonne #apprendreleportugais #voyage #ayleco

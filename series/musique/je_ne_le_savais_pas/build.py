@@ -34,4 +34,4 @@ def ass(t0,t1,name):
         for h in ("Tu étais là","tu étais là","Tu es là","tu es là","Je suis avec toi","porte des cieux","maison de Dieu"): x=x.replace(h,"{\\c&H5ACEFF&}"+h+"{\\c&HFFFFFF&}")
         out.append(f"Dialogue: 0,{ts(a-t0)},{ts(b2-t0-0.05)},L,,0,0,0,,{{\\fad(120,120)}}{x}")
     open(name,'w',encoding='utf-8').write("\n".join(out)+"\n")
-if __name__=="__main__": poster(); ass(0,215,"full.ass"); ass(99.4,134.6,"short.ass"); ass(138.0,181.6,"short2.ass")
+if __name__=="__main__": poster(); ass(0,215,"full.ass"); ass(99.4,134.6,"short.ass"); ass(138.0,181.6,"short2.ass"); ass(38.4,73.9,"short3.ass")

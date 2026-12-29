@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.19,L,,0,0,0,,{\fad(120,120)}Il croyait que cette nuit, personne ne la voyait
+Dialogue: 0,0:00:00.27,0:00:02.92,L,,0,0,0,,{\fad(120,120)}Mais dans son rêve, une échelle touchait le ciel
+Dialogue: 0,0:00:03.00,0:00:06.88,L,,0,0,0,,{\fad(120,120)}Et la voix de Dieu disait : « {\c&H5ACEFF&}Je suis avec toi{\c&HFFFFFF&} »
+Dialogue: 0,0:00:08.76,0:00:13.56,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, et je ne le savais pas
+Dialogue: 0,0:00:15.00,0:00:19.95,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veillais sur moi
+Dialogue: 0,0:00:21.60,0:00:26.55,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
+Dialogue: 0,0:00:28.55,0:00:31.74,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu étais là{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.96,0:00:35.01,L,,0,0,0,,{\fad(120,120)}Et moi, je ne le savais pas

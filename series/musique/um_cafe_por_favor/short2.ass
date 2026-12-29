@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H64381400,&H64381400,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:04.86,L,,0,0,0,,{\fad(120,100)}{\fs62}J'arrive à Lisbonne, soleil sur la rue
+Dialogue: 0,0:00:05.10,0:00:09.16,L,,0,0,0,,{\fad(120,100)}{\fs62}J'ouvre la porte d'un café inconnu
+Dialogue: 0,0:00:09.50,0:00:14.26,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Queria um café\N{\c&HFFFFFF&\fs54}Je voudrais un café
+Dialogue: 0,0:00:14.40,0:00:18.46,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Por favor\N{\c&HFFFFFF&\fs54}S'il vous plaît
+Dialogue: 0,0:00:18.55,0:00:20.91,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:00:20.95,0:00:23.66,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Um café, por favor\N{\c&HFFFFFF&\fs54}Un café, s'il vous plaît
+Dialogue: 0,0:00:23.75,0:00:26.16,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}E um pastel de nata\N{\c&HFFFFFF&\fs54}Et un pastel de nata
+Dialogue: 0,0:00:26.25,0:00:28.36,L,,0,0,0,,{\fad(120,100)}{\fs62}Et je suis comblé
+Dialogue: 0,0:00:28.50,0:00:30.96,L,,0,0,0,,{\fad(120,100)}{\c&H32CEFF&}Obrigado, obrigado\N{\c&HFFFFFF&\fs54}Merci, merci
+Dialogue: 0,0:00:31.00,0:00:33.46,L,,0,0,0,,{\fad(120,100)}{\fs62}Merci, je reviendrai

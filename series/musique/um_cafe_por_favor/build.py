@@ -56,3 +56,7 @@ def ass(t0,t1,name):
     open(name,'w',encoding='utf-8').write("\n".join(out)+"\n")
 if __name__=="__main__":
     poster(); ass(0,141,'full.ass'); ass(76.4,111.6,'short.ass')
+    ass(19.5,53.5,'short2.ass')  # J'arrive à Lisbonne + refrain 1
+    # short3 = couplet 2 (58.2-76.80) + refrain final (105.834-121.4), raccord sur le temps (12 mesures)
+    L[:]=[(a-58.2,min(b,76.80)-58.2,p,f) for a,b,p,f in L if 58.2<=a<76.7]+[(a-105.834+18.6,b-105.834+18.6,p,f) for a,b,p,f in L if 105.8<=a<121]
+    ass(0,34.1,'short3.ass')
