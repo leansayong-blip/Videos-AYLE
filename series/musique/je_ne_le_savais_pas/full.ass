@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H8C1E0A05,&H8C1E0A05,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.46,0:00:13.90,L,,0,0,0,,{\fad(120,120)}Une pierre sous la tête
+Dialogue: 0,0:00:17.25,0:00:20.08,L,,0,0,0,,{\fad(120,120)}Et le ciel au-dessus de moi
+Dialogue: 0,0:00:25.32,0:00:28.66,L,,0,0,0,,{\fad(120,120)}Jacob marchait tout seul, le soleil était couché
+Dialogue: 0,0:00:28.74,0:00:31.94,L,,0,0,0,,{\fad(120,120)}Pas de lit, pas de maison, rien qu'une pierre pour dormir
+Dialogue: 0,0:00:32.02,0:00:35.33,L,,0,0,0,,{\fad(120,120)}Il fuyait son passé, il avait peur de demain
+Dialogue: 0,0:00:35.43,0:00:38.59,L,,0,0,0,,{\fad(120,120)}Il croyait que cette nuit, personne ne la voyait
+Dialogue: 0,0:00:38.67,0:00:41.32,L,,0,0,0,,{\fad(120,120)}Mais dans son rêve, une échelle touchait le ciel
+Dialogue: 0,0:00:41.40,0:00:45.28,L,,0,0,0,,{\fad(120,120)}Et la voix de Dieu disait : « {\c&H5ACEFF&}Je suis avec toi{\c&HFFFFFF&} »
+Dialogue: 0,0:00:47.16,0:00:51.96,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, et je ne le savais pas
+Dialogue: 0,0:00:53.40,0:00:58.35,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veillais sur moi
+Dialogue: 0,0:01:00.00,0:01:04.95,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
+Dialogue: 0,0:01:06.95,0:01:10.14,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu étais là{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.36,0:01:13.41,L,,0,0,0,,{\fad(120,120)}Et moi, je ne le savais pas
+Dialogue: 0,0:01:18.42,0:01:21.46,L,,0,0,0,,{\fad(120,120)}Moi aussi j'ai dormi sur des pierres cette année
+Dialogue: 0,0:01:21.54,0:01:24.54,L,,0,0,0,,{\fad(120,120)}J'ai compté mes échecs, j'ai caché mes larmes
+Dialogue: 0,0:01:24.62,0:01:27.92,L,,0,0,0,,{\fad(120,120)}J'ai dit : « Seigneur, où es-tu ? » dans une chambre vide
+Dialogue: 0,0:01:28.18,0:01:30.78,L,,0,0,0,,{\fad(120,120)}Et tu tenais ma main avant que je t'appelle
+Dialogue: 0,0:01:30.86,0:01:34.82,L,,0,0,0,,{\fad(120,120)}Une nouvelle année s'ouvre, je ne vois pas la route
+Dialogue: 0,0:01:34.90,0:01:37.80,L,,0,0,0,,{\fad(120,120)}Mais je connais celui qui marche avec moi
+Dialogue: 0,0:01:39.82,0:01:44.63,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, et je ne le savais pas
+Dialogue: 0,0:01:46.01,0:01:50.96,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veillais sur moi
+Dialogue: 0,0:01:52.57,0:01:57.52,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
+Dialogue: 0,0:01:59.51,0:02:02.59,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu étais là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu étais là{\c&HFFFFFF&}
+Dialogue: 0,0:02:02.83,0:02:05.58,L,,0,0,0,,{\fad(120,120)}Et moi, je ne le savais pas
+Dialogue: 0,0:02:05.66,0:02:07.47,L,,0,0,0,,{\fad(120,120)}Tu ne m'abandonnes pas
+Dialogue: 0,0:02:12.15,0:02:14.03,L,,0,0,0,,{\fad(120,120)}Tu ne m'abandonnes pas
+Dialogue: 0,0:02:19.16,0:02:22.00,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}maison de Dieu{\c&HFFFFFF&}
+Dialogue: 0,0:02:22.44,0:02:25.27,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}porte des cieux{\c&HFFFFFF&}
+Dialogue: 0,0:02:25.72,0:02:28.59,L,,0,0,0,,{\fad(120,120)}Ici, c'est la {\c&H5ACEFF&}porte des cieux{\c&HFFFFFF&}
+Dialogue: 0,0:02:32.14,0:02:37.09,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu es là{\c&HFFFFFF&}, et maintenant je le sais
+Dialogue: 0,0:02:38.30,0:02:43.25,L,,0,0,0,,{\fad(120,120)}Dans ma nuit la plus longue, tu veilles sur moi
+Dialogue: 0,0:02:44.83,0:02:49.78,L,,0,0,0,,{\fad(120,120)}Partout où j'irai, tu me garderas
+Dialogue: 0,0:02:51.84,0:02:54.95,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu es là{\c&HFFFFFF&}, {\c&H5ACEFF&}tu es là{\c&HFFFFFF&}
+Dialogue: 0,0:02:55.15,0:03:00.10,L,,0,0,0,,{\fad(120,120)}Et maintenant, je le sais
+Dialogue: 0,0:03:18.00,0:03:22.18,L,,0,0,0,,{\fad(120,120)}{\c&H5ACEFF&}Tu es là{\c&HFFFFFF&}, tu es avec moi
