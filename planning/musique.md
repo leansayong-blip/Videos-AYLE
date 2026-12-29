@@ -162,7 +162,7 @@ Até logo ! À bientôt !
 - « La vie, c'est quoi ça ? » (Pro c1e84b68, YouTube 31/12) et « Par toi je suis fort » (Pro 1c673957, YouTube 02/01) : paroles calees lyr.json + full_pro.ass + render_pro.sh prets (poster.jpg existe). Non telechargees (2 credits a depenser seulement quand le domaine passe). Sorties : ./render_pro.sh full_pro 0 148.4 full_pro.ass ; ./render_pro.sh full_pro 0 268 full_pro.ass
 - Outil : outils/suno_lyr.py (sortie de audio-lyrics-alignment -> lyr.json).
 
-## Melodies Divines n°2 « Je ne le savais pas » : dimanche 03/01/2027 21:00 - EN ATTENTE DE VALIDATION (envoye a Leans le 29/12, rappel unique le samedi 02/01)
+## Melodies Divines n°2 « Je ne le savais pas » : dimanche 03/01/2027 21:00 - VALIDÉ par Leans le 29/12 (« Je valide les sons »), chanson et paroles : telecharger 7881db19, monter, programmer
 - Versets : Genese 28:10-17 (LSG 1910 verifie sur blueletterbible.org/ls/gen/28) ; v. 15 « je suis avec toi, je te garderai partout où tu iras » ; v. 16 ; v. 17.
 - Version RETENUE : 7881db19-d5bd-47fa-929c-93ac2705e372 (215 s, 8/10, « moi » final audible, 12 s de piano, fin propre). Ecartees : 993f19f6 (mots flous), b3c67da5 et 3925fb71 (dernier mot coupe). 2 creations sur 3 utilisees. PAS telechargee.
 - Short propose : 99 s -> 134 s (refrain 2 + debut du pont), mardi 05/01 21:00.
