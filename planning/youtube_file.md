@@ -98,6 +98,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 28/12 15:05 (tache de production) : 3 envois TheOne programmes (quota du 28/12 utilise) : v105 Humour 28/12 17:00 (publication 97c68ca1 ; [fr] OK 27/12), v106 Proverbes 24:16 29/12 03:00 (publication b82fa5b0 ; [fr] OK 28/12), v107 Storytime 7 $ 29/12 09:00 (publication da6d23df ; [fr] OK 28/12). Ids YouTube : voir plus bas (IDS_28_12).
 
+- 29/12 15:05-16:05 (tache de production) : 3 envois TheOne programmes (quota du 29/12 utilise) : v108 Esaie 41:10 30/12 03:00 (P4Dsq8BceRo ; [fr] OK 29/12), v109 Histoire Vraie evasion d'Alcatraz 30/12 09:00 (Rs9tFP5ntgs ; [fr] OK 29/12), v110 Liam ep9 31/12 05:55 (-xGWZuq2CL0 ; [fr] OK 29/12). Prives jusqu'a l'heure. Creneau 29/12 17:00 laisse vide (quota). Ids 28/12 (v105, v106, v107) : non reverifies.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 (vide)
 
@@ -141,6 +143,9 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°65 : v105 Humour moi le 24 vs le 28 (post ce4a1779, publication Ayle&Co 928f9b76-3c56-4f74-b08e-482ec1258893 ; [fr] OK 27/12) - apres sa sortie TheOne ; perime apres les fetes
 - n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne
+- n°72 : v108 Biblique Esaie 41:10 (post ec924643, publication Ayle&Co 93c292ae-0ccd-41d9-a81e-cca202f81df8 ; [fr] OK 29/12) - apres sa sortie TheOne
+- n°73 : v109 Histoire Vraie evasion d'Alcatraz (post 497a777d, publication Ayle&Co 9c2de5b9-2e43-4793-96b5-d060e5ce7258 ; [fr] OK 29/12) - apres sa sortie TheOne
+- n°74 : v110 Liam ep9 (post 7083244a, publication Ayle&Co 0db3512f-174f-4ca5-ae91-c00035e20a42 ; [fr] OK 29/12) - apres sa sortie TheOne (31/12 05:55)
 
 ## MUSIQUES PRO : brouillons PRETS, EN DIFFERE (Leans, 29/12 11:30)
 La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT quand les files A et B n'ont plus rien d'urgent ce jour-la et qu'il reste un envoi libre sur les 3. Aucun envoi reserve. Les dates TheOne ci-dessous sont les dates au plus tot : au moment de l'envoi, mettre un publishAt futur et libre avec vidiq_social_post_draft_update (publishAt + privacyStatus public), puis vidiq_social_post_publish(postId, NOUVELLE revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part. Si toujours rien d'envoye au bout de 7 jours, le signaler a Leans.

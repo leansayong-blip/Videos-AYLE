@@ -112,10 +112,16 @@ Regles :
 - 01/01 11:00 : Biblique v106 « Tu es tombe combien de fois cette annee ? » Proverbes 24:16 (post a3be355c, publication 79dbd727-8655-43a1-a6b7-97d00c549d1b) - PROGRAMME (28/12)
 - 02/01 05:00 : Storytime v107 « 7 $ pour un inconnu » (post 99912fd4, publication 455c8c89-5460-4b10-80a3-3c863efd3cc1) - PROGRAMME (28/12)
 
+- Note 29/12 : v104 USA n°4 (28/12 13:00) en ECHEC definitif (« TikTok never published the video ») : jamais sorti sur TikTok, NON reprogramme (recap date de la semaine du 21-27/12, perime), decision de Leans.
+- 02/01 11:00 : Biblique v108 « Tu as peur de 2027 ? » Esaie 41:10 (post ec924643, publication 22680c67-cd8b-4c88-8d80-e6d5066195f7) - PROGRAMME (29/12)
+- 03/01 05:00 : Histoire Vraie v109 « Evasion d'Alcatraz » (post 497a777d, publication 53f094cc-2130-43d6-aee0-c7c29c7d8cdb) - PROGRAMME (29/12)
+- 01/01 05:00 : L'histoire de Liam, episode 9 v110 « Les noces » (Kling, isAiGenerated) (post 7083244a, publication 607cd3d0-54c6-43ba-8929-955cd2c5fee3) - PROGRAMME (29/12, creneau reserve, apres la sortie Instagram du jeudi 31/12 05:55)
+
 ## Creneaux reserves / prochain creneau libre
-- 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : USA n°4 PROGRAMME ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : France n°4 PROGRAMME ; 29/12 05:00 : Liam ep. 8 PROGRAMME ; 31/12 20:00 : reserve Ayle t'encourage ep. 2 ; 01/01 05:00 : reserve Liam ep. 9 ; 03/01 19:00 : reserve France n°5.
+- 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : USA n°4 PROGRAMME ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : France n°4 PROGRAMME ; 29/12 05:00 : Liam ep. 8 PROGRAMME ; 31/12 20:00 : reserve Ayle t'encourage ep. 2 ; 01/01 05:00 : Liam ep. 9 PROGRAMME (29/12) ; 04/01 13:00 : reserve USA n°5 ; 05/01 05:00 : reserve Liam ep. 10 ; 03/01 19:00 : reserve France n°5.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE (28/12) : 02/01 11:00, puis 03/01 05:00, 03/01 11:00, 04/01 05:00, ...
+- PROCHAIN CRENEAU LIBRE (29/12) : 03/01 11:00, puis 04/01 05:00, 05/01 11:00 (05/01 05:00 reserve Liam ep. 10), 06/01 05:00, ...
+- Retard TikTok (29/12) : v108 30/12 -> 02/01 (3 jours), v109 30/12 -> 03/01 (3 jours) ; Liam ep. 9 a l'heure (creneau reserve).
 - Retard TikTok (28/12) : v106 29/12 -> 01/01 (3 jours), v107 29/12 -> 02/01 (3,5 jours). (28/12 13:00 USA, 31/12 20:00 Ayle t'encourage ep. 2, 01/01 05:00 Liam ep. 9 et 03/01 19:00 France restent reserves).
 - Retard TikTok (27/12) : v105 28/12 -> 31/12 (3 jours) ; USA n°4 a l'heure (creneau reserve).
 - Retard TikTok (26/12) : v102 27/12 -> 30/12 (3 jours), v103 27/12 -> 31/12 (4 jours) ; Liam ep. 8 et France n°4 a l'heure (creneaux reserves).

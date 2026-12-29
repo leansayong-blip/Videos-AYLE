@@ -706,3 +706,14 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Quand il ecoute, il peut preferer une version ecartee : garder les liens des deux versions dans planning/musique.md.
 - REPUBLICATION : quand Leans prefere une autre version ou une nouvelle affiche, republier sur les TROIS reseaux : Instagram, TikTok et YouTube.
 - « Trap humour » : affiche avec badge='HUMOUR' dans outils/affiche.py. Plus de nouvelles musiques droles, sauf demande.
+
+## NOTES DU 29/12 (tache de production)
+- Connecteur Unsplash toujours en panne (503) : v108, v109, v110 faites avec la banque (regle des 14 jours assouplie a 3-6 jours pour 2 photos de prison). Une photo (BdwZg4--fyI) a servi dans deux videos du meme jour : a eviter.
+- Kling omni_ref : le clip « monde virtuel vu sur un ecran » a ete rendu DANS un ecran d'ordinateur avec un logo de marque en bas. Ne plus ecrire « seen on a computer screen » : decrire la scene directement, ajouter le grain d'ecran au montage. Recadrage possible (crop 748x1330:166:160 sur la sortie compose 1080x1920).
+- Clip multi-plans : verifier la limite exacte entre les plans avant de decouper (le plan 3 commencait a 3,9 s, pas 3,3 s).
+- Generic_build : le texte « EPISODE N · Abonne-toi... » a y=1345 chevauche le premier sous-titre (y=1360) : le mettre a y=410 (sous « L'HISTOIRE DE LIAM »), couverture a y=620.
+- ElevenLabs : pas de temps des mots pour la voix de Liam (97 s) : calage par silencedetect (-35 dB, 0,18 s) + decoupe manuelle des phrases. Modele ASR retelecharge dans /home/claude/asr.
+- Versets utilises en plus (regle des 60 jours) : Esaie 41:10 (30/12), Genese 6:2 (Liam ep9, 31/12).
+- TikTok : v104 USA n°4 (28/12 13:00) en echec definitif, non reprogramme (perime).
+- Credits au 29/12 16:10 : ElevenLabs 14 924 (seuil 16 jours x 890 = 14 240 : ca tient) ; Kling 462 (Liam 5 x 60 = 300 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~12).
+- File B Ayle&Co : 42 videos (n°33 a 74, dont les 4 musiques Pro n°68 a 71).
