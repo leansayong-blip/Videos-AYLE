@@ -672,4 +672,17 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Portugais du Portugal. Japonais : kana/kanji + romaji + traduction a l'ecran. Mandarin : caracteres simplifies + pinyin avec tons + traduction a l'ecran (police CJK a verifier : fc-list :lang=zh, :lang=ja).
 - INSTAGRAM @laterreduprince + TIKTOK AY&CO (seul compte TikTok ; @ayletapprend ABANDONNE, ne rien envoyer a la main) : 1 complete + 2 SHORTS par chanson (les 2 meilleurs passages, differents ; remplace 3 shorts).
 - Creneaux des shorts (10 par semaine) : mardi et jeudi 21:00 ; lundi, mardi, mercredi, vendredi, samedi 18:30 ; jeudi et samedi 13:30 ; dimanche 14:00.
-- YOUTUBE : completes SEULEMENT, EN DIFFERE. Les autres themes (Liam, Biblique, Histoire Vraie, We The People, Ayle t'encourage...) passent TOUJOURS d'abord ; la musique prend seulement un envoi reste libre. Plus d'envoi reserve ni de sortie YouTube le jour meme.
+- YOUTUBE (derniere decision, 29/12 11:40) : complete + 1 SHORT (le meilleur) par chanson, EN DIFFERE. Les autres themes (Liam, Biblique, Histoire Vraie, We The People, Ayle t'encourage...) passent TOUJOURS d'abord ; la musique prend seulement un envoi reste libre. Plus d'envoi reserve ni de sortie YouTube le jour meme.
+
+## TITRES, DESCRIPTIONS ET TAGS : METHODE POUR TOUTES LES VIDEOS (Leans, 29/12 : « ameliore tes descriptions, tags qui augmentent les vues ») ; PRIME sur les regles de description precedentes
+- Principe : une video est trouvee par la RECHERCHE (mots-cles) et poussee par les REACTIONS (commentaire, enregistrement, partage). Les hashtags classent la video, ils ne remplacent pas les mots-cles.
+- 1re LIGNE (50 premiers caracteres) : le mot-cle que les gens tapent + la promesse. Ex. « Apprendre le portugais en chantant : ... », « Chant de louange pour... », « Histoire vraie : ... ». Jamais commencer par le nom de la serie.
+- CORPS : 1 information utile a garder (mini-lexique, verset exact, chiffre), puis 1 question PRECISE a laquelle on repond en 3 mots, puis 1 seule action (enregistre OU envoie a quelqu'un OU abonne-toi pour X). Varier d'une video a l'autre.
+- HASHTAGS : 5 maximum (#ayleco compris), a la fin : 1 large, 2 de niche, 1 tres precis. Pas de #fyp, #viral, #pourtoi.
+- TIKTOK : 150 a 300 caracteres. INSTAGRAM : jusqu'a 700 caracteres, lignes courtes.
+- YOUTUBE : titre = mot-cle au debut + curiosite, 70 caracteres maximum (#shorts si moins de 3 min) ; description : mot-cle dans les 2 premieres lignes, contenu utile (lexique, refrain, verset), question, abonnement, 3 hashtags ; champ tags : 12 a 15 expressions, de la plus precise a la plus large, 450 caracteres maximum.
+- Le mot-cle est aussi ecrit A L'ECRAN dans les 3 premieres secondes.
+- Aucun tag trompeur ni nom d'artiste. Toujours passer outils/check_mentions.py.
+- MOTS-CLES MESURES (vidIQ, 29/12 ; recherches YouTube par mois) : France : bible 107 000, histoire vraie 73 000, adoration 42 000, la bible 36 000, priere 36 000, louange 31 000, apprendre l'anglais 27 000, documentaire histoire vraie 16 000, psaumes 8 900, louange et adoration 5 100, priere du matin 3 000, chant de louange 2 600. Monde : learn french 542 000, french for beginners 231 000, how to learn french 75 000, learn french for beginners 33 000, learn french with songs 3 200 (concurrence faible).
+- Nouvelle serie : 1 recherche de mots-cles vidIQ (5 credits, une seule fois par serie), resultat ajoute ici. Pas de recherche par video.
+- MESURE : le dimanche, comparer les vues des 7 derniers jours (stats vidIQ, 0 credit) ; garder les accroches et tags des 3 meilleures videos, abandonner ceux des 3 moins bonnes, le noter ici.

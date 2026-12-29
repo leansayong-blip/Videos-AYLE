@@ -167,8 +167,8 @@ Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 d
 | ven 01/01 18:30 | Um café, short 2 (couplet 1 + refrain) | PROGRAMME (post cbfb2698-4f1e-4936-b10b-64f50e033573) |
 | lun 04/01 18:30 | Um café, short 3 (couplet 2 + refrain final) | PROGRAMME (post 1e0c411a-89bc-431c-aec5-c31053529b0a) |
 | jeu 07/01 13:30 | Je ne le savais pas, extrait 3 (38,4 s, « Je suis avec toi » + refrain) | PROGRAMME (post 1e356b5d-1d94-453a-b40c-c479cd5a1256) |
-- ANCIENNE REGLE, remplacee par 2 shorts :  complete + 3 shorts ; YouTube = complete SEULEMENT. Voir PIPELINE.md « MUSIQUE : 3 SHORTS PAR CHANSON ».
-- YouTube (complete seulement) : brouillons inscrits dans planning/youtube_file.md, envoi par la tache de 14:47. La vie (post 73c5ab5d) et Par toi (post 9fea11af) : YouTube uniquement.
+- ANCIENNE REGLE, remplacee par 2 shorts :  complete + 3 shorts ; YouTube = complete + 1 short, en differe. Voir PIPELINE.md « MUSIQUE : 3 SHORTS PAR CHANSON ».
+- YouTube (complete + 1 short, en differe) : brouillons inscrits dans planning/youtube_file.md, envoi par la tache de 14:47. La vie (post 73c5ab5d) et Par toi (post 9fea11af) : YouTube uniquement.
 - Soldes 29/12 11:20 : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ 179.
 - RESTE A FAIRE (voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends l'anglais avec Ayle » n°1 ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; sam 09/01 « Learn Japanese with Ayle » n°1 ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
 - Creneaux de shorts deja pris : 05/01 21:00, 07/01 13:30, 09/01 16:00 (Je ne le savais pas), 04/01 18:30 (Um café). Les 3es shorts deja programmes restent.
