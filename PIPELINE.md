@@ -663,12 +663,13 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Rotation : portugais du Portugal (30/12), anglais (06/01), japonais (13/01), puis on recommence.
 
 ## MUSIQUE : SERIES ET SEMAINE TYPE (Leans, 29/12 11:30 ; PRIME sur toutes les sections musique precedentes)
-- SEMAINE : LUNDI et MERCREDI 21:00 = langues ; VENDREDI et DIMANCHE 21:00 = « Mélodies Divines by Ayle&Co ». 4 chansons par semaine (limite : 20 telechargements par mois). PLUS de musique drole.
+- SEMAINE (choix final de Leans, 29/12 11:35) : 5 chansons. LUNDI, MERCREDI et SAMEDI 21:00 = langues ; VENDREDI et DIMANCHE 21:00 = « Mélodies Divines by Ayle&Co ». PLUS de musique drole.
+- BUDGET : 5 par semaine = ~22 chansons par mois pour 20 telechargements. 16 restants le 29/12 jusqu'au renouvellement (28/01/2027). Garder d'abord les Melodies Divines ; quand il manque des telechargements avant le renouvellement, sauter UNE langue (celle du samedi) et le dire a Leans. Garder 1 telechargement de secours. N'achete jamais.
 - 7 SERIES DE LANGUES, noms EXACTS (sur la couverture, en bas, en majuscules, et dans la legende) :
   - Pour les francophones : « Apprends le portugais avec Ayle », « Apprends l'anglais avec Ayle », « Apprends le japonais avec Ayle », « Apprends le mandarin avec Ayle ».
   - Pour les anglophones (legendes, titres et explications EN ANGLAIS) : « Learn French with Ayle », « Learn Japanese with Ayle », « Learn Mandarin with Ayle ».
-- ROTATION : mer 30/12 portugais (fait) ; lun 04/01 Learn French ; mer 06/01 anglais ; lun 11/01 Learn Japanese ; mer 13/01 japonais ; lun 18/01 Learn Mandarin ; mer 20/01 mandarin ; lun 25/01 portugais n°2, puis on recommence dans le meme ordre.
+- ROTATION : mer 30/12 portugais (fait) ; lun 04/01 Learn French ; mer 06/01 anglais ; sam 09/01 Learn Japanese ; lun 11/01 japonais ; mer 13/01 Learn Mandarin ; sam 16/01 mandarin ; lun 18/01 portugais n°2, puis on recommence dans le meme ordre.
 - Portugais du Portugal. Japonais : kana/kanji + romaji + traduction a l'ecran. Mandarin : caracteres simplifies + pinyin avec tons + traduction a l'ecran (police CJK a verifier : fc-list :lang=zh, :lang=ja).
 - INSTAGRAM @laterreduprince + TIKTOK AY&CO (seul compte TikTok ; @ayletapprend ABANDONNE, ne rien envoyer a la main) : 1 complete + 2 SHORTS par chanson (les 2 meilleurs passages, differents ; remplace 3 shorts).
-- Creneaux des shorts (8 par semaine) : mardi, jeudi, samedi 21:00 ; samedi 16:00 ; lundi, mardi, mercredi, vendredi 18:30.
+- Creneaux des shorts (10 par semaine) : mardi et jeudi 21:00 ; lundi, mardi, mercredi, vendredi, samedi 18:30 ; jeudi et samedi 13:30 ; dimanche 14:00.
 - YOUTUBE : completes SEULEMENT, EN DIFFERE. Les autres themes (Liam, Biblique, Histoire Vraie, We The People, Ayle t'encourage...) passent TOUJOURS d'abord ; la musique prend seulement un envoi reste libre. Plus d'envoi reserve ni de sortie YouTube le jour meme.

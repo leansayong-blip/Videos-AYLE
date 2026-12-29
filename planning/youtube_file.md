@@ -144,7 +144,7 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 ## MUSIQUES PRO : brouillons PRETS, EN DIFFERE (Leans, 29/12 11:30)
 La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT quand les files A et B n'ont plus rien d'urgent ce jour-la et qu'il reste un envoi libre sur les 3. Aucun envoi reserve. Les dates TheOne ci-dessous sont les dates au plus tot : au moment de l'envoi, mettre un publishAt futur et libre avec vidiq_social_post_draft_update (publishAt + privacyStatus public), puis vidiq_social_post_publish(postId, NOUVELLE revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part. Si toujours rien d'envoye au bout de 7 jours, le signaler a Leans.
-| Chanson | postId | TheOne (publishAt deja regle) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
+| Chanson | postId | TheOne (au plus tot) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
 |---|---|---|---|
 | Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | mer 30/12 21:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |
 | La vie, c'est quoi ça ? (Pro) | 73c5ab5d-3145-4b0c-8ec4-b0977db1e842 | jeu 31/12 21:00 : d5a01a46-fc7d-43eb-868e-1a7e1b406cdf | 96a89c29-50a6-420e-b063-591fba52fd09 |

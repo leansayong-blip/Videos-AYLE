@@ -155,8 +155,8 @@ Até logo ! À bientôt !
 - Pas encore telechargees : 2 credits de la reserve (total 3 sur 20 avec Um cafe). Ne pas utiliser les anciens fichiers full.mp4 (son gratuit) ni leurs anciens brouillons YouTube.
 - Leans 29/12 00:19 : « je te laisse tout gerer, je t'autorise ». Par toi (paroles deja validees) peut sortir ; s'il fait une remarque apres ecoute, l'annuler. Les NOUVELLES Melodies Divines restent a lui presenter avant publication (regle du 29/12 00:14).
 
-## ETAT AU 29/12 11:20 (a lire en premier au prochain run ; remplace les statuts precedents)
-Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 dans chaque dossier), montees, verifiees. NE RIEN REFAIRE de ce qui suit.
+## ETAT AU 29/12 11:45 (a lire en premier au prochain run ; remplace les statuts precedents)
+Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 dans chaque dossier), montees, verifiees. Um café : videos refaites avec le nom « Apprends le portugais avec Ayle » et reprogrammees dans les memes posts. NE RIEN REFAIRE de ce qui suit.
 | Sortie (Paris) | Video | Instagram + TikTok |
 |---|---|---|
 | mer 30/12 21:00 | Um café, por favor, complete | PROGRAMME (post 33286a7b-6f11-4bb4-a0f7-93e8605cfab2) |
@@ -170,7 +170,7 @@ Domaines audio et image DEBLOQUES par Leans. 4 chansons telechargees (song.mp3 d
 - ANCIENNE REGLE, remplacee par 2 shorts :  complete + 3 shorts ; YouTube = complete SEULEMENT. Voir PIPELINE.md « MUSIQUE : 3 SHORTS PAR CHANSON ».
 - YouTube (complete seulement) : brouillons inscrits dans planning/youtube_file.md, envoi par la tache de 14:47. La vie (post 73c5ab5d) et Par toi (post 9fea11af) : YouTube uniquement.
 - Soldes 29/12 11:20 : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ 179.
-- RESTE A FAIRE (nouvelle semaine type, voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends l'anglais avec Ayle » n°1 ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
+- RESTE A FAIRE (voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends l'anglais avec Ayle » n°1 ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; sam 09/01 « Learn Japanese with Ayle » n°1 ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
 - Creneaux de shorts deja pris : 05/01 21:00, 07/01 13:30, 09/01 16:00 (Je ne le savais pas), 04/01 18:30 (Um café). Les 3es shorts deja programmes restent.
 - Methode : audio-download -> song.mp3 ; audio-lyrics-alignment -> outils/suno_lyr.py -> lyr.json ; build.py ; render.sh ; git push ; import vidIQ par URL raw.githubusercontent.com/leansayong-blip/Videos-AYLE/main/...
 - PLAYLISTS (question de Leans, 29/12) : impossibles avec les outils actuels (ni YouTube ni TikTok) ; a faire a la main.
