@@ -655,3 +655,10 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Creneaux des shorts Instagram + TikTok (12 par semaine) : mardi, jeudi, samedi 21:00 ; 18:30 lundi, mardi, mercredi, vendredi, samedi ; mardi et jeudi 13:30 ; samedi 16:00 ; dimanche 14:00. Pas de musique le jeudi a 18:30 (Ayle t'encourage a 20:00). Verifier que le creneau est libre ; etaler les 3 shorts d'une chanson sur des jours differents, apres la complete.
 - Creneaux des shorts YouTube TheOne : mardi, jeudi, samedi 21:00, et un 4e samedi 13:00.
 - QUOTA YOUTUBE : 4 chansons = 8 videos par semaine et par chaine, soit 16 des 21 envois hebdomadaires si les deux chaines sont servies. La complete et le short sur TheOne passent d'abord ; la file B (Ayle&Co) attend.
+
+## TIKTOK @ayletapprend : COMPTE LANGUES (Leans, 29/12 11:15)
+- Nouveau compte TikTok @ayletapprend : UNIQUEMENT les videos « Apprends ... en chantant » (complete + 3 shorts). Rien d'autre dessus.
+- PAS CONNECTE : le forfait vidIQ autorise 1 seul compte TikTok (AY&CO y est). Ne jamais deconnecter AY&CO (il porte toutes les publications programmees), n'acheter aucun forfait. Decision a Leans.
+- En attendant : a chaque chanson de langue, envoyer a Leans les 4 fichiers + les legendes (SendUserFile) pour qu'il les publie a la main sur @ayletapprend. Avant, verifier avec vidiq_social_account_list si le compte est connecte ; si oui, programmer directement dessus.
+- Les videos de langue continuent aussi sur AY&CO et @laterreduprince, sauf avis contraire de Leans.
+- Rotation : portugais du Portugal (30/12), anglais (06/01), japonais (13/01), puis on recommence.
