@@ -181,3 +181,6 @@ Nouvelles affiches VALIDEES par Leans, paroles mot par mot, textes optimises (se
 - Cover Kling (2 credits) : generationId AW8m39VWuQsh18LmJ3X28HCp6Q_guBjD1OlFjGdmZ0_x-P6C_alewz7b6emKCgRyiMewT3CD (Jacob endormi, echelle de lumiere) ; imageId vidIQ 68ff18f1-4f36-43b6-be7f-646fcae4eb2c ; video 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dsuzakh3meyibz803ewajwe3.mp4 (image verifiee, OK)
 - Soldes 29/12 00:35 : Suno 2450 credits, 19 telechargements ; Kling 528 ; vidIQ 179.
 - A faire ensuite : lundi 04/01 musique drole n°1 ; mercredi 06/01 anglais n°1 ; vendredi 08/01 Melodies Divines n°3 (a presenter au plus tard le 04/01).
+
+## Par toi je suis fort : NOUVELLE AFFICHE (29/12 14:45)
+style anime (rayon qui respire, etincelles des chaines, poussieres dorees, paroles mot par mot) : series/musique/par_toi_je_suis_fort/build_v2.py (fonction lumiere() reutilisable). full_v2.mp4, short_v2.mp4 (203,45 s), short_v2_55s.mp4 (55 s). YouTube uniquement, voir youtube_file.md.

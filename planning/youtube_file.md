@@ -159,4 +159,6 @@ Memes consignes : seulement s'il reste un envoi libre apres les autres themes, s
 | Um café (obrigado / obrigada) | a249ce11-0988-4332-8898-926ca71c9339 | e1568cf6-e2bb-4285-b413-d281e9c05369 | 9f9b7330-0111-44c5-8a0d-ef2d2a349f46 |
 | La vie (« Viens, on doit parler ») | 3aae695f-1108-4669-b376-599863637b28 | e91b8837-6fbf-4134-a792-c6151790447f | b8e73a3f-3a68-41eb-865f-f95bd0acd7c2 |
 | Par toi (refrain final) | 96df32ff-d263-46e3-aa38-8437bc6fa946 | f8ae16ea-deab-42c0-af96-5fa9cf2e7768 | f5ca69ef-a500-45e5-8b29-4b372803cfdf |
+| Par toi (55 s, « je peux me relever », demande de Leans 29/12 14:28) | 6813fcb3-c23c-4e67-830c-eef87e11a1cb | e74f6d6b-adcd-43af-9393-cbba48e6f095 | 81c56529-eea8-4475-868d-4e9fda6f792f |
+PAR TOI A DEUX SHORTS (exception voulue par Leans), au moins 2 jours d'ecart entre eux, celui de 55 s en premier. Medias des 3 brouillons Par toi remplaces le 29/12 14:45 (nouvelle affiche animee, fichiers *_v2.mp4) : ne plus utiliser full_pro.mp4 ni short_pro.mp4.
 | Je ne le savais pas (2:18) | 57510b92-735f-4cae-a883-13d79d1da351 | b9df4a76-2d47-4987-8dd7-e0f647b37981 | d665283f-5a9c-4964-91eb-cc2f44001532 |
