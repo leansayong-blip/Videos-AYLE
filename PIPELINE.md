@@ -649,15 +649,26 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 ## VALIDATION DES MELODIES DIVINES (Leans, 29/12 00:14) : UNE SEULE FOIS, CHANSON + PAROLES ENSEMBLE
 Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer a Leans EN UN SEUL message (notification push) : lien song_url + paroles completes + versets + date de sortie, au moins 3 jours avant. Telecharger, monter et programmer SEULEMENT apres son oui. S'il demande un changement : recreer (3 creations maximum) et representer. Sans reponse : un rappel la veille, puis reporter, ne jamais publier. Tout le reste (droles, langues, videos) est automatique, sans rien lui demander.
 
-## MUSIQUE : 3 SHORTS PAR CHANSON (Leans, 29/12 11:30 ; remplace « un seul short par chanson » et « YouTube : pas les shorts »)
+## [REMPLACE par « SERIES ET SEMAINE TYPE »] MUSIQUE : 3 SHORTS PAR CHANSON (Leans, 29/12 ; remplace « un seul short par chanson » et « YouTube : pas les shorts »)
 - INSTAGRAM @laterreduprince + TIKTOK : 1 version complete + TOUJOURS 3 shorts (~35 s, jusqu'a ~45 s pour finir une phrase), les 3 meilleurs passages, tous differents, debut sur une phrase forte, fin sur une fin de phrase.
 - YOUTUBE (Leans 29/12, derniere decision) : UNIQUEMENT la version complete, TheOne puis Ayle&Co (file B). AUCUN short de musique sur YouTube.
 - Creneaux des shorts Instagram + TikTok (12 par semaine) : mardi, jeudi, samedi 21:00 ; 18:30 lundi, mardi, mercredi, vendredi, samedi ; mardi et jeudi 13:30 ; samedi 16:00 ; dimanche 14:00. Pas de musique le jeudi a 18:30 (Ayle t'encourage a 20:00). Verifier que le creneau est libre ; etaler les 3 shorts d'une chanson sur des jours differents, apres la complete.
 - QUOTA YOUTUBE : 4 completes par semaine et par chaine, soit 8 des 21 envois hebdomadaires. TheOne d'abord, la file B attend.
 
-## TIKTOK @ayletapprend : COMPTE LANGUES (Leans, 29/12 11:15)
+## [ABANDONNE, voir « SERIES ET SEMAINE TYPE »] TIKTOK @ayletapprend : COMPTE LANGUES (Leans, 29/12 11:15)
 - Nouveau compte TikTok @ayletapprend : UNIQUEMENT les videos « Apprends ... en chantant » (complete + 3 shorts). Rien d'autre dessus.
 - PAS CONNECTE : le forfait vidIQ autorise 1 seul compte TikTok (AY&CO y est). Ne jamais deconnecter AY&CO (il porte toutes les publications programmees), n'acheter aucun forfait. Decision a Leans.
 - En attendant : a chaque chanson de langue, envoyer a Leans les 4 fichiers + les legendes (SendUserFile) pour qu'il les publie a la main sur @ayletapprend. Avant, verifier avec vidiq_social_account_list si le compte est connecte ; si oui, programmer directement dessus.
 - Les videos de langue continuent aussi sur AY&CO et @laterreduprince, sauf avis contraire de Leans.
 - Rotation : portugais du Portugal (30/12), anglais (06/01), japonais (13/01), puis on recommence.
+
+## MUSIQUE : SERIES ET SEMAINE TYPE (Leans, 29/12 11:30 ; PRIME sur toutes les sections musique precedentes)
+- SEMAINE : LUNDI et MERCREDI 21:00 = langues ; VENDREDI et DIMANCHE 21:00 = « Mélodies Divines by Ayle&Co ». 4 chansons par semaine (limite : 20 telechargements par mois). PLUS de musique drole.
+- 7 SERIES DE LANGUES, noms EXACTS (sur la couverture, en bas, en majuscules, et dans la legende) :
+  - Pour les francophones : « Apprends le portugais avec Ayle », « Apprends l'anglais avec Ayle », « Apprends le japonais avec Ayle », « Apprends le mandarin avec Ayle ».
+  - Pour les anglophones (legendes, titres et explications EN ANGLAIS) : « Learn French with Ayle », « Learn Japanese with Ayle », « Learn Mandarin with Ayle ».
+- ROTATION : mer 30/12 portugais (fait) ; lun 04/01 Learn French ; mer 06/01 anglais ; lun 11/01 Learn Japanese ; mer 13/01 japonais ; lun 18/01 Learn Mandarin ; mer 20/01 mandarin ; lun 25/01 portugais n°2, puis on recommence dans le meme ordre.
+- Portugais du Portugal. Japonais : kana/kanji + romaji + traduction a l'ecran. Mandarin : caracteres simplifies + pinyin avec tons + traduction a l'ecran (police CJK a verifier : fc-list :lang=zh, :lang=ja).
+- INSTAGRAM @laterreduprince + TIKTOK AY&CO (seul compte TikTok ; @ayletapprend ABANDONNE, ne rien envoyer a la main) : 1 complete + 2 SHORTS par chanson (les 2 meilleurs passages, differents ; remplace 3 shorts).
+- Creneaux des shorts (8 par semaine) : mardi, jeudi, samedi 21:00 ; samedi 16:00 ; lundi, mardi, mercredi, vendredi 18:30.
+- YOUTUBE : completes SEULEMENT, EN DIFFERE. Les autres themes (Liam, Biblique, Histoire Vraie, We The People, Ayle t'encourage...) passent TOUJOURS d'abord ; la musique prend seulement un envoi reste libre. Plus d'envoi reserve ni de sortie YouTube le jour meme.

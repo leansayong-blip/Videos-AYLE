@@ -1,6 +1,6 @@
 > **AVANT CHAQUE ENVOI (Leans, 26/12)** : les brouillons deja crees peuvent contenir une phrase sur l'IA. Lire le brouillon (vidiq_social_post_draft_get), passer son texte dans `python3 outils/check_mentions.py`, retirer la phrase avec vidiq_social_post_draft_update si besoin, puis publier avec la NOUVELLE revision.
 
-> MUSIQUES PRO : la version complete va sur TheOne a 21:00 le jour de sa sortie (1 envoi reserve), puis en bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
+> MUSIQUES PRO : version complete seulement, EN DIFFERE, apres tous les autres themes (aucun envoi reserve), TheOne puis bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
 
 # YouTube : TheOne prioritaire, Ayle&Co en differe (decision de Leans le 21/11, 23:18)
 Quota vidIQ gratuit : 3 envois YouTube par jour AU TOTAL (toutes chaines), remise a zero 09:00 Paris.
@@ -142,8 +142,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne
 
-## MUSIQUES PRO : brouillons PRETS (29/12 11:20), a envoyer par la tache de 14:47
-Envoyer le jour meme de la sortie (1 envoi reserve sur les 3 du quota) avec vidiq_social_post_draft_get (revision) puis vidiq_social_post_publish(postId, revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part.
+## MUSIQUES PRO : brouillons PRETS, EN DIFFERE (Leans, 29/12 11:30)
+La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT quand les files A et B n'ont plus rien d'urgent ce jour-la et qu'il reste un envoi libre sur les 3. Aucun envoi reserve. Les dates TheOne ci-dessous sont les dates au plus tot : au moment de l'envoi, mettre un publishAt futur et libre avec vidiq_social_post_draft_update (publishAt + privacyStatus public), puis vidiq_social_post_publish(postId, NOUVELLE revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part. Si toujours rien d'envoye au bout de 7 jours, le signaler a Leans.
 | Chanson | postId | TheOne (publishAt deja regle) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
 |---|---|---|---|
 | Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | mer 30/12 21:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |

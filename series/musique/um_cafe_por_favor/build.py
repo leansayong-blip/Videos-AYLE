@@ -35,7 +35,7 @@ def poster():
     ctext("UM CAFÉ,",ImageFont.truetype(XB,136),225,(255,255,255,255),stroke=3)
     ctext("POR FAVOR",ImageFont.truetype(XB,136),370,(255,206,50,255),stroke=3)
     ctext("AYLE &CO",ImageFont.truetype(MED,38),535,(245,245,245,240),sp=14)
-    ctext("APPRENDS LE PORTUGAIS EN CHANTANT",ImageFont.truetype(MED,32),H-150,(245,245,245,230),sp=5)
+    ctext("APPRENDS LE PORTUGAIS AVEC AYLE",ImageFont.truetype(MED,32),H-150,(245,245,245,230),sp=5)
     logo=Image.open('../../../outils/logo/ayleco_overlay.png').convert('RGBA')
     im.alpha_composite(logo.resize((300,147)),((W-300)//2,60))
     im.convert('RGB').save('poster.jpg',quality=95)
