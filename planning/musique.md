@@ -217,6 +217,7 @@ style anime (rayon qui respire, etincelles des chaines, poussieres dorees, parol
 ## RYTHME ET SERIES (Leans, 30/12 17:38) : PRIME SUR LES DATES CI-DESSUS
 - 4 chansons par semaine : lundi et mercredi = langues, vendredi et dimanche = Melodies Divines. Series actives : portugais, Learn Japanese, japonais, mandarin. En pause : Learn French, anglais, Learn Mandarin.
 - A partir de fevrier : 3e langue le samedi, une semaine sur deux (06/02, 20/02...), si les telechargements suffisent (voir ROTATION dans PIPELINE.md).
-- lun 04/01 mandarin n°1 ; mer 06/01 Learn Japanese n°1 ; ven 08/01 et dim 10/01 Melodies Divines n°3 et n°4 (samedi 09/01 : pas de langue). A creer dimanche 03/01.
+- PRIORITE au portugais et au mandarin (Leans, 30/12 17:41).
+- lun 04/01 mandarin n°1 ; mer 06/01 portugais n°2 ; ven 08/01 et dim 10/01 Melodies Divines n°3 et n°4 (samedi 09/01 : pas de langue). A creer dimanche 03/01.
 - Telechargements : 13 restants, 12 a utiliser jusqu'au 24/01, 1 de secours.
 - 01/04/2027 09:00 : rappel programme pour Leans (proposition de relance de Learn French, anglais, Learn Mandarin). Ne pas les relancer ni en reparler avant.
