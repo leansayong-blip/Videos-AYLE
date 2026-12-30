@@ -10,12 +10,12 @@ Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.16,0:00:03.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Tu {\kf27}ne {\kf136}m'abandonnes {\kf27}pas
-Dialogue: 0,0:00:03.76,0:00:06.55,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Tu {\kf27}ne {\kf132}m'abandonnes {\kf27}pas
-Dialogue: 0,0:00:07.17,0:00:10.15,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Ici, {\kf31}c'est {\kf36}la {\kf63}maison {\kf26}de {\kf38}Dieu
-Dialogue: 0,0:00:10.70,0:00:13.58,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf32}Ici, {\kf23}c'est {\kf42}la {\kf48}porte {\kf35}des {\kf33}cieux
-Dialogue: 0,0:00:15.70,0:00:19.12,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf45}Tu {\kf37}es {\kf39}là, {\kf8}et {\kf73}maintenant {\kf31}je {\kf27}le {\kf32}sais
-Dialogue: 0,0:00:19.15,0:00:22.90,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Dans {\kf19}ma {\kf22}nuit {\kf26}la {\kf17}plus {\kf70}longue, {\kf21}tu {\kf43}veilles {\kf42}sur {\kf29}moi
-Dialogue: 0,0:00:22.93,0:00:26.47,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Partout {\kf20}où {\kf90}j'irai, {\kf22}tu {\kf21}me {\kf95}garderas
-Dialogue: 0,0:00:26.50,0:00:29.67,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf46}Tu {\kf43}es {\kf66}là, {\kf30}tu {\kf45}es {\kf65}là
-Dialogue: 0,0:00:29.70,0:00:32.15,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf72}maintenant, {\kf30}je {\kf20}le {\kf32}sais
+Dialogue: 0,0:00:01.71,0:00:04.55,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Tu {\kf27}ne {\kf136}m'abandonnes {\kf27}pas
+Dialogue: 0,0:00:05.31,0:00:08.10,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Tu {\kf27}ne {\kf132}m'abandonnes {\kf27}pas
+Dialogue: 0,0:00:08.72,0:00:11.70,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Ici, {\kf31}c'est {\kf36}la {\kf63}maison {\kf26}de {\kf38}Dieu
+Dialogue: 0,0:00:12.25,0:00:15.13,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf32}Ici, {\kf23}c'est {\kf42}la {\kf48}porte {\kf35}des {\kf33}cieux
+Dialogue: 0,0:00:17.25,0:00:20.67,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf45}Tu {\kf37}es {\kf39}là, {\kf8}et {\kf73}maintenant {\kf31}je {\kf27}le {\kf32}sais
+Dialogue: 0,0:00:20.70,0:00:24.45,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Dans {\kf19}ma {\kf22}nuit {\kf26}la {\kf17}plus {\kf70}longue, {\kf21}tu {\kf43}veilles {\kf42}sur {\kf29}moi
+Dialogue: 0,0:00:24.48,0:00:28.02,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Partout {\kf20}où {\kf90}j'irai, {\kf22}tu {\kf21}me {\kf95}garderas
+Dialogue: 0,0:00:28.05,0:00:31.22,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf46}Tu {\kf43}es {\kf66}là, {\kf30}tu {\kf45}es {\kf65}là
+Dialogue: 0,0:00:31.25,0:00:33.70,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf72}maintenant, {\kf30}je {\kf20}le {\kf32}sais
