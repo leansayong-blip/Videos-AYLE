@@ -168,7 +168,7 @@ Nouvelles affiches VALIDEES par Leans, paroles mot par mot, textes optimises (se
 - RESERVE, non programmes (regle = 2 shorts) : Um café short 3 (1e0c411a, raccord audio a 18,6 s a faire ecouter a Leans avant usage), Je ne le savais pas extrait 3 (1e356b5d).
 - YouTube (complete + 1 short, en differe) : brouillons sans date dans planning/youtube_file.md.
 - Soldes : Suno 2450 credits, 16 telechargements sur 20 ; Kling 528 ; vidIQ ~149.
-- RESTE A FAIRE (voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends l'anglais avec Ayle » n°1 ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; sam 09/01 « Learn Japanese with Ayle » n°1 ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
+- RESTE A FAIRE (voir PIPELINE.md « MUSIQUE : SERIES ET SEMAINE TYPE ») : lun 04/01 « Learn French with Ayle » n°1 ; mer 06/01 « Apprends le mandarin avec Ayle » n°1 (l'anglais est abandonne, 30/12) ; ven 08/01 Melodies Divines n°3 (a presenter a Leans au plus tard le 04/01) ; sam 09/01 « Learn Japanese with Ayle » n°1 ; dim 10/01 Melodies Divines n°4 (au plus tard le 06/01). 2 shorts par chanson.
 - Creneaux de shorts deja pris : 05/01 21:00, 09/01 16:00.
 - Methode : audio-download -> song.mp3 ; audio-lyrics-alignment -> outils/suno_lyr.py -> lyr.json ; build.py ; render.sh ; git push ; import vidIQ par URL raw.githubusercontent.com/leansayong-blip/Videos-AYLE/main/...
 - PLAYLISTS (question de Leans, 29/12) : impossibles avec les outils actuels (ni YouTube ni TikTok) ; a faire a la main.
@@ -180,7 +180,7 @@ Nouvelles affiches VALIDEES par Leans, paroles mot par mot, textes optimises (se
 - Paroles : metadata.lyrics de Suno (audio-retrieve), identiques au message envoye. Duree > 3 min : video normale sur YouTube, pas de #shorts.
 - Cover Kling (2 credits) : generationId AW8m39VWuQsh18LmJ3X28HCp6Q_guBjD1OlFjGdmZ0_x-P6C_alewz7b6emKCgRyiMewT3CD (Jacob endormi, echelle de lumiere) ; imageId vidIQ 68ff18f1-4f36-43b6-be7f-646fcae4eb2c ; video 2 s : https://assets.vidiq.com/compositions/6b1273b6-1e69-4878-a577-ab974b64a505/dsuzakh3meyibz803ewajwe3.mp4 (image verifiee, OK)
 - Soldes 29/12 00:35 : Suno 2450 credits, 19 telechargements ; Kling 528 ; vidIQ 179.
-- A faire ensuite : lundi 04/01 musique drole n°1 ; mercredi 06/01 anglais n°1 ; vendredi 08/01 Melodies Divines n°3 (a presenter au plus tard le 04/01).
+- A faire ensuite : lundi 04/01 musique drole n°1 ; mercredi 06/01 mandarin n°1 ; vendredi 08/01 Melodies Divines n°3 (a presenter au plus tard le 04/01).
 
 ## Par toi je suis fort : NOUVELLE AFFICHE (29/12 14:45)
 style anime (rayon qui respire, etincelles des chaines, poussieres dorees, paroles mot par mot) : series/musique/par_toi_je_suis_fort/build_v2.py (fonction lumiere() reutilisable). full_v2.mp4, short_v2.mp4 (203,45 s), short_v2_55s.mp4 (55 s). YouTube uniquement, voir youtube_file.md.

@@ -56,7 +56,7 @@ Obrigado (un homme) / obrigada (une femme) = merci
 Até logo! = à bientôt !
 
 Tu apprends le portugais pour quoi : voyage, travail, amour ? Dis-le en commentaire.
-Abonne-toi à la série : Apprends le portugais, l'anglais, le japonais et le mandarin avec Ayle.
+Abonne-toi à la série : Apprends le portugais, le japonais et le mandarin avec Ayle.
 
 #shorts #apprendreleportugais #ayleco
 
