@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:03.79,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Une {\kf42}pierre {\kf31}sous {\kf30}la {\kf95}tête
+Dialogue: 0,0:00:06.77,0:00:10.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Et {\kf18}le {\kf54}ciel {\kf111}au-dessus {\kf38}de {\kf109}moi
+Dialogue: 0,0:00:15.71,0:00:20.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf50}Jacob {\kf47}marchait {\kf19}tout {\kf70}seul, {\kf15}le {\kf52}soleil {\kf42}était {\kf67}couché
+Dialogue: 0,0:00:22.67,0:00:28.25,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Pas {\kf19}de {\kf36}lit, {\kf14}pas {\kf19}de {\kf89}maison, {\kf27}rien {\kf45}qu'une {\kf89}pierre {\kf79}pour {\kf48}dormir

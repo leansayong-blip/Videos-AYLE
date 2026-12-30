@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:03.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Il {\kf50}croyait {\kf11}que {\kf34}cette {\kf43}nuit, {\kf46}personne {\kf18}ne {\kf25}la {\kf61}voyait
+Dialogue: 0,0:00:03.11,0:00:07.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Mais {\kf19}dans {\kf28}son {\kf49}rêve, {\kf17}une {\kf65}échelle {\kf52}touchait {\kf19}le {\kf51}ciel
+Dialogue: 0,0:00:07.17,0:00:10.85,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Et {\kf23}la {\kf22}voix {\kf22}de {\kf44}Dieu {\kf45}disait\h: {\kf16}«\hJe {\kf42}suis {\kf45}avec {\kf24}toi\h»
+Dialogue: 0,0:00:10.88,0:00:14.23,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}Tu {\kf54}étais {\kf57}là, {\kf15}et {\kf25}je {\kf10}ne {\kf17}le {\kf60}savais {\kf24}pas
+Dialogue: 0,0:00:14.26,0:00:17.99,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Dans {\kf21}ma {\kf26}nuit {\kf19}la {\kf21}plus {\kf66}longue, {\kf25}tu {\kf46}veillais {\kf35}sur {\kf30}moi
+Dialogue: 0,0:00:18.02,0:00:21.48,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf44}Partout {\kf19}où {\kf91}j'irai, {\kf22}tu {\kf15}me {\kf95}garderas
+Dialogue: 0,0:00:21.51,0:00:24.14,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}Tu {\kf57}étais {\kf76}là, {\kf27}tu {\kf36}étais {\kf29}là
+Dialogue: 0,0:00:24.17,0:00:26.99,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf31}moi, {\kf24}je {\kf22}ne {\kf24}le {\kf66}savais {\kf24}pas
+Dialogue: 0,0:00:31.48,0:00:34.27,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Et {\kf24}moi, {\kf14}je {\kf13}ne {\kf31}le {\kf76}savais {\kf24}pas

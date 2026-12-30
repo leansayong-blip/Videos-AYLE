@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.23,0:00:15.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Une {\kf42}pierre {\kf31}sous {\kf30}la {\kf95}tête
+Dialogue: 0,0:00:18.37,0:00:22.57,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf15}Et {\kf18}le {\kf54}ciel {\kf111}au-dessus {\kf38}de {\kf109}moi
+Dialogue: 0,0:00:27.31,0:00:31.68,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf50}Jacob {\kf47}marchait {\kf19}tout {\kf70}seul, {\kf15}le {\kf52}soleil {\kf42}était {\kf67}couché
+Dialogue: 0,0:00:34.27,0:00:39.85,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Pas {\kf19}de {\kf36}lit, {\kf14}pas {\kf19}de {\kf89}maison, {\kf27}rien {\kf45}qu'une {\kf89}pierre {\kf79}pour {\kf48}dormir
+Dialogue: 0,0:00:41.55,0:00:45.11,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Il {\kf44}fuyait {\kf35}son {\kf47}passé, {\kf30}il {\kf34}avait {\kf25}peur {\kf18}de {\kf57}demain
+Dialogue: 0,0:00:45.14,0:00:48.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Il {\kf50}croyait {\kf11}que {\kf34}cette {\kf43}nuit, {\kf46}personne {\kf18}ne {\kf25}la {\kf61}voyait
+Dialogue: 0,0:00:48.23,0:00:52.20,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Mais {\kf19}dans {\kf28}son {\kf49}rêve, {\kf17}une {\kf65}échelle {\kf52}touchait {\kf19}le {\kf51}ciel
+Dialogue: 0,0:00:52.29,0:00:55.97,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf17}Et {\kf23}la {\kf22}voix {\kf22}de {\kf44}Dieu {\kf45}disait\h: {\kf16}«\hJe {\kf42}suis {\kf45}avec {\kf24}toi\h»
+Dialogue: 0,0:00:56.00,0:00:59.35,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}Tu {\kf54}étais {\kf57}là, {\kf15}et {\kf25}je {\kf10}ne {\kf17}le {\kf60}savais {\kf24}pas
+Dialogue: 0,0:00:59.38,0:01:03.11,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf20}Dans {\kf21}ma {\kf26}nuit {\kf19}la {\kf21}plus {\kf66}longue, {\kf25}tu {\kf46}veillais {\kf35}sur {\kf30}moi
+Dialogue: 0,0:01:03.14,0:01:06.60,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf44}Partout {\kf19}où {\kf91}j'irai, {\kf22}tu {\kf15}me {\kf95}garderas
+Dialogue: 0,0:01:06.63,0:01:09.26,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}Tu {\kf57}étais {\kf76}là, {\kf27}tu {\kf36}étais {\kf29}là
+Dialogue: 0,0:01:09.29,0:01:12.11,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf31}moi, {\kf24}je {\kf22}ne {\kf24}le {\kf66}savais {\kf24}pas
+Dialogue: 0,0:01:16.60,0:01:19.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Et {\kf24}moi, {\kf14}je {\kf13}ne {\kf31}le {\kf76}savais {\kf24}pas
+Dialogue: 0,0:01:23.98,0:01:27.53,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf38}Moi {\kf33}aussi {\kf26}j'ai {\kf73}dormi {\kf37}sur {\kf18}des {\kf20}pierres {\kf33}cette {\kf55}année
+Dialogue: 0,0:01:27.56,0:01:31.08,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}J'ai {\kf40}compté {\kf28}mes {\kf86}échecs, {\kf40}j'ai {\kf51}caché {\kf33}mes {\kf38}larmes
+Dialogue: 0,0:01:31.11,0:01:34.90,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf17}dit\h: {\kf54}«\hSeigneur, {\kf21}où {\kf63}es-tu\h?\h» {\kf27}dans {\kf28}une {\kf69}chambre {\kf43}vide
+Dialogue: 0,0:01:34.93,0:01:38.22,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}Et {\kf30}tu {\kf42}tenais {\kf17}ma {\kf48}main {\kf45}avant {\kf17}que {\kf33}je {\kf77}t'appelle
+Dialogue: 0,0:01:38.25,0:01:45.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}Une {\kf48}nouvelle {\kf41}année {\kf160}s'ouvre, {\k92}{\kf23}je {\kf9}ne {\kf32}vois {\kf17}pas {\kf41}la {\kf155}route
+Dialogue: 0,0:01:45.57,0:01:50.77,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Mais {\kf29}je {\kf42}connais {\kf92}celui {\kf61}qui {\kf130}marche {\kf51}avec {\kf26}moi
+Dialogue: 0,0:01:52.87,0:01:56.16,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}Tu {\kf56}étais {\kf49}là, {\kf15}et {\kf17}je {\kf8}ne {\kf27}le {\kf65}savais {\kf24}pas
+Dialogue: 0,0:01:56.19,0:01:59.92,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf22}Dans {\kf22}ma {\kf23}nuit {\kf24}la {\kf20}plus {\kf66}longue, {\kf27}tu {\kf40}veillais {\kf41}sur {\kf24}moi
+Dialogue: 0,0:01:59.95,0:02:03.49,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf45}Partout {\kf16}où {\kf92}j'irai, {\kf23}tu {\kf21}me {\kf97}garderas
+Dialogue: 0,0:02:03.52,0:02:06.39,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf26}Tu {\kf56}étais {\kf76}là, {\kf27}tu {\kf73}étais {\kf21}là
+Dialogue: 0,0:02:06.42,0:02:09.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Et {\kf25}moi, {\kf19}je {\kf8}ne {\kf26}le {\kf66}savais {\kf27}pas
+Dialogue: 0,0:02:12.55,0:02:16.17,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf27}Et {\kf81}moi, {\kf24}je {\kf26}ne {\kf32}le {\kf65}savais {\kf32}pas
+Dialogue: 0,0:02:19.91,0:02:22.75,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Tu {\kf27}ne {\kf136}m'abandonnes {\kf27}pas
+Dialogue: 0,0:02:23.51,0:02:26.30,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf18}Tu {\kf27}ne {\kf132}m'abandonnes {\kf27}pas
+Dialogue: 0,0:02:26.92,0:02:29.90,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf29}Ici, {\kf31}c'est {\kf36}la {\kf63}maison {\kf26}de {\kf38}Dieu
+Dialogue: 0,0:02:30.45,0:02:33.33,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf32}Ici, {\kf23}c'est {\kf42}la {\kf48}porte {\kf35}des {\kf33}cieux
+Dialogue: 0,0:02:35.45,0:02:38.87,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf45}Tu {\kf37}es {\kf39}là, {\kf8}et {\kf73}maintenant {\kf31}je {\kf27}le {\kf32}sais
+Dialogue: 0,0:02:38.90,0:02:42.65,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf19}Dans {\kf19}ma {\kf22}nuit {\kf26}la {\kf17}plus {\kf70}longue, {\kf21}tu {\kf43}veilles {\kf42}sur {\kf29}moi
+Dialogue: 0,0:02:42.68,0:02:46.22,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf43}Partout {\kf20}où {\kf90}j'irai, {\kf22}tu {\kf21}me {\kf95}garderas
+Dialogue: 0,0:02:46.25,0:02:49.42,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf46}Tu {\kf43}es {\kf66}là, {\kf30}tu {\kf45}es {\kf65}là
+Dialogue: 0,0:02:49.45,0:02:51.90,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf16}Et {\kf72}maintenant, {\kf30}je {\kf20}le {\kf32}sais
+Dialogue: 0,0:02:56.65,0:03:02.82,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}Tu {\kf17}es {\kf160}là, {\k199}{\kf23}tu {\kf36}es {\kf43}avec {\kf39}moi

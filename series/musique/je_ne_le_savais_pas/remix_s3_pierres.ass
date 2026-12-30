@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter ExtraBold,76,&H0055D2FF,&H00FFFFFF,&H00200A04,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:03.63,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf38}Moi {\kf33}aussi {\kf26}j'ai {\kf73}dormi {\kf37}sur {\kf18}des {\kf20}pierres {\kf33}cette {\kf55}année
+Dialogue: 0,0:00:03.66,0:00:07.18,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf25}J'ai {\kf40}compté {\kf28}mes {\kf86}échecs, {\kf40}j'ai {\kf51}caché {\kf33}mes {\kf38}larmes
+Dialogue: 0,0:00:07.21,0:00:11.00,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}J'ai {\kf17}dit\h: {\kf54}«\hSeigneur, {\kf21}où {\kf63}es-tu\h?\h» {\kf27}dans {\kf28}une {\kf69}chambre {\kf43}vide
+Dialogue: 0,0:00:11.03,0:00:14.32,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf13}Et {\kf30}tu {\kf42}tenais {\kf17}ma {\kf48}main {\kf45}avant {\kf17}que {\kf33}je {\kf77}t'appelle
+Dialogue: 0,0:00:14.35,0:00:21.49,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf21}Une {\kf48}nouvelle {\kf41}année {\kf160}s'ouvre, {\k92}{\kf23}je {\kf9}ne {\kf32}vois {\kf17}pas {\kf41}la {\kf155}route
+Dialogue: 0,0:00:21.67,0:00:26.87,L,,0,0,0,,{\fad(120,120)}{\k15}{\kf14}Mais {\kf29}je {\kf42}connais {\kf92}celui {\kf61}qui {\kf130}marche {\kf51}avec {\kf26}moi
