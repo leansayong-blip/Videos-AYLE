@@ -213,3 +213,8 @@ style anime (rayon qui respire, etincelles des chaines, poussieres dorees, parol
 - YouTube : voir « PRIORITAIRE » dans youtube_file.md. 4 shorts = exception voulue par Leans pour CETTE chanson.
 - Texte affiche a 0:27 : « Jacob marchait tout seul » GARDE (Leans, 30/12 17:31 : « C'est parfait »). Ne plus le redemander.
 - Telechargements Suno : 13 restants.
+
+## RYTHME ET SERIES (Leans, 30/12 17:38) : PRIME SUR LES DATES CI-DESSUS
+- 4 chansons par semaine : lundi et mercredi = langues, vendredi et dimanche = Melodies Divines. Series actives : portugais, Learn Japanese, japonais, mandarin. En pause : Learn French, anglais, Learn Mandarin.
+- lun 04/01 mandarin n°1 ; mer 06/01 Learn Japanese n°1 ; ven 08/01 et dim 10/01 Melodies Divines n°3 et n°4 (samedi 09/01 : pas de langue). A creer dimanche 03/01.
+- Telechargements : 13 restants, 12 a utiliser jusqu'au 24/01, 1 de secours.

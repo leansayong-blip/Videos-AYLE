@@ -663,13 +663,13 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Rotation : portugais du Portugal (30/12), anglais (06/01), japonais (13/01), puis on recommence.
 
 ## MUSIQUE : SERIES ET SEMAINE TYPE (Leans, 29/12 11:30 ; PRIME sur toutes les sections musique precedentes)
-- SEMAINE (choix final de Leans, 29/12 11:35) : 5 chansons. LUNDI, MERCREDI et SAMEDI 21:00 = langues ; VENDREDI et DIMANCHE 21:00 = « Mélodies Divines by Ayle&Co ». PLUS de musique drole.
-- BUDGET : 5 par semaine = ~22 chansons par mois pour 20 telechargements. 16 restants le 29/12 jusqu'au renouvellement (28/01/2027). Garder d'abord les Melodies Divines ; quand il manque des telechargements avant le renouvellement, sauter UNE langue (celle du samedi) et le dire a Leans. Garder 1 telechargement de secours. N'achete jamais.
-- 5 SERIES DE LANGUES (Leans, 30/12 17:36 : « C'est trop, concentrons-nous »), noms EXACTS (sur la couverture, en bas, en majuscules, et dans la legende) :
+- SEMAINE (Leans, 30/12 17:38) : 4 chansons. LUNDI et MERCREDI 21:00 = langues ; VENDREDI et DIMANCHE 21:00 = « Mélodies Divines by Ayle&Co ». Plus de langue le samedi. PLUS de musique drole.
+- BUDGET : 4 par semaine = ~17 telechargements par mois sur 20. 13 restants le 30/12 jusqu'au renouvellement (28/01/2027) : 12 chansons jusqu'au 24/01, PAS de langue les 25 et 27/01, 1 telechargement de secours. Les chansons sorties a partir du 29/01 se telechargent apres le renouvellement. N'achete jamais.
+- 4 SERIES DE LANGUES POUR LE MOMENT (Leans, 30/12 17:38), noms EXACTS (sur la couverture, en bas, en majuscules, et dans la legende) :
   - Pour les francophones : « Apprends le portugais avec Ayle », « Apprends le japonais avec Ayle », « Apprends le mandarin avec Ayle ».
-  - Pour les anglophones (legendes, titres et explications EN ANGLAIS) : « Learn French with Ayle », « Learn Japanese with Ayle ».
-  - ABANDONNEES : « Apprends l'anglais avec Ayle » et « Learn Mandarin with Ayle ». Ne plus en creer ni les citer dans les textes.
-- ROTATION (30/12) : mer 30/12 portugais (fait) ; lun 04/01 Learn French ; mer 06/01 mandarin ; sam 09/01 Learn Japanese ; lun 11/01 portugais n°2 ; mer 13/01 japonais ; sam 16/01 Learn French n°2, puis on recommence dans le meme ordre (mandarin, Learn Japanese, portugais, japonais, Learn French).
+  - Pour les anglophones (legendes, titres et explications EN ANGLAIS) : « Learn Japanese with Ayle ».
+  - EN PAUSE : « Learn French with Ayle », « Apprends l'anglais avec Ayle », « Learn Mandarin with Ayle ». Ne pas en creer ni les citer dans les textes sans demande de Leans.
+- ROTATION (30/12 17:38) : mer 30/12 portugais (fait) ; lun 04/01 mandarin ; mer 06/01 Learn Japanese ; lun 11/01 portugais n°2 ; mer 13/01 japonais ; lun 18/01 mandarin n°2 ; mer 20/01 Learn Japanese n°2 ; 25 et 27/01 rien ; lun 01/02 portugais n°3 ; mer 03/02 japonais n°2 ; puis on recommence dans le meme ordre.
 - Portugais du Portugal. Japonais : kana/kanji + romaji + traduction a l'ecran. Mandarin : caracteres simplifies + pinyin avec tons + traduction a l'ecran (police CJK a verifier : fc-list :lang=zh, :lang=ja).
 - INSTAGRAM @laterreduprince + TIKTOK AY&CO (seul compte TikTok ; @ayletapprend ABANDONNE, ne rien envoyer a la main) : 1 complete + 2 SHORTS par chanson (les 2 meilleurs passages, differents ; remplace 3 shorts).
 - Creneaux des shorts (10 par semaine) : mardi et jeudi 21:00 ; lundi, mardi, mercredi, vendredi, samedi 18:30 ; jeudi et samedi 13:30 ; dimanche 14:00.
@@ -699,7 +699,7 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Avant de publier : regarder l'affiche reduite a 200 px de large ; le titre doit rester lisible.
 
 ## CHOIX DES CHANSONS PAR LEANS (29/12 14:10 ; PRIME sur « VALIDATION DES MELODIES DIVINES » et sur les langues « automatiques »)
-- LE DIMANCHE (passage de 19:17) : creer TOUTES les chansons de la semaine suivante (du lundi au dimanche : 3 langues + 2 Melodies Divines), 1 creation = 2 versions par chanson. N'en creer AUCUNE les autres jours, sauf demande de Leans.
+- LE DIMANCHE (passage de 19:17) : creer TOUTES les chansons de la semaine suivante (du lundi au dimanche : 2 langues + 2 Melodies Divines), 1 creation = 2 versions par chanson. N'en creer AUCUNE les autres jours, sauf demande de Leans.
 - Puis lui envoyer UN message avec, pour chaque chanson : titre, serie, date de sortie, lien Suno VERSION A et VERSION B avec leur DUREE (il designe les versions par la duree, ex. « 4:14 »), mon avis en une ligne ; paroles completes et versets pour les Melodies Divines. Il choisit A ou B pour chacune.
 - NE RIEN TELECHARGER, MONTER NI PROGRAMMER avant son choix (evite de gaspiller les telechargements). Ne jamais choisir a sa place.
 - TANT QU'IL N'A PAS REPONDU : une notification toutes les 2 heures (PushNotification courte : quelles chansons attendent), entre 08:00 et 23:00, heure de Paris. Outil : send_later (delay_minutes 120) dans la session qui a envoye la liste, a reprogrammer a chaque rappel ; arreter des qu'il a tout choisi.
