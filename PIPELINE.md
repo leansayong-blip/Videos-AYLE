@@ -717,3 +717,11 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - TikTok : v104 USA n°4 (28/12 13:00) en echec definitif, non reprogramme (perime).
 - Credits au 29/12 16:10 : ElevenLabs 14 924 (seuil 16 jours x 890 = 14 240 : ca tient) ; Kling 462 (Liam 5 x 60 = 300 + Ayle t'encourage 3 x 50 = 150 jusqu'au 20/01 : marge ~12).
 - File B Ayle&Co : 42 videos (n°33 a 74, dont les 4 musiques Pro n°68 a 71).
+
+## NOTES DU 30/12 (tache de production)
+- Jeudi 31/12 : pas de Biblique (jeudi), Liam ep. 9 deja programme, pas de 16:00 ; seule production : Ayle t'encourage ep. 2 (20:00).
+- Ayle t'encourage : motif de signature FIXE desormais (re5-fa#5-la5, voir planning/ayle_encourage.md) ; l'ep. 1 n'en avait pas. Clip Kling multi-plans de 5 s = 3 plans (0-2 s, 2-3 s, 3-5 s) : le plan de 1 s ralenti x2,4 (minterpolate mci) tient 2 s.
+- Connecteur Unsplash toujours en panne (503) : banque seule.
+- YouTube : jour sans nouvelle video TheOne hors creneau special -> 1 envoi file B (perime en premier) + 1 musique Pro complete (Um cafe, TheOne 31/12 09:00).
+- Credits au 30/12 15:10 : ElevenLabs 14 850 (seuil 15 jours x 890 = 13 350 : ca tient) ; Kling 412 (Liam 5 x 60 = 300 + Ayle t'encourage 2 x 50 = 100 jusqu'au 20/01 : marge ~12).
+- File B Ayle&Co : 42 videos (n°33 a 75, sans n°65 envoye).

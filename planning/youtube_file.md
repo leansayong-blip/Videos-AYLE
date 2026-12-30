@@ -100,6 +100,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 29/12 15:05-16:05 (tache de production) : 3 envois TheOne programmes (quota du 29/12 utilise) : v108 Esaie 41:10 30/12 03:00 (P4Dsq8BceRo ; [fr] OK 29/12), v109 Histoire Vraie evasion d'Alcatraz 30/12 09:00 (Rs9tFP5ntgs ; [fr] OK 29/12), v110 Liam ep9 31/12 05:55 (-xGWZuq2CL0 ; [fr] OK 29/12). Prives jusqu'a l'heure. Creneau 29/12 17:00 laisse vide (quota). Ids 28/12 (v105, v106, v107) : non reverifies.
 
+- 30/12 14:55-15:10 (tache de production) : 3 envois programmes (quota du 30/12 utilise) : file B n°65 v105 Humour « moi le 24 vs le 28 » Ayle&Co 30/12 17:00 (publication 928f9b76 ; [fr] OK 27/12 ; passe avant n°33 car perime apres les fetes), Um cafe por favor (musique Pro, complete) TheOne 31/12 09:00 (publication ba135809 ; seule autre video disponible, aucun nouveau theme ce jour), Ayle t'encourage ep. 2 TheOne 31/12 20:00 (publication c25439eb ; [fr] OK 30/12). Creneau 31/12 03:00 non utilise (moins de 3 h avant Liam 05:55). Ids YouTube : a verifier au prochain run.
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 (vide)
 
@@ -140,18 +142,18 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°62 : v100 Liam ep8 (post 7cd4516e, publication Ayle&Co 036224b2-bc03-4b15-ba1f-99d8edfa207e ; [fr] OK 26/12) - apres sa sortie TheOne (28/12 05:55)
 - n°63 : v103 Motivation resolutions (post feaae6e7, publication Ayle&Co aaa9067e-f6b6-4863-9d13-9c5bfaecbe2b ; [fr] OK 26/12) - apres sa sortie TheOne
 - n°64 : v104 USA n°4 (post e635ebff, publication Ayle&Co 55bdd2da-eafe-4ca4-81c2-d3c85df31b00 ; [en] OK 27/12) - apres sa sortie TheOne (28/12 13:00) ; perime apres janvier
-- n°65 : v105 Humour moi le 24 vs le 28 (post ce4a1779, publication Ayle&Co 928f9b76-3c56-4f74-b08e-482ec1258893 ; [fr] OK 27/12) - apres sa sortie TheOne ; perime apres les fetes
 - n°66 : v106 Biblique Proverbes 24:16 (post a3be355c, publication Ayle&Co 8994a89f-e0e4-4574-a068-09523fc1a9d3 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°67 : v107 Storytime 7 $ (post 99912fd4, publication Ayle&Co 8afe9ce6-e53e-4db3-a840-f75296184a32 ; [fr] OK 28/12) - apres sa sortie TheOne
 - n°72 : v108 Biblique Esaie 41:10 (post ec924643, publication Ayle&Co 93c292ae-0ccd-41d9-a81e-cca202f81df8 ; [fr] OK 29/12) - apres sa sortie TheOne
 - n°73 : v109 Histoire Vraie evasion d'Alcatraz (post 497a777d, publication Ayle&Co 9c2de5b9-2e43-4793-96b5-d060e5ce7258 ; [fr] OK 29/12) - apres sa sortie TheOne
 - n°74 : v110 Liam ep9 (post 7083244a, publication Ayle&Co 0db3512f-174f-4ca5-ae91-c00035e20a42 ; [fr] OK 29/12) - apres sa sortie TheOne (31/12 05:55)
+- n°75 : Ayle t'encourage ep2 (post ae171a21, publication Ayle&Co c4cf2013-fbb2-4d83-acea-074be34e063e ; [fr] OK 30/12) - apres sa sortie TheOne (31/12 20:00)
 
 ## MUSIQUES PRO : brouillons PRETS, EN DIFFERE (Leans, 29/12 11:30)
 La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT quand les files A et B n'ont plus rien d'urgent ce jour-la et qu'il reste un envoi libre sur les 3. Aucun envoi reserve. Les dates TheOne ci-dessous sont les dates au plus tot : au moment de l'envoi, mettre un publishAt futur et libre avec vidiq_social_post_draft_update (publishAt + privacyStatus public), puis vidiq_social_post_publish(postId, NOUVELLE revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part. Si toujours rien d'envoye au bout de 7 jours, le signaler a Leans.
 | Chanson | postId | TheOne (au plus tot) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
 |---|---|---|---|
-| Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | mer 30/12 21:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |
+| Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | ENVOYE 30/12 pour le 31/12 09:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |
 | La vie, c'est quoi ça ? (Pro) | 73c5ab5d-3145-4b0c-8ec4-b0977db1e842 | jeu 31/12 21:00 : d5a01a46-fc7d-43eb-868e-1a7e1b406cdf | 96a89c29-50a6-420e-b063-591fba52fd09 |
 | Par toi je suis fort (Pro, 4 min 28, pas un Short) | 9fea11af-a7aa-42ca-8843-cdc049bcea75 | sam 02/01 21:00 : 72de8bbe-8813-4a08-9ca9-a822c90a87cb | 80756c2f-baaa-4630-8b05-a0c74a106b32 |
 | Je ne le savais pas (VALIDÉ par Leans, 3 min 35, pas un Short) | 5e88aed2-9c22-488f-b41f-0676a0150e2d | dim 03/01 21:00 : 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |

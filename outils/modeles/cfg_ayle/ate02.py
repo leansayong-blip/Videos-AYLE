@@ -19,3 +19,4 @@ FINS=[("AYLE\n*T'ENCOURAGE",9.3,None,dict(size=104,y=1150,font=X))]
 BPM=70; STEP=0.5; PAT=[0,1,2,1,0,2,1,2]; PLUCK_FROM=4.4; PAD=1.6
 PROG=[[62,66,69],[59,62,66],[55,59,62],[57,61,64]]; BASS=[38,35,31,33]
 TRAP=0; TRAP_FROM=0
+# Motif de signature (ajoute apres generic_build) : notes 74,78,81 a 9.35/9.65/9.95 s, pluck exp(-2.2t), volume 0.35 dans mix.wav -> mix2.wav, puis remux final2.mp4
