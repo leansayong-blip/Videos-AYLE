@@ -699,6 +699,7 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Avant de publier : regarder l'affiche reduite a 200 px de large ; le titre doit rester lisible.
 
 ## CHOIX DES CHANSONS PAR LEANS (29/12 14:10 ; PRIME sur « VALIDATION DES MELODIES DIVINES » et sur les langues « automatiques »)
+- QUI VALIDE (Leans, 30/12 17:43 ; PRIME sur les lignes ci-dessous) : LEANS valide l'AUDIO des Mélodies Divines ET du PORTUGAIS (version A ou B), rien n'est telecharge ni publie avant son choix ; rappels toutes les 2 h pour celles-la seulement. Mandarin, japonais et Learn Japanese : Claude choisit la meilleure version (audio-listen), telecharge, monte et programme ; donner quand meme les 2 liens a Leans pour information, et changer s'il en prefere une autre.
 - LE DIMANCHE (passage de 19:17) : creer TOUTES les chansons de la semaine suivante (du lundi au dimanche : langues prevues dans ROTATION + 2 Melodies Divines), 1 creation = 2 versions par chanson. N'en creer AUCUNE les autres jours, sauf demande de Leans.
 - Puis lui envoyer UN message avec, pour chaque chanson : titre, serie, date de sortie, lien Suno VERSION A et VERSION B avec leur DUREE (il designe les versions par la duree, ex. « 4:14 »), mon avis en une ligne ; paroles completes et versets pour les Melodies Divines. Il choisit A ou B pour chacune.
 - NE RIEN TELECHARGER, MONTER NI PROGRAMMER avant son choix (evite de gaspiller les telechargements). Ne jamais choisir a sa place.
