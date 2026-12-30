@@ -211,5 +211,5 @@ style anime (rayon qui respire, etincelles des chaines, poussieres dorees, parol
 | sam 09/01 16:00 | Short debut (« Une pierre sous la tete ») | 49593a88-ba01-429f-a85d-4f4573557950 |
 | lun 11/01 18:30 | Short echelle + refrain | 8748721a-1ecf-4e2c-90c2-aa65615fd161 |
 - YouTube : voir « PRIORITAIRE » dans youtube_file.md. 4 shorts = exception voulue par Leans pour CETTE chanson.
-- A CONFIRMER PAR LEANS : a 0:27 la voix semble dire « J'ai marche tout seul » au lieu de « Jacob marchait tout seul » (texte affiche : Jacob). Concerne la complete et le short du debut.
+- Texte affiche a 0:27 : « Jacob marchait tout seul » GARDE (Leans, 30/12 17:31 : « C'est parfait »). Ne plus le redemander.
 - Telechargements Suno : 13 restants.
