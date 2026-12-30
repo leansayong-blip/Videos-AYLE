@@ -199,3 +199,17 @@ style anime (rayon qui respire, etincelles des chaines, poussieres dorees, parol
 - YouTube Par toi : brouillons encore en version 4:28 (affiche aux chaines). QUESTION POSEE A LEANS : les passer en 4:14 (medias vidIQ prets : complete 2cbc6e6a-a38b-4b1d-83e5-34c934723506, relever ce312037-27d4-49b9-9b3c-18aa31bf99aa, victoire 99a0a812-5fb1-432a-a911-c00a90d3e559) ? NE PAS ENVOYER avant sa reponse.
 - Soldes : 14 telechargements Suno sur 20 (renouvellement 28/01/2027).
 - Modele de montage Melodies Divines : je_ne_le_savais_pas/build.py ou par_toi_je_suis_fort/build_414.py.
+
+## « Je ne le savais pas » : VERSION REMIX (Leans, 30/12 17:05) - REMPLACE TOUT CE QUI PRECEDE SUR CETTE CHANSON
+- Son : Suno 29860f4c-8a09-409b-a76b-ea08b13a6f13 (227 s, 9/10, voix jusqu'a 182 s puis instrumental, fin propre). Memes paroles. Fichiers : series/musique/je_ne_le_savais_pas/remix_*.mp4, build_remix.py, mots_remix.txt. NE PLUS UTILISER full.mp4, short*.mp4 (7881db19) ni le brouillon 1e356b5d.
+- Anciens posts Instagram/TikTok annules et remplaces. PROGRAMMES Instagram + TikTok :
+| Sortie (Paris) | Video | post |
+|---|---|---|
+| dim 03/01 21:00 | Complete 3:47 | 5e88aed2-9c22-488f-b41f-0676a0150e2d |
+| mar 05/01 21:00 | Short maison de Dieu | 97081c75-615b-422e-a054-263f74fdb624 |
+| jeu 07/01 13:30 | Short nouvelle annee (« Moi aussi j'ai dormi sur des pierres ») | 23f483ba-7916-4263-b4b0-38e2b50b93a1 |
+| sam 09/01 16:00 | Short debut (« Une pierre sous la tete ») | 49593a88-ba01-429f-a85d-4f4573557950 |
+| lun 11/01 18:30 | Short echelle + refrain | 8748721a-1ecf-4e2c-90c2-aa65615fd161 |
+- YouTube : voir « PRIORITAIRE » dans youtube_file.md. 4 shorts = exception voulue par Leans pour CETTE chanson.
+- A CONFIRMER PAR LEANS : a 0:27 la voix semble dire « J'ai marche tout seul » au lieu de « Jacob marchait tout seul » (texte affiche : Jacob). Concerne la complete et le short du debut.
+- Telechargements Suno : 13 restants.

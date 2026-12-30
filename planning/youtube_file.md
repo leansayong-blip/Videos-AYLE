@@ -2,6 +2,8 @@
 
 > MUSIQUES PRO : version complete seulement, EN DIFFERE, apres tous les autres themes (aucun envoi reserve), TheOne puis bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
 
+> RESERVE : 5 envois « Je ne le savais pas » (Remix) du 02/01 au 10/01, voir la section PRIORITAIRE plus bas.
+
 # YouTube : TheOne prioritaire, Ayle&Co en differe (decision de Leans le 21/11, 23:18)
 Quota vidIQ gratuit : 3 envois YouTube par jour AU TOTAL (toutes chaines), remise a zero 09:00 Paris.
 Regle : chaque jour, les envois servent dans cet ordre :
@@ -149,6 +151,16 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°74 : v110 Liam ep9 (post 7083244a, publication Ayle&Co 0db3512f-174f-4ca5-ae91-c00035e20a42 ; [fr] OK 29/12) - apres sa sortie TheOne (31/12 05:55)
 - n°75 : Ayle t'encourage ep2 (post ae171a21, publication Ayle&Co c4cf2013-fbb2-4d83-acea-074be34e063e ; [fr] OK 30/12) - apres sa sortie TheOne (31/12 20:00)
 
+## PRIORITAIRE : « Je ne le savais pas » (Remix) SUR YOUTUBE (Leans, 30/12 17:07 : « tous sur Youtube Tiktok et Instagram, exceptionnellement »)
+EXCEPTION a la regle « en differe » : ces 5 envois TheOne sont RESERVES sur les 3 du jour, a faire par la tache de production, le jour indique (les videos du jour de TheOne d'abord ; si les 3 sont pris, le lendemain matin). Pour chacun : draft_update (publishAt futur) puis publish avec la NOUVELLE revision et UNIQUEMENT la publication TheOne. Ensuite Ayle&Co en file B.
+| Video | postId | Envoyer le | Public TheOne | TheOne | Ayle&Co (file B) |
+|---|---|---|---|---|---|
+| Complete 3:47 | 5e88aed2-9c22-488f-b41f-0676a0150e2d | 02/01 (au plus tard 03/01 matin) | dim 03/01 21:00 | 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |
+| Short maison de Dieu | 57510b92-735f-4cae-a883-13d79d1da351 | 05/01 | mar 05/01 21:00 | b9df4a76-2d47-4987-8dd7-e0f647b37981 | d665283f-5a9c-4964-91eb-cc2f44001532 |
+| Short nouvelle annee | 23f483ba-7916-4263-b4b0-38e2b50b93a1 | 06/01 | jeu 07/01 13:30 | 75490f63-7bb2-4c69-b435-42481ed55deb | 279cab42-d667-4da2-a632-f2c4627cf28b |
+| Short debut (une pierre sous la tete) | 49593a88-ba01-429f-a85d-4f4573557950 | 08/01 | sam 09/01 16:00 | e0aec55f-6f19-4b6b-9437-4b6bffa4068c | 4809d87e-86e2-48e9-a134-156a724d90d1 |
+| Short echelle | 8748721a-1ecf-4e2c-90c2-aa65615fd161 | 10/01 | lun 11/01 18:30 | 707b3fae-b6fa-49bf-af84-40e842bf1eca | 22b54f81-d1e8-466b-9856-ba1c33ff58d0 |
+
 ## MUSIQUES PRO : brouillons PRETS, EN DIFFERE (Leans, 29/12 11:30)
 La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT quand les files A et B n'ont plus rien d'urgent ce jour-la et qu'il reste un envoi libre sur les 3. Aucun envoi reserve. Les dates TheOne ci-dessous sont les dates au plus tot : au moment de l'envoi, mettre un publishAt futur et libre avec vidiq_social_post_draft_update (publishAt + privacyStatus public), puis vidiq_social_post_publish(postId, NOUVELLE revision, publicationIds=[UNIQUEMENT la publication indiquee]). Instagram et TikTok sont geres a part. Si toujours rien d'envoye au bout de 7 jours, le signaler a Leans.
 | Chanson | postId | TheOne (au plus tot) | Ayle&Co (file B, sans date : ajouter un publishAt avant l'envoi) |
@@ -156,7 +168,6 @@ La musique ne doit PAS gener les autres themes : envoyer une complete SEULEMENT 
 | Um café, por favor | 33286a7b-6f11-4bb4-a0f7-93e8605cfab2 | ENVOYE 30/12 pour le 31/12 09:00 : ba135809-ddc5-4a0e-9b4d-6476e482e30b | 1749a832-6ed8-4da1-a1ed-2c8861cdec73 |
 | La vie, c'est quoi ça ? (Pro) | 73c5ab5d-3145-4b0c-8ec4-b0977db1e842 | jeu 31/12 21:00 : d5a01a46-fc7d-43eb-868e-1a7e1b406cdf | 96a89c29-50a6-420e-b063-591fba52fd09 |
 | Par toi je suis fort (Pro, 4 min 28, pas un Short) | 9fea11af-a7aa-42ca-8843-cdc049bcea75 | sam 02/01 21:00 : 72de8bbe-8813-4a08-9ca9-a822c90a87cb | 80756c2f-baaa-4630-8b05-a0c74a106b32 |
-| Je ne le savais pas (VALIDÉ par Leans, 3 min 35, pas un Short) | 5e88aed2-9c22-488f-b41f-0676a0150e2d | dim 03/01 21:00 : 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |
 Dans la file B : apres le n°67, dans cet ordre (n°68 a n°71), chacune apres sa sortie TheOne.
 
 ### Musique : 1 short par chanson, EN DIFFERE (Leans 29/12 11:40, derniere decision : les shorts sont RETABLIS)
@@ -169,4 +180,3 @@ Memes consignes : seulement s'il reste un envoi libre apres les autres themes, s
 | Par toi (55 s, « je peux me relever », demande de Leans 29/12 14:28) | 6813fcb3-c23c-4e67-830c-eef87e11a1cb | e74f6d6b-adcd-43af-9393-cbba48e6f095 | 81c56529-eea8-4475-868d-4e9fda6f792f |
 **PAR TOI EN PAUSE (29/12 apres-midi)** : ne rien envoyer (9fea11af, 96df32ff, 6813fcb3) tant que Leans n'a pas dit si YouTube passe a la version 4:14 (voir fin de planning/musique.md). La vie : medias remplaces par la version 2:27, brouillons prets (73c5ab5d, 3aae695f).
 PAR TOI A DEUX SHORTS (exception voulue par Leans), au moins 2 jours d'ecart entre eux, celui de 55 s en premier. Medias des 3 brouillons Par toi remplaces le 29/12 14:45 (nouvelle affiche animee, fichiers *_v2.mp4) : ne plus utiliser full_pro.mp4 ni short_pro.mp4.
-| Je ne le savais pas (2:18) | 57510b92-735f-4cae-a883-13d79d1da351 | b9df4a76-2d47-4987-8dd7-e0f647b37981 | d665283f-5a9c-4964-91eb-cc2f44001532 |
