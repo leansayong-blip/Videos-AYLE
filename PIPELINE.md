@@ -590,6 +590,11 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 ## LIAM : FUTUR FILM (Leans, 26/12 02:16)
 - La serie sera readaptee en vrai film a la fin. A chaque episode : ecrire le script complet dans series/liam/scripts/, ajouter la ligne du tableau de series/liam/FILM.md, et verifier les elements « a payer » avant d'ecrire. Ne jamais laisser un mystere sans reponse prevue.
 
+## KLING : BUDGET JUSQU'AU 20/01 (accord de Leans, 31/12 20:57) - PRIME SUR LES CALCULS PRECEDENTS
+- Solde 412 le 31/12. Liam ep. 10 a 14 : 5 x 64 (clip 50 + 7 images) = 320. Ayle t'encourage : ep. 3 (jeudi 07/01) en 5 IMAGES KLING SANS CLIP = 10 ; ep. 4 (jeudi 14/01) avec clip = 50. Covers des 10 chansons = 20. Total 400, marge 12 : aucun second essai de clip.
+- Ayle t'encourage ep. 3 : images d'Ayle animees au montage (zoom lent, parallaxe, 2 a 3 s par plan), photos Unsplash entre elles, jamais une image fixe d'Ayle.
+- Liam ep. 15 (jeudi 21/01) : generer les images et le clip le MERCREDI 20/01, apres le renouvellement (verifier le solde avant), pas le mardi 19.
+
 ## LIAM : NOUVEAUX PERSONNAGES, PREVENIR ET RAPPELER LEANS (31/12 20:56)
 - Chaque run de production : lire series/liam/PERSONNAGES_A_CREER.md et suivre sa regle (prevenir Leans avec un prompt pret, rappel quotidien tant que c'est EN ATTENTE, plan de secours Kling a l'heure de produire).
 
