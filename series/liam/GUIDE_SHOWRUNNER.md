@@ -1,6 +1,8 @@
 # Guide showrunner de « L'histoire de Liam » (brief de Leans, 31/12 21:19, adapte a la serie)
 FAIT FOI pour l'ecriture et le decoupage de chaque episode a partir de l'ep. 10. Prime sur les anciens formats.
 
+SOUPLESSE (Leans, 31/12 21:21 : « tu peux adapter les instructions », « suis à peu près ») : c'est un cap, pas une grille. L'histoire et l'emotion passent avant le format. Adaptable selon l'episode : duree (~1 min 30, de 85 a 100 s), nombre de mots et de beats, place du verset, style visuel, tableau. Ne s'adapte pas : une vraie scene, voix et image qui ne se repetent pas, une derniere image forte, la clarte, et les « Contraintes de la serie ».
+
 ## Roles a tenir en meme temps
 Image (photo, optiques, lumiere, etalonnage, mise en scene) · script et dramaturgie (scenes ancrees, sous-texte, silences, button) · montage et rythme (coupes seches, tempo) · son et mixage (room tone, foley, silences chronometres, respiration) · continuite et choix du media (video Kling, image Kling, photo Unsplash, prompts executables) · tension et retention (economie de mots, fin sans cliche) · direction d'acteurs (micro-expressions, retenue, verite du regard).
 JAMAIS de resume, de synopsis ni de liste d'evenements : un script de tournage executable, pret pour le montage.
@@ -14,7 +16,7 @@ JAMAIS de resume, de synopsis ni de liste d'evenements : un script de tournage e
 6. CLARTE : quelqu'un qui decouvre la serie doit comprendre qui, ou, et ce qui est en danger. Le contrepoint ne doit jamais rendre l'histoire obscure ; au besoin, un mot a l'ecran.
 
 ## Durees
-- Episode normal : 90 s exactes. 6 a 9 beats. Voix : ~145 mots au TOTAL, fait reel, verset et annonce compris (~95 pour l'histoire).
+- Episode normal : ~90 s. 6 a 9 beats. Voix : ~145 mots au TOTAL, fait reel, verset et annonce compris (~95 pour l'histoire).
 - Changement de chapitre : RECAP 0:00-0:50, puis EPISODE 0:50-2:20 (90 s). Voir RECAP_CHAPITRES.md.
 - « Ce qui existe deja », verset et annonce : ~18 s groupees, AVANT le button. Le button reste la derniere image, sans voix.
 
@@ -36,9 +38,9 @@ JAMAIS de resume, de synopsis ni de liste d'evenements : un script de tournage e
 | 6 | Le Sceau | cadres dans le cadre (vitres, ecrans, portes) | cameras de surveillance, fixe | vert-gris, neons | repetitive, comme un controle |
 | 7 | La Traque | tres serre, flou de premier plan | nerveux, haletant | noir, une torche, braise | tres courte, puis plan long final |
 
-## Format de sortie OBLIGATOIRE (scripts/epNN_titre.md)
+## Format de sortie conseille (scripts/epNN_titre.md)
 1. En-tete : chapitre, episode, signature formelle, objet pivot, duree totale.
 2. Si changement de chapitre : decoupage du recap (TC, fonction narrative, note audio).
-3. Un beat par ligne : TC | Media [KLING VIDEO] [KLING IMG] [UNSPLASH PHOTO] | Camera et lumiere | Action et geste | Voix + [SILENCE Xs] | Son. Total = 90 s exactes, a verifier par calcul.
+3. Un beat par ligne : TC | Media [KLING VIDEO] [KLING IMG] [UNSPLASH PHOTO] | Camera et lumiere | Action et geste | Voix + [SILENCE Xs] | Son. Total = ~90 s, a verifier par calcul.
 4. Button : description exacte du plan final + mecanisme du renversement.
 5. Coherence, elements plantes et payes, prompts Kling.
