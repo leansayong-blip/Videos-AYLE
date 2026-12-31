@@ -756,8 +756,9 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Credits au 31/12 15:20 : ElevenLabs ~14 379 (seuil 14 jours x 890 = 12 460 : ca tient) ; Kling 412 (non utilise).
 - File B Ayle&Co : 44 videos (n°34 a 77).
 
-## LIAM : RECAP DE 30 S A LA FIN DE CHAQUE CHAPITRE (Leans, 31/12 21:04)
-- Dernier episode de chaque chapitre (11, 22, 33, 44, 55, 66, 77) : ajouter ~30 s de recapitulatif facon bande-annonce, « Au chapitre X, ... », puis « On passe à l'épisode Y, le premier du chapitre Z ». Video de ~2 min ; l'episode lui-meme reste a 1 min 30.
-- Regles, calendrier et texte du chapitre 1 : series/liam/RECAP_CHAPITRES.md. A LIRE avant de produire un de ces episodes. Premier : ep. 11 (jeudi 07/01).
-- Aucun credit Kling (plans deja faits). Prevoir ~450 credits ElevenLabs de plus ce jour-la.
+## LIAM : RECAP DE 50 S AU CHANGEMENT DE CHAPITRE (Leans, 31/12 21:09, remplace la version de 21:04)
+- PREMIER episode de chaque nouveau chapitre (12, 23, 34, 45, 56, 67) : 50 s de recapitulatif facon bande-annonce, puis l'episode complet de 1 min 30. Une seule video, ~2 min 20.
+- Regles, calendrier et texte : series/liam/RECAP_CHAPITRES.md. A LIRE avant de produire un de ces episodes. Premier : ep. 12 (lundi 11/01, produit samedi 09/01).
+- L'ep. 11 reste a 1 min 30, avec « Fin du chapitre un. » avant l'annonce.
+- Aucun credit Kling pour le recap. Prevoir ~750 credits ElevenLabs de plus ce jour-la.
 - Des l'ep. 10 : garder les originaux Kling (clip + images) dans series/liam/originaux/epNN/ (liens Kling valables 24 h).

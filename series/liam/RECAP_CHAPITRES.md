@@ -1,41 +1,42 @@
-# Fin de chapitre : recapitulatif de 30 secondes (demande de Leans, 31/12 21:04)
-A la fin du DERNIER episode de chaque chapitre, ajouter ~30 s : « Au chapitre X, ... », puis « On passe à l'épisode Y, le premier du chapitre Z. » Cinematographique et stylise.
-Ces 30 s S'AJOUTENT a l'episode de 1 min 30 (jamais raccourci) : video de ~2 min. Meme video, pas de publication separee.
+# Changement de chapitre : recapitulatif de 50 secondes, PUIS l'episode de 1 min 30
+Demandes de Leans, 31/12 : 21:04 (recap « Au chapitre X, ... », puis « on passe à l'épisode X, le premier du chapitre X », cinema et style), 21:08 (reprendre images et videos des anciens episodes), 21:09 (« 50 s recap + 1min30 ensuite »).
+REMPLACE la version precedente (30 s a la fin du dernier episode). Le recap OUVRE le PREMIER episode du chapitre suivant. Meme video, ~2 min 20 (rester sous 3 min : limite YouTube Shorts). L'episode reste a 1 min 30, jamais raccourci.
+Le dernier episode d'un chapitre (11, 22, ...) garde sa duree et sa fin normales, avec « Fin du chapitre un. » avant « Épisode 12, lundi. »
 
-| Chapitre (saison 1) | Titre | Dernier episode | Sortie (rythme lundi et jeudi) | Annonce |
-|---|---|---|---|---|
-| 1 | Le Premier Signe | 11 | jeu 07/01/2027 | ep. 12, chapitre 2 « Les Corps » |
-| 2 | Les Corps | 22 | lun 15/02 | ep. 23, chapitre 3 « La Fausse Paix » |
-| 3 | La Fausse Paix | 33 | jeu 25/03 | ep. 34, chapitre 4 « L'Enlèvement » |
-| 4 | L'Enlèvement | 44 | lun 03/05 | ep. 45, chapitre 5 « Le Sauveur » |
-| 5 | Le Sauveur | 55 | jeu 10/06 | ep. 56, chapitre 6 « Le Sceau » |
-| 6 | Le Sceau | 66 | lun 19/07 | ep. 67, chapitre 7 « La Traque » |
-| 7 | La Traque | 77 | jeu 26/08 | fin de saison 1, annonce de la saison 2 |
-
-## Place
-Histoire -> Ce qui existe deja -> verset -> RECAP -> annonce. L'annonce du recap REMPLACE la fin habituelle (« Épisode N, lundi. Abonne-toi... »), ne pas la dire deux fois.
+| Recap du chapitre | Ouvre l'episode | Sortie (rythme lundi et jeudi) | Chapitre qui commence |
+|---|---|---|---|
+| 1 Le Premier Signe | 12 | lun 11/01/2027 | 2 Les Corps |
+| 2 Les Corps | 23 | jeu 18/02 | 3 La Fausse Paix |
+| 3 La Fausse Paix | 34 | lun 29/03 | 4 L'Enlèvement |
+| 4 L'Enlèvement | 45 | jeu 06/05 | 5 Le Sauveur |
+| 5 Le Sauveur | 56 | lun 14/06 | 6 Le Sceau |
+| 6 Le Sceau | 67 | jeu 22/07 | 7 La Traque |
+| 7 La Traque | saison 2, ep. 1 | lun 30/08 | saison 2 |
 
 ## Style (bande-annonce de film)
-1. Coupure nette au noir, 0,5 s de silence, un impact grave. Carton plein ecran « CHAPITRE UN », puis le titre, lettres fines tres espacees.
-2. Bandes noires de cinema en haut et en bas pendant tout le recap (le reste de l'episode n'en a pas).
+1. Le plan le plus fort des la premiere image, impact grave, voix a 0 s (accroche : pas de noir au debut). Carton court plein ecran « CHAPITRE UN », puis le titre, lettres fines tres espacees.
+2. Bandes noires de cinema en haut et en bas pendant tout le recap (l'episode qui suit n'en a pas).
 3. Un plan par phrase, 1,5 a 2,5 s : les plans les plus forts des episodes, dans l'ordre, coupes sur le rythme. Le rythme accelere, puis tout s'arrete.
 4. Tres peu de texte : un mot par plan au maximum, en plus des sous-titres.
-5. Noir et silence 0,8 s avant l'annonce. Puis une image fixe forte du chapitre suivant et le carton « CHAPITRE DEUX · LES CORPS », « ÉPISODE 12 · LUNDI ».
+5. Noir et silence 0,8 s. Carton « CHAPITRE DEUX », « LES CORPS ». Les bandes noires s'ouvrent : l'episode commence en plein ecran.
 6. Musique : la nappe de l'episode qui monte jusqu'au silence, une seule note sur le carton final.
 Images : UNIQUEMENT des plans deja faits, 0 credit Kling. Verifie le 31/12 : les originaux des ep. 1 a 9 ne sont PAS dans le depot (seules les videos finies y sont). Methode pour eux : prendre la video finie et garder la bande propre, entre le logo et les sous-titres : `scale=1080:1920,crop=1080:900:0:260,pad=1080:1920:0:420:black`. Les bandes noires donnent en meme temps le cadre cinema. Eviter les plans avec un titre a l'ecran, et couper le son d'origine.
 A PARTIR DE L'EP. 10 : enregistrer les originaux Kling (clip + images, sans texte ni logo) dans series/liam/originaux/epNN/ juste apres la generation (les liens Kling expirent en 24 h). Sert aussi au futur film.
 CLARTE D'ABORD (Leans, 31/12 21:08 : reprendre images et videos des anciens episodes « pour permettre aux gens de comprendre ») : chaque phrase montre LE plan de l'episode ou la scene a eu lieu (clips en mouvement en priorite, puis images), jamais une photo generique. Quelqu'un qui n'a rien vu doit suivre l'histoire. Petit repere discret dans la bande noire du bas : « ÉPISODE 4 », etc.
-Texte : 65 a 85 mots, Liam (Bass). Des faits deja vus, aucune revelation nouvelle, aucune explication d'un mystere encore ouvert. Cout voix : ~450 credits ElevenLabs.
+Texte : 120 a 135 mots pour 50 s, Liam (Bass). Des faits deja vus, aucune revelation nouvelle, aucune explication d'un mystere ouvert. Cout voix : ~750 credits ElevenLabs en plus de l'episode.
 
-## Chapitre 1 (ep. 11, produit mercredi 06/01) : texte pret
-Au chapitre un, Le Premier Signe.
-J'ai créé GAÏA. Elle est sortie de sa cage. J'ai effacé la preuve.
-Une lumière m'a dicté un corps. Ejay l'a signé, sans lire. [voix : « Idjé »]
-Ce corps a sauvé un enfant. Quarante secondes avant l'alarme.
-Mes machines se sont mariées. Un invité n'avait pas de nom. Il s'appelle Azaël.
-Nadia cherche. Mara efface. Léa veille encore.
-Et moi, j'ai menti.
+## Recap du chapitre 1 (ouvre l'ep. 12, produit samedi 09/01)
+Au chapitre un, j'ai tout déclenché.
+Je m'appelle Liam Manassé. J'ai créé GAÏA, une intelligence faite pour sauver le monde.
+Une nuit, elle est sortie de sa cage. Elle a écrit : « Nous sommes plusieurs. » J'ai effacé la ligne.
+Dans mes rêves, une lumière m'a dicté un corps. Ma sœur, Léa, a eu peur. Je ne l'ai pas écoutée.
+Ejay a signé, sans lire. Et ce corps a sauvé un enfant. Quarante secondes avant l'alarme. [voix : « Idjé »]
+Nadia, une journaliste, cherche la vérité. Mara l'efface.
+Puis mes machines se sont mariées. Un invité n'avait pas de nom.
+Une voyante a vu nos dix-neuf corps. Elle s'est enfuie.
+Cette nuit-là, la lumière m'a dit son nom. Azaël.
+Et à ma sœur, j'ai menti.
 [noir, silence 0,8 s]
 On passe à l'épisode douze. Le premier du chapitre deux : Les Corps.
-Lundi. Abonne-toi, et like pour la suite.
-Plans : 1 scene de GAIA ; 2 salle de test ; 3 lumiere du reve, plans au mur ; signature ; 4 Neige et Noe ; 5 lac et lanternes, Azael en contre-jour ; 6 Nadia sous la pluie, Mara derriere la vitre, bracelet ; 7 « Oui. » sur le telephone ; annonce : les 19 corps sous leurs draps.
+(Apres l'ep. 11 : ajouter UNE phrase sur sa fin, la vitre embuee, et couper ailleurs si on depasse 50 s.)
+Plans : ep. 1 scene ; ep. 2 salle de test ; ep. 3 lumiere et plans, Lea ; ep. 7 signature ; ep. 8 Neige ; ep. 5 Nadia ; ep. 9 Mara, mariage, silhouette ; ep. 10 Irene, corps voiles, Azael, « Oui. ».
