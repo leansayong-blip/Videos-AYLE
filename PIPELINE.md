@@ -675,6 +675,12 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - Creneaux des shorts (10 par semaine) : mardi et jeudi 21:00 ; lundi, mardi, mercredi, vendredi, samedi 18:30 ; jeudi et samedi 13:30 ; dimanche 14:00.
 - YOUTUBE (derniere decision, 29/12 11:40) : complete + 1 SHORT (le meilleur) par chanson, EN DIFFERE. Les autres themes (Liam, Biblique, Histoire Vraie, We The People, Ayle t'encourage...) passent TOUJOURS d'abord ; la musique prend seulement un envoi reste libre. Plus d'envoi reserve ni de sortie YouTube le jour meme.
 
+## YOUTUBE AYLE&CO : CHAINE SECONDAIRE, A ALIMENTER CHAQUE JOUR (Leans, 31/12 12:04) - PRIME SUR LES REGLES YOUTUBE PRECEDENTES ET SUR LES PROMPTS
+- TheOne = chaine PRINCIPALE. Ayle&Co = chaine SECONDAIRE, toujours alimentee en differe.
+- Sur les 3 envois du jour : 1 est RESERVE a Ayle&Co (file B, la plus ancienne d'abord, videos perimees sautees). Exception : si 3 videos TheOne datees doivent partir ce jour-la (Liam, France, USA, « Je ne le savais pas »), TheOne prend les 3 et Ayle&Co recoit 2 envois des qu'un jour le permet. Un envoi TheOne sans date peut attendre le lendemain.
+- DESCRIPTION, UNIQUEMENT SUR AYLE&CO (jamais sur TheOne, Instagram ni TikTok) : ajouter le bloc du fichier outils/bloc_ayleco.txt juste AVANT les hashtags, a chaque envoi. Commande : python3 outils/desc_ayleco.py < description.txt. Verifier que le texte propre a la destination Ayle&Co est rempli (champ text de cette destination), sans toucher au texte partage ni a celui de TheOne.
+- Remplacer dans ces descriptions « Le chant complet est sur la chaine » par « Le chant complet est sur ma chaine principale » quand il n'est pas encore sorti sur Ayle&Co.
+
 ## TITRES, DESCRIPTIONS ET TAGS : METHODE POUR TOUTES LES VIDEOS (Leans, 29/12 : « ameliore tes descriptions, tags qui augmentent les vues ») ; PRIME sur les regles de description precedentes
 - Principe : une video est trouvee par la RECHERCHE (mots-cles) et poussee par les REACTIONS (commentaire, enregistrement, partage). Les hashtags classent la video, ils ne remplacent pas les mots-cles.
 - 1re LIGNE (50 premiers caracteres) : le mot-cle que les gens tapent + la promesse. Ex. « Apprendre le portugais en chantant : ... », « Chant de louange pour... », « Histoire vraie : ... ». Jamais commencer par le nom de la serie.

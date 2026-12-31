@@ -1,3 +1,5 @@
+> **AYLE&CO (Leans, 31/12)** : 1 envoi par jour reserve a Ayle&Co (file B), et description passee dans outils/desc_ayleco.py (liens chaine principale, TikTok, Instagram), UNIQUEMENT sur Ayle&Co. Voir PIPELINE.md « YOUTUBE AYLE&CO : CHAINE SECONDAIRE ».
+
 > **AVANT CHAQUE ENVOI (Leans, 26/12)** : les brouillons deja crees peuvent contenir une phrase sur l'IA. Lire le brouillon (vidiq_social_post_draft_get), passer son texte dans `python3 outils/check_mentions.py`, retirer la phrase avec vidiq_social_post_draft_update si besoin, puis publier avec la NOUVELLE revision.
 
 > MUSIQUES PRO : version complete seulement, EN DIFFERE, apres tous les autres themes (aucun envoi reserve), TheOne puis bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
