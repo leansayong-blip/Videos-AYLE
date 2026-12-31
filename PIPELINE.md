@@ -762,3 +762,15 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - L'ep. 11 reste a 1 min 30, avec « Fin du chapitre un. » avant l'annonce.
 - Aucun credit Kling pour le recap. Prevoir ~750 credits ElevenLabs de plus ce jour-la.
 - Des l'ep. 10 : garder les originaux Kling (clip + images) dans series/liam/originaux/epNN/ (liens Kling valables 24 h).
+
+## LIAM : TOUJOURS ECRIRE COMME UN SCENARISTE DE FILM (Leans, 31/12 21:11 et 21:12, rappel de toutes ses consignes)
+S'applique a CHAQUE episode et a chaque recap. Avant d'enregistrer la voix, relire le script a voix haute et verifier :
+1. Une scene : un lieu, une heure, un geste. Pas un resume.
+2. Quelqu'un veut quelque chose, quelqu'un ou quelque chose l'en empeche.
+3. On montre, on n'explique pas. Si l'image le dit, la voix se tait.
+4. Pas de liste, pas de suite de phrases baties pareil (« X fait ceci. Y fait cela. »). Varier : une phrase longue, un mot seul, un silence.
+5. Un detail concret qu'on retient (un manteau oublie, une main fermee).
+6. Des repliques qu'une vraie personne dirait, avec un non-dit.
+7. La derniere image change le sens de ce qu'on vient de voir, et donne envie de la suite.
+8. Coherence avec FILM.md et les episodes deja sortis.
+Si un seul point manque, reecrire avant de produire. Modele : ep. 9.
