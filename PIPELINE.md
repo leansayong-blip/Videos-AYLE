@@ -679,6 +679,7 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - TheOne = chaine PRINCIPALE. Ayle&Co = chaine SECONDAIRE, toujours alimentee en differe.
 - Sur les 3 envois du jour : 1 est RESERVE a Ayle&Co (file B, la plus ancienne d'abord, videos perimees sautees). Exception : si 3 videos TheOne datees doivent partir ce jour-la (Liam, France, USA, « Je ne le savais pas »), TheOne prend les 3 et Ayle&Co recoit 2 envois des qu'un jour le permet. Un envoi TheOne sans date peut attendre le lendemain.
 - DESCRIPTION, UNIQUEMENT SUR AYLE&CO (jamais sur TheOne, Instagram ni TikTok) : ajouter le bloc du fichier outils/bloc_ayleco.txt juste AVANT les hashtags, a chaque envoi. Commande : python3 outils/desc_ayleco.py < description.txt. Verifier que le texte propre a la destination Ayle&Co est rempli (champ text de cette destination), sans toucher au texte partage ni a celui de TheOne.
+- Instagram confirme par Leans (31/12 12:08) : @laterreduprince partout ; EPISODES DE LIAM : ajouter AUSSI @ayraconte (le script le fait).
 - Remplacer dans ces descriptions « Le chant complet est sur la chaine » par « Le chant complet est sur ma chaine principale » quand il n'est pas encore sorti sur Ayle&Co.
 
 ## TITRES, DESCRIPTIONS ET TAGS : METHODE POUR TOUTES LES VIDEOS (Leans, 29/12 : « ameliore tes descriptions, tags qui augmentent les vues ») ; PRIME sur les regles de description precedentes
