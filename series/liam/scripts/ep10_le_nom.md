@@ -62,4 +62,4 @@ Fin : Épisode 11, jeudi. Abonne-toi, et like pour la suite.
 Lumiere : bleu froid (Helion), ambre fumee (sauge), blanc trop pur (reve). Son : grave tenu dans l'atelier, souffle, silence, puis une seule note sur le nom.
 
 ## Kling
-Clip 5 s (50) + 7 images 2k 9:16 (14) = 64 credits. Generer l'image 1 (Irene) D'ABORD et la reutiliser comme reference pour les suivantes et le clip : « woman of sixty, short grey hair, grey wool coat, simple dark dress, no jewelry ». « mouth closed, nobody speaks, no text, no brand logos ». Un essai par image.
+Clip 5 s (50) + 7 images 2k 9:16 (14) = 64 credits. References d'Irene envoyees par Leans (31/12) : kling_ref/irene_portrait_pad.jpg + irene_pied_pad.jpg, a fournir pour CHAQUE image et pour le clip. « exactly the same face, body shape, height and proportions as the reference images, grey wool coat, dark dress ». « mouth closed, nobody speaks, no text, no brand logos ». Un essai par image.

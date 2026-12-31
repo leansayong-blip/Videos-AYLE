@@ -145,3 +145,6 @@ Un soir de pluie, Henri voit un chaton emporte dans un caniveau. Il glisse en l'
 - A PAYER au retour de la copie : gros plan du front lisse, Moise qui recule. AUCUNE explication en voix off.
 - A PAYER a la fin : dans la cellule, Liam reconnait la cicatrice avant l'homme.
 Avant de produire l'ep. 11 : utiliser henri_portrait_pad, henri_chat_pad, moise_chat_pad. La copie n'apparait PAS avant l'ep. 12.
+
+## IRENE VASSEUR (planche de Leans, 31/12 21:01 : planche_irene.jpg)
+Voyante, 60 ans, personnage invente, 1,64 m, cheveux gris courts, yeux gris-vert, manteau de laine gris, robe sombre, chaussures plates. References kling_ref/irene_*_pad.jpg. Ep. 10. Le manteau reste chez Helion : si elle revient, elle ne l'a plus.

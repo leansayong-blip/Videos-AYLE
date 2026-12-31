@@ -4,5 +4,5 @@ Verifier cette liste chaque samedi et chaque mardi, en regardant les 3 episodes 
 
 | Personnage | Episode | Production | Statut |
 |---|---|---|---|
-| Irene Vasseur, voyante, 60 ans | 10 (04/01) | samedi 02/01 14:47 | EN ATTENTE (demande le 31/12) ; sinon Kling |
+| Irene Vasseur, voyante, 60 ans | 10 (04/01) | samedi 02/01 14:47 | RECU le 31/12 21:01 : kling_ref/irene_portrait_pad.jpg et irene_pied_pad.jpg (arreter les rappels) |
 | Archange Michel, coiffure a fixer | saison 2 | loin | plus tard, pas de rappel |
