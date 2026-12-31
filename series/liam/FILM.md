@@ -148,3 +148,13 @@ Avant de produire l'ep. 11 : utiliser henri_portrait_pad, henri_chat_pad, moise_
 
 ## IRENE VASSEUR (planche de Leans, 31/12 21:01 : planche_irene.jpg)
 Voyante, 60 ans, personnage invente, 1,64 m, cheveux gris courts, yeux gris-vert, manteau de laine gris, robe sombre, chaussures plates. References kling_ref/irene_*_pad.jpg. Ep. 10. Le manteau reste chez Helion : si elle revient, elle ne l'a plus.
+
+### Irene : elle revient (demande de Leans, 31/12 21:02 : « la faire intervenir encore », si c'est utile a l'histoire)
+Idee directrice : Liam a souri d'elle ; c'est elle qui comprend avant lui. Elle passe de « je lis dans les etoiles » a la foi. Un seul retour par chapitre au plus, toujours utile a la scene. Etapes PROPOSEES par Claude (modifiables par Leans) :
+1. Ep. 10 : elle fuit, le manteau reste chez Helion.
+2. Chapitre 2 (ep. 16 a 18) : sans manteau, elle attend Nadia sous la pluie et lui donne deux choses : un nom, Azael, et une heure, 3 h 33. Nadia, qui ne croit que les preuves, note quand meme.
+3. Chapitre 3 (ep. 26 a 30) : Hana efface son passage chez Helion, on la fait passer pour folle. Elle a brule ses cartes. Lea la trouve aux urgences et reste assise pres d'elle. Irene : « Toute ma vie, j'ai posé des questions au ciel. Je n'avais jamais demandé qui répondait. »
+4. Chapitre 4 (l'enlevement, ep. 42 a 44) : elle disparait avec les croyants. Liam reste. Celle dont il souriait etait prete, pas lui.
+5. Chapitre 6 : Liam retrouve le manteau gris chez Helion. Dans la poche, sa feuille : au dos de « 3 h 33 », un seul mot ecrit pour lui : « Fuyez. »
+Regles : ne jamais montrer la voyance comme un don ni se moquer d'elle ; elle n'est pas une source de revelations faciles (le nom et l'heure, rien de plus). Un seul conseiller occulte la remplace chez Helion : Joseph Kanda / Baraqiel (chapitre 3).
+A SEMER des l'ep. 10 : montrer clairement le manteau oublie, et sa main qui glisse la feuille dans la poche (1 plan). ATTENTION : Victor ramasse UNE feuille (3 h 33) ; celle de la poche est une copie, la voir ecrire deux fois ou plier un second papier.

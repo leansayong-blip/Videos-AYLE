@@ -46,6 +46,7 @@ Fin : Épisode 11, jeudi. Abonne-toi, et like pour la suite.
 
 ## Elements plantes
 - Le manteau gris reste chez Helion. Irene peut appeler Nadia au chapitre 2 et lui donner le nom (PROPOSITION).
+- Plan muet de 1 s : Irene plie un second papier et le glisse dans la poche du manteau qu'elle laisse (paye au chapitre 6, voir FILM.md). Aucune voix off dessus.
 - L'heure de sortie des robots = 3 h 33 (chapitre 2, a payer).
 - Joseph Kanda / Baraqiel (l'astrologie) : le fait reel prepare son arrivee (chapitre 3, PROPOSITION).
 
