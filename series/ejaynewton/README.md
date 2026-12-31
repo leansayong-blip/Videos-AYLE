@@ -1,0 +1,8 @@
+# Videos d'Ejay Newton (demande de Leans, 31/12/2026 21:55 a 22:21) - STYLE A GARDER A CHAQUE FOIS
+Source : video fournie par Leans (il est donc le seul a donner les videos ; ne pas en prendre d'autres).
+- Comptes : YouTube TheOne d'abord, puis Ayle&Co en differe ; TikTok ; Instagram @laterreduprince UNIQUEMENT (jamais @ayraconte). Anglais et francais en priorite, les autres langues etalees.
+- Image : haut = la video recadree au-dessus des anciens textes (base.sh), fond bleu nuit, logo, paroles 84-88 px avec mots-cles jaunes (mk.py <langue>), affiche dans les 12 premieres images. Credits @ejaynewton @greatgrace @433church sur l'affiche, dans la video et la description.
+- Son : anglais = voix d'origine. Autres langues = doublage (dub.py : modeles gratuits sherpa-onnx, release « tts-models » GitHub : supertonic-3 voix 7 pour fr/es/pt/ja, kokoro-multi-lang-v1_0 voix 49 pour zh), voix d'origine gardee tres bas dessous. PAS ElevenLabs. Mention « Voix doublée en ... » a l'ecran. Verifier avec chk.py.
+- JAMAIS : cloner sa voix, ni modifier ses levres/son visage (vraie personne).
+- Reglages : contenu synthetique/modifie = OUI pour les versions doublees (YouTube containsSyntheticMedia, TikTok isAiGenerated). Rien dans les textes.
+- AUTORISATION : demandee a Leans le 31/12 (accord d'Ejay Newton / 433 Church pour reposter). NE RIEN PUBLIER avant sa reponse et son « oui » sur les rendus.
