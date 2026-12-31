@@ -44,3 +44,6 @@ JAMAIS de resume, de synopsis ni de liste d'evenements : un script de tournage e
 3. Un beat par ligne : TC | Media [KLING VIDEO] [KLING IMG] [UNSPLASH PHOTO] | Camera et lumiere | Action et geste | Voix + [SILENCE Xs] | Son. Total = ~90 s, a verifier par calcul.
 4. Button : description exacte du plan final + mecanisme du renversement.
 5. Coherence, elements plantes et payes, prompts Kling.
+
+## Relecture obligatoire avant la voix (Leans, 31/12 21:23 : « sois expert »)
+Relire le script une fois en cherchant a le CASSER, puis corriger : quelle phrase repete l'image ? (la couper) · quelle phrase est au mauvais endroit ? (la poser sur l'objet qui la rend plus forte) · quelle phrase explique au lieu d'avouer ? · la derniere image peut-elle se raccorder a la premiere (boucle) ? · un inconnu comprend-il ? Noter les corrections en bas du script.
