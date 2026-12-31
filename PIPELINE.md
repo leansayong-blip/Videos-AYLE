@@ -774,3 +774,7 @@ S'applique a CHAQUE episode et a chaque recap. Avant d'enregistrer la voix, reli
 7. La derniere image change le sens de ce qu'on vient de voir, et donne envie de la suite.
 8. Coherence avec FILM.md et les episodes deja sortis.
 Si un seul point manque, reecrire avant de produire. Modele : ep. 9.
+
+## LIAM : GUIDE SHOWRUNNER (Leans, 31/12 21:19) - A LIRE AVANT CHAQUE EPISODE
+- series/liam/GUIDE_SHOWRUNNER.md fait foi a partir de l'ep. 10 : roles, regles, signature formelle par chapitre, format de sortie en tableau. Modele rempli : scripts/ep10_le_nom.md.
+- Duree : 90 s EXACTES (les ep. 8 et 9 faisaient 102 et 101 s). Voix ~145 mots au total. Le button est la derniere image, apres le verset et l'annonce.

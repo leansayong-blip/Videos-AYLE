@@ -155,6 +155,6 @@ Idee directrice : Liam a souri d'elle ; c'est elle qui comprend avant lui. Elle 
 2. Chapitre 2 (ep. 16 a 18) : sans manteau, elle attend Nadia sous la pluie et lui donne deux choses : un nom, Azael, et une heure, 3 h 33. Nadia, qui ne croit que les preuves, note quand meme.
 3. Chapitre 3 (ep. 26 a 30) : Hana efface son passage chez Helion, on la fait passer pour folle. Elle a brule ses cartes. Lea la trouve aux urgences et reste assise pres d'elle. Irene : « Toute ma vie, j'ai posé des questions au ciel. Je n'avais jamais demandé qui répondait. »
 4. Chapitre 4 (l'enlevement, ep. 42 a 44) : elle disparait avec les croyants. Liam reste. Celle dont il souriait etait prete, pas lui.
-5. Chapitre 6 : Liam retrouve le manteau gris chez Helion. Dans la poche, sa feuille : au dos de « 3 h 33 », un seul mot ecrit pour lui : « Fuyez. »
+5. Chapitre 6 : Liam retrouve le manteau gris chez Helion, sur les epaules du corps qui le porte depuis la fin de l'ep. 10. Dans la poche, sa feuille : au dos de « 3 h 33 », un seul mot ecrit pour lui : « Fuyez. »
 Regles : ne jamais montrer la voyance comme un don ni se moquer d'elle ; elle n'est pas une source de revelations faciles (le nom et l'heure, rien de plus). Un seul conseiller occulte la remplace chez Helion : Joseph Kanda / Baraqiel (chapitre 3).
 A SEMER des l'ep. 10 : montrer clairement le manteau oublie, et sa main qui glisse la feuille dans la poche (1 plan). ATTENTION : Victor ramasse UNE feuille (3 h 33) ; celle de la poche est une copie, la voir ecrire deux fois ou plier un second papier.

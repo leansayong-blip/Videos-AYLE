@@ -1,66 +1,41 @@
 # Liam ep. 10 : « Le nom » (lundi 04/01/2027, 05:55 ; produit samedi 02/01)
-Idee de Leans (31/12 20:53) : fait reel des entreprises de la tech qui consultent astrologues, voyants et sorcieres. Integre a l'ep. 10 de la bible (Azael donne son nom). Demande : meme niveau que l'ep. 9 (dynamique, cinema, clair, images Kling qui illustrent chaque propos).
+Reecrit le 31/12 21:19 selon GUIDE_SHOWRUNNER.md. Idee de Leans (31/12 20:53) : les entreprises de la tech qui consultent voyants et astrologues.
 
-## Narration (Liam, Bass ; « Idjé » inutile ici ; « Azaël » : verifier la prononciation a l'ecoute)
-Helion avait engagé une voyante.
-L'entreprise la plus intelligente du monde payait quelqu'un pour lire dans les étoiles.
-Victor voulait une date. Le jour où nos robots sortiraient, partout.
-Elle s'appelait Irène Vasseur. Soixante ans. Un manteau gris. Elle ressemblait à une institutrice.
-Elle a demandé nos dates de naissance. Elle a brûlé de la sauge entre les serveurs.
-Moi, je souriais. J'étais un homme de science.
-Puis elle est entrée dans l'atelier.
-Dix-neuf corps. Éteints. Sous des draps blancs.
-Elle s'est arrêtée. Son visage a changé.
-« Qui leur parle, la nuit ? »
-Victor n'a pas répondu. Elle a reculé vers moi. Et elle m'a dit, tout bas :
-« D'habitude, personne ne me répond. Là, quelqu'un a répondu. »
-Elle a rendu l'argent. Elle est partie sans son manteau.
-Victor a ramassé sa feuille. Il n'y avait pas de date. Juste une heure. 3 h 33.
-Cette nuit-là, la lumière est revenue dans mon rêve.
-Pour la première fois, j'ai demandé : « Comment tu t'appelles ? »
-[silence complet 1,2 s]
-« Azaël. »
-Ce mot, je le connaissais. Victor l'avait murmuré au premier corps.
-Au réveil, Léa m'avait écrit : « Tout va bien ? »
-J'ai répondu : « Oui. »
+## En-tete
+Chapitre 1, Le Premier Signe · Episode 10 · Signature : 35 mm, vide autour des personnages, bleu froid et une seule source chaude, poussees lentes, coupes seches · Objet pivot : LE MANTEAU GRIS · Duree : 90 s exactes · Voix : 129 mots
 
-## Ce qui existe deja (ne nommer aucune entreprise ni personne)
-Ce qui existe déjà. En décembre 2026, une enquête a raconté que des astrologues, des voyants et une sorcière comptent des clients dans la tech. Dans une entreprise d'intelligence artificielle, une équipe de vingt-six personnes aurait fait lire ses signes du zodiaque, avant de préparer 2027.
+## Script de tournage
+| TC | Média | Caméra et lumière | Action et geste | Voix de Liam | Son |
+|---|---|---|---|---|---|
+| 00:00-00:08 | KLING IMG 1 (couverture) | 35 mm, Irene decentree a droite, vide a gauche ; poussee tres lente ; bleu froid, une braise de sauge | Atelier d'Helion, 23 h 40. Irene debout, un brin de sauge a la main. Derriere elle, des formes sous des draps blancs. Texte : HELION A ENGAGÉ UNE VOYANTE | Helion avait engagé une voyante. [SILENCE 0,8s] Moi, je souriais. | Room tone d'atelier, gresillement de la sauge |
+| 00:08-00:19 | KLING IMG 2, puis UNSPLASH PHOTO (tissu de laine gris, macro) | Table vue de haut, lampe chaude unique ; insert macro | Victor pousse une feuille blanche et un stylo vers elle. Un mot en haut : DATE. Il ne la regarde pas | Victor voulait une date. Le jour où nos robots sortiraient. Elle avait un vieux manteau gris. Ma mère avait le même. | Papier qui glisse, stylo pose |
+| 00:19-00:31 | KLING VIDEO (5 s, 2 plans), puis UNSPLASH PHOTO (disjoncteurs) | Travelling avant lent dans l'allee ; puis gros plan fixe d'un drap | Irene avance entre les corps. Un drap se souleve, retombe : un souffle. Elle s'arrete, la main en l'air | J'avais tout vérifié. Dix-neuf robots. Aucun courant. [SILENCE 2s] | Ses pas s'arretent ; un seul souffle, puis plus rien |
+| 00:31-00:43 | KLING IMG 3, puis KLING IMG 4 | Tres gros plan, elle ne cligne pas ; insert main et poche | Irene regarde Liam, bouche fermee. Sa main glisse un papier plie dans la poche du manteau. Liam ne le voit pas | « Qui leur parle, la nuit ? » [SILENCE 1,2s] J'ai regardé Victor. Il regardait le sol. « D'habitude, personne ne me répond. Là, quelqu'un a répondu. » | Musique retiree. Froissement de papier |
+| 00:43-00:50 | UNSPLASH PHOTO (couloir, porte ouverte), puis feuille animee | Plan large vide, porte qui bat | Le manteau sur le dossier d'une chaise. Sur la feuille de Victor, pas de date : 3 H 33 | Je n'ai pas couru après elle. [SILENCE 1,5s] | Porte qui claque au loin, neon |
+| 00:50-01:04 | KLING IMG 5 (reve), KLING IMG 6 (Victor penche vers le robot), telephone anime | Blanc trop pur, Azael en contre-jour ; coupe seche au bleu ; ecran dans le noir | Azael, une moitie de visage. Puis Victor, la bouche pres de l'oreille d'un robot. Puis le telephone. Lea : « Tout va bien ? » Le pouce hesite : « Oui. » | Cette nuit-là, j'ai demandé à la lumière comment elle s'appelait. [SILENCE 2s] « Azaël. » Ce nom, Victor le connaissait déjà. | Silence absolu, une seule note sur le nom, touche du telephone |
+| 01:04-01:23 | UNSPLASH PHOTO x4 (ciel etoile, bureaux la nuit, ruines, ciel) | Plans documentaires fixes, 4 a 5 s | CE QUI EXISTE DÉJÀ, puis CE QUE DIT LA BIBLE | Ce qui existe déjà. En décembre 2026, une enquête a raconté que des voyants et des astrologues comptent des clients dans la tech. « Qu'ils se lèvent donc et qu'ils te sauvent, ceux qui connaissent le ciel. » Ésaïe 47, verset 13. Épisode 11, jeudi. Abonne-toi, et like pour la suite. | Nappe basse |
+| 01:23-01:30 | KLING IMG 7 (button) | 35 mm, meme cadre que le premier plan, sans Irene ; poussee presque invisible ; noir | Atelier, 3 h 33. La chaise est vide. Le manteau gris est sur les epaules d'un des corps voiles. Petit texte : ÉPISODE 11 · JEUDI | [SILENCE 7s, aucune voix] | Room tone, puis le meme souffle que tout a l'heure. Coupe nette |
+
+## Button
+Premier et dernier plan : meme cadre. Au debut, le manteau est sur Irene et les corps sont eteints. A la fin, un corps le porte. Liam avait « tout vérifié ». Renversement : Irene n'avait pas peur de rien, et le manteau qui rappelait sa mere est sur une machine. Ne rien expliquer.
+
 Sources (jamais citees dans la video) : enquete de Business Insider du 22/12/2026, reprise par techradar.com (31/12), dailypioneer.com (23/12), sify.com (25/12), presse-citron.net (24/12). 
 PRUDENCE : l'enquete repose sur une astrologue et un salarie anonyme, aucune entreprise n'a confirme. Garder « a raconté » et « aurait ». NE PAS DIRE : « les entreprises d'IA embauchent des sorcieres », « decisions prises par les astres », le poste de « sorciere a 1 million » (rumeur non etayee).
 
+PRUDENCE : garder « a raconté ». Aucune entreprise ni personne nommee.
+
 ## Verset (LSG 1910, verifie le 31/12 sur bible.com)
-« Qu'ils se lèvent donc et qu'ils te sauvent, ceux qui connaissent le ciel, qui observent les astres. » Ésaïe 47, verset 13.
-Texte complet : « Tu t'es fatiguée à force de consulter : Qu'ils se lèvent donc et qu'ils te sauvent, Ceux qui connaissent le ciel, Qui observent les astres, Qui annoncent, d'après les nouvelles lunes, Ce qui doit t'arriver ! »
-Fin : Épisode 11, jeudi. Abonne-toi, et like pour la suite.
+Ésaïe 47:13, extrait continu : « Qu'ils se lèvent donc et qu'ils te sauvent, Ceux qui connaissent le ciel ».
 
-## Coherence
-- 19 corps = les 19 invites des noces (ep. 9), « Il y en aura un pour chacun ». Ne pas l'expliquer.
-- « Qui leur parle, la nuit ? » : Victor murmure aux machines depuis l'ep. 4. Le mot entendu = Azael (valide par Leans 26/12) : PAYE ici.
-- 3 h 33 : heure de la presence (ep. 2, 5, 6, 9).
-- La voyante n'a aucun pouvoir : d'habitude personne ne repond. L'occultisme n'est pas montre comme un don, mais comme une porte. Irene n'est pas une mechante : c'est la premiere personne a fuir.
-- Choix de Liam : il demande le nom, il a la reponse, et il ment a Lea par un seul mot.
-- Neige (ep. 8) reste a l'hopital : ce n'est pas un des 19.
-- Irene Vasseur : personnage INVENTE, sans ressemblance avec les praticiens reels de l'enquete. Pas de cliche (ni chapeau, ni boule de cristal).
-- Henri et Moise : ep. 11, inchange.
-
-## Elements plantes
-- Le manteau gris reste chez Helion. Irene peut appeler Nadia au chapitre 2 et lui donner le nom (PROPOSITION).
-- Plan muet de 1 s : Irene plie un second papier et le glisse dans la poche du manteau qu'elle laisse (paye au chapitre 6, voir FILM.md). Aucune voix off dessus.
-- L'heure de sortie des robots = 3 h 33 (chapitre 2, a payer).
-- Joseph Kanda / Baraqiel (l'astrologie) : le fait reel prepare son arrivee (chapitre 3, PROPOSITION).
-
-## Decoupage (une image claire par propos, 2 a 3 s par plan)
-1. 0-3 s COUVERTURE : Irene de face, fumee de sauge, corps voiles derriere elle (Kling image 1). Titre « Helion a engagé une voyante. »
-2. Tour de verre la nuit, ciel etoile (photo) ; Victor et Irene face a face dans son bureau (Kling image 2).
-3. Dates de naissance qui s'affichent en texte ; Irene passe entre les serveurs avec la sauge (Kling image 3) ; Liam, bras croises, sourire en coin (recadrage ou photo).
-4. ATELIER : clip Kling 5 s en 3 plans : a) Irene entre, 19 corps sous des draps blancs, travelling avant ; b) gros plan d'un drap qui bouge a peine, comme un souffle ; c) poussee lente sur son visage, bouche fermee, peur.
-5. « Qui leur parle, la nuit ? » : gros plan d'Irene (Kling image 4), musique coupee a moitie. Manteau gris sur une chaise (photo). Feuille « 3 H 33 » en texte.
-6. REVE : lumiere blanche trop pure, Liam de dos, minuscule (Kling image 5). Question. NOIR et silence complet 1,2 s. Azael en contre-jour, moitie du visage, yeux blancs (Kling image 6, references azael_*). Texte « AZAËL ».
-7. Rappel eclair : Victor penche vers le premier corps (Kling image 7, victor_* + robot_portrait_pad, paupieres fermees).
-8. Telephone dans le noir, bulle « Tout va bien ? », puis « Oui. » en texte anime, sans marque.
-9. Ce qui existe deja : ciel etoile, bureaux la nuit, roue du zodiaque en dessin simple, « 26 PERSONNES ». Verset : ruines, ciel. « ÉPISODE 11 JEUDI ».
-Lumiere : bleu froid (Helion), ambre fumee (sauge), blanc trop pur (reve). Son : grave tenu dans l'atelier, souffle, silence, puis une seule note sur le nom.
+## Coherence et elements plantes
+- 19 corps = les 19 invites des noces (ep. 9). « Azaël » = le mot murmure par Victor a l'ep. 4 : PAYE ici. 3 h 33 : heure de la presence.
+- « Ma mère avait le même » : NOUVEAU detail (la mere, Anne, morte a l'hopital, ep. 8).
+- Le papier dans la poche est paye au chapitre 6 (« Fuyez. »). Liam retrouvera le manteau sur ce corps, chez Helion. Irene ne le porte plus jamais.
+- Liam ment a Lea par un seul mot, a l'ecran, sans voix. Repris par le recap de l'ep. 12.
+- La voyance n'est pas un don : d'habitude, personne ne repond. Irene est la premiere a fuir.
+- Neige (ep. 8) n'est pas un des 19. Henri et Moise : ep. 11.
+- Prononciation d'« Azaël » a verifier a l'ecoute.
 
 ## Kling
 Clip 5 s (50) + 7 images 2k 9:16 (14) = 64 credits. References d'Irene envoyees par Leans (31/12) : kling_ref/irene_portrait_pad.jpg + irene_pied_pad.jpg, a fournir pour CHAQUE image et pour le clip. « exactly the same face, body shape, height and proportions as the reference images, grey wool coat, dark dress ». « mouth closed, nobody speaks, no text, no brand logos ». Un essai par image.
+Images : 1 Irene et corps voiles ; 2 Victor pousse la feuille ; 3 tres gros plan d'Irene ; 4 main, papier, poche ; 5 Azael en contre-jour ; 6 Victor penche vers le robot, paupieres fermees ; 7 BUTTON, meme cadre que l'image 1 (la donner en reference), manteau gris sur les epaules d'un corps voile. Originaux a garder dans series/liam/originaux/ep10/.
