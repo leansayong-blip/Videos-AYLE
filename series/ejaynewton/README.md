@@ -5,4 +5,4 @@ Source : video fournie par Leans (il est donc le seul a donner les videos ; ne p
 - Son : anglais = voix d'origine. Autres langues = doublage (dub.py : modeles gratuits sherpa-onnx, release « tts-models » GitHub : supertonic-3 voix 7 pour fr/es/pt/ja, kokoro-multi-lang-v1_0 voix 49 pour zh), voix d'origine gardee tres bas dessous. PAS ElevenLabs. Mention « Voix doublée en ... » a l'ecran. Verifier avec chk.py.
 - JAMAIS : cloner sa voix, ni modifier ses levres/son visage (vraie personne).
 - Reglages : contenu synthetique/modifie = OUI pour les versions doublees (YouTube containsSyntheticMedia, TikTok isAiGenerated). Rien dans les textes.
-- AUTORISATION : demandee a Leans le 31/12 (accord d'Ejay Newton / 433 Church pour reposter). NE RIEN PUBLIER avant sa reponse et son « oui » sur les rendus.
+- AUTORISATION : Leans confirme avoir l'accord (31/12 23:01) pour la video 01. Pour chaque NOUVELLE video, lui montrer les rendus et attendre son oui avant de programmer.

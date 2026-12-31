@@ -1,4 +1,4 @@
-# Ejay 01 : « Pourquoi tu n'arrives pas a prier longtemps » (79 s) - EN ATTENTE du oui de Leans
+# Ejay 01 : « Pourquoi tu n'arrives pas a prier longtemps » (79 s) - VALIDE et programme (31/12 23:05), voir planning/youtube_file.md
 Prevu : samedi 02/01, FR 14:00, EN 18:30. Puis ES mer 06/01 14:00, PT ven 08/01 14:00, ZH mer 13/01 14:00, JA ven 15/01 14:00 (a verifier : creneaux libres, quota YouTube). Ayle&Co en differe.
 
 ## FR

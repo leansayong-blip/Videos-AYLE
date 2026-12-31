@@ -4,6 +4,8 @@
 
 > MUSIQUES PRO : version complete seulement, EN DIFFERE, apres tous les autres themes (aucun envoi reserve), TheOne puis bas de la file B (Ayle&Co). Jamais les chansons creees avant le 29/12/2026.
 
+> RESERVE : 6 envois EJAY NEWTON du 01/01 au 14/01, voir la section PRIORITAIRE plus bas.
+
 > RESERVE : 5 envois « Je ne le savais pas » (Remix) du 02/01 au 10/01, voir la section PRIORITAIRE plus bas.
 
 # YouTube : TheOne prioritaire, Ayle&Co en differe (decision de Leans le 21/11, 23:18)
@@ -155,6 +157,18 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°75 : Ayle t'encourage ep2 (post ae171a21, publication Ayle&Co c4cf2013-fbb2-4d83-acea-074be34e063e ; [fr] OK 30/12) - apres sa sortie TheOne (31/12 20:00)
 - n°76 : v111 Biblique Philippiens 1:6 (post 782d3c88, publication Ayle&Co b062958b-bcf3-4d72-9207-e68a4847dfbc ; [fr] OK 31/12 ; bloc Ayle&Co deja dans le texte) - apres sa sortie TheOne (01/01 03:00)
 - n°77 : v112 Shoganai (post 5940e2e4, publication Ayle&Co dd6c7691-cf3c-49a5-a97a-c2ed611d35e9 ; [fr] OK 31/12 ; bloc deja dans le texte) - apres sa sortie TheOne (01/01 09:00)
+
+## PRIORITAIRE : EJAY NEWTON 01 (Leans, 31/12 ; accord d'Ejay Newton confirme par Leans a 23:01, publication validee)
+Envois RESERVES sur les 3 du jour, UNIQUEMENT la publication TheOne indiquee, revision courante. Instagram et TikTok deja programmes. FR et EN : envoyes le 01/01 vers 09:12 par la conversation principale ; si le tableau n'indique pas ENVOYE a 14:47, la tache les envoie (verifier d'abord vidiq_social_post_status, jamais deux fois).
+| Langue | postId | Envoyer le | Public TheOne | Publication TheOne | Statut |
+|---|---|---|---|---|---|
+| FR | 6a2fa34b-869d-4dbf-bda2-0976a6cf2fb3 | 01/01 | sam 02/01 14:00 | 93b95ab1-b773-47cf-8ca4-8984c5e4808f | a envoyer |
+| EN | 92f1037d-336d-4702-a557-48e7ebf6c1f2 | 01/01 | sam 02/01 18:30 | c5d51818-7918-40b2-bcd6-fd8e24c87159 | a envoyer |
+| ES | 8a2099ae-c3e9-46fe-81a2-c49ff9d19d6e | 04 ou 05/01 | mer 06/01 14:00 | 12adcda0-62ea-4f58-aef2-1184bc15c8a1 | a envoyer |
+| PT | 7a42246e-1e48-4d2e-a4c1-5cee52b1f9b8 | 07/01 | ven 08/01 14:00 | 9dbed035-cfb5-437d-938e-38f60e43fb99 | a envoyer |
+| ZH | 6cd327de-5036-408b-b00b-e0fb931e7944 | 12/01 | mer 13/01 14:00 | 14c0a9d8-8d2c-4eff-9529-68559fb9b842 | a envoyer |
+| JA | 79d62b99-7957-40e9-a26b-bedbc78c933f | 14/01 | ven 15/01 14:00 | d8de0486-9170-44b4-8a17-c2a36fb8f0f1 | a envoyer |
+Ayle&Co en differe (bas de la file B) : destination a ajouter au post (vidiq_social_post_draft_update, titre et tags dans series/ejaynewton/01_prier_longtemps/textes.md, texte passe dans outils/desc_ayleco.py), apres la sortie TheOne ; containsSyntheticMedia true sauf EN.
 
 ## PRIORITAIRE : « Je ne le savais pas » (Remix) SUR YOUTUBE (Leans, 30/12 17:07 : « tous sur Youtube Tiktok et Instagram, exceptionnellement »)
 EXCEPTION a la regle « en differe » : ces 5 envois TheOne sont RESERVES sur les 3 du jour, a faire par la tache de production, le jour indique (les videos du jour de TheOne d'abord ; si les 3 sont pris, le lendemain matin). Pour chacun : draft_update (publishAt futur) puis publish avec la NOUVELLE revision et UNIQUEMENT la publication TheOne. Ensuite Ayle&Co en file B.

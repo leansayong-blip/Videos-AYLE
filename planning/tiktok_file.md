@@ -139,3 +139,4 @@ Regles :
 - Musique PROGRAMMEE (29/12 12:15) : 30/12 21:00 (33286a7b), 01/01 18:30 (cbfb2698), 02/01 21:00 (b59e87e3), 03/01 21:00 (5e88aed2), 05/01 21:00 (97081c75), 09/01 16:00 (49593a88), plus les shorts « Un enfant nous est né » 29/12 et 01/01 21:00.
 - Musique PROGRAMMEE (29/12 apres-midi) : 04/01 18:30 (2a74bd6a), 06/01 18:30 (e219bd2d), 07/01 21:00 (38815a60), 08/01 18:30 (d08af2b7), 10/01 14:00 (0827e331), 12/01 21:00 (0ee3d901).
 - Musique PROGRAMMEE (30/12 17:30) : 07/01 13:30 (23f483ba), 11/01 18:30 (8748721a) ; 03/01 21:00, 05/01 21:00, 09/01 16:00 remplaces par la version Remix.
+- Ejay Newton 01 PROGRAMME (31/12, Instagram @laterreduprince + TikTok) : FR 02/01 14:00 (6a2fa34b), EN 02/01 18:30 (92f1037d), ES 06/01 14:00 (8a2099ae), PT 08/01 14:00 (7a42246e), ZH 13/01 14:00 (6cd327de), JA 15/01 14:00 (79d62b99). Creneaux PRIS.
