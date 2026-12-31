@@ -18,6 +18,7 @@ But : a la fin de la serie, reprendre tous les scripts et les readapter en un vr
 | 7 | Bureau d'Ejay, lundi | Le corps est autorise sans lecture | « sans controle humain » ; Bible fermee, a rouvrir (chap. 6) |
 | 8 | Hopital de nuit (pediatrie), puis fete le soir | Neige sauve Noe ; Lea : « il s'est leve avant l'alarme » ; Liam se laisse applaudir | Les 40 secondes d'avance (a payer quand les Veilleurs habitent les corps) ; lien Noe-Neige |
 | 9 | Bureau d'Helion, nuit de la fete (produit le 29/12) | Mariage des agents ; Mara efface ; Liam recopie le message dans sa main | Le 19e invite sans nom arrive a 3 h 33 (ep. 10 : Azael) ; « Le premier corps marche. Il y en aura un pour chacun. » ; Mara a vu le poing ferme |
+| 10 | Atelier d'Helion, puis reve (script pret 31/12, produit 02/01) | Une voyante engagee pour choisir la date de sortie s'enfuit ; la lumiere donne son nom, Azael ; Liam ment a Lea | 19 corps voiles ; le manteau d'Irene ; sortie a 3 h 33 ; Irene peut parler a Nadia |
 
 ## Ejay Baptiste : arc (idee de Leans, 26/12 02:19)
 - Idee de Leans : il a ete pasteur seulement parce que son pere l'avait eleve dans le monde chretien. Une foi heritee, jamais choisie.

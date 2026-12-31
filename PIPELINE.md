@@ -590,6 +590,11 @@ Validee par Leans le 19/12/2026. Le nom de la serie est exactement « Ayle t'enc
 ## LIAM : FUTUR FILM (Leans, 26/12 02:16)
 - La serie sera readaptee en vrai film a la fin. A chaque episode : ecrire le script complet dans series/liam/scripts/, ajouter la ligne du tableau de series/liam/FILM.md, et verifier les elements « a payer » avant d'ecrire. Ne jamais laisser un mystere sans reponse prevue.
 
+## LIAM : L'EP. 9 EST LE MODELE (Leans, 31/12 20:53 : « plus dynamique, plus cinematographique, plus clair, plus d'images Kling illustrant clairement les propos, continue comme ca ») - TOUS les episodes suivants
+- Recette : 1 clip Kling 5 s en 3 plans + images Kling + photos Unsplash (ou la banque). Chaque phrase importante a SON image, qui montre exactement ce qui est dit ; un plan toutes les 2 a 3 s ; mots et chiffres cles en grand a l'ecran ; un silence complet au moment cle.
+- Images Kling : 6 a 7 par episode (au lieu de 5) si le solde le permet ; jamais moins de 5. Verifier query_membership_and_credits avant.
+- EP. 10 (lundi 04/01, produit samedi 02/01) : suivre series/liam/scripts/ep10_le_nom.md (fait reel des voyants dans la tech, idee de Leans). Si Leans demande une modification, elle prevaut. Ep. 11 inchange (Henri et Moise).
+
 ## LIAM : IMAGES KLING DES PERSONNAGES (Leans, 26/12 02:27), des l'ep. 8
 - Chaque episode = 1 clip Kling de 5 s (~50) + 5 IMAGES Kling avec nos personnages (kling-image-v4_0, 9:16, 2k, 2 credits piece = 10) + photos pour les lieux et les details.
 - Les images servent aux moments que les photos de banque ne peuvent pas montrer : visages, regards, deux personnages ensemble, robot de la serie, objets de l'histoire (bracelet, Bible). Les ecrire dans le decoupage.
