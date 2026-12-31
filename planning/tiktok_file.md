@@ -120,10 +120,15 @@ Regles :
 - 31/12 20:00 : Ayle t'encourage ep. 2 « Cette annee t'a pris quelque chose » (Kling, isAiGenerated) (post ae171a21, publication 5633adb8-1bf9-4d13-86a3-e21305f7f777) - PROGRAMME (30/12, creneau reserve)
 - Note 30/12 : aucun echec TikTok dans la liste vidIQ du 30/12 au 01/01 (tout « scheduled »).
 
+- 03/01 11:00 : Biblique v111 « Tu ressors la meme liste ? » Philippiens 1:6 (post 782d3c88, publication 77a5173b-9a05-4d31-a16b-f6895b0dd4aa) - PROGRAMME (31/12)
+- 04/01 05:00 : Concept japonais v112 « Shoganai » (post 5940e2e4, publication 0b2f54a0-7e33-42cc-82ca-bb56e37cebcd) - PROGRAMME (31/12)
+- Note 31/12 : aucun echec TikTok dans la liste vidIQ du 31/12 au 02/01 (tout « scheduled »).
+
 ## Creneaux reserves / prochain creneau libre
 - 24/12 20:00 : Ayle t'encourage ep. 1 PROGRAMME (post 698c11d4, publication 384cb5ef-8e10-4fa5-8815-baef6bb4972a, 20/12) ; 28/12 13:00 : USA n°4 PROGRAMME ; 25/12 05:00 : Liam ep. 7 PROGRAMME ; 27/12 19:00 : France n°4 PROGRAMME ; 29/12 05:00 : Liam ep. 8 PROGRAMME ; 31/12 20:00 : Ayle t'encourage ep. 2 PROGRAMME (30/12) ; 01/01 05:00 : Liam ep. 9 PROGRAMME (29/12) ; 04/01 13:00 : reserve USA n°5 ; 05/01 05:00 : reserve Liam ep. 10 ; 03/01 19:00 : reserve France n°5.
 - 08/12 au 14/12 : creneaux non utilises (credits ElevenLabs epuises jusqu'au 14/12).
-- PROCHAIN CRENEAU LIBRE (30/12, inchange : aucune nouvelle video hors creneau reserve) : 03/01 11:00, puis 04/01 05:00, 05/01 11:00 (05/01 05:00 reserve Liam ep. 10), 06/01 05:00, ...
+- PROCHAIN CRENEAU LIBRE (31/12) : 05/01 11:00 (05/01 05:00 reserve Liam ep. 10), puis 06/01 05:00, 06/01 11:00, ...
+- Retard TikTok (31/12) : v111 01/01 -> 03/01 (2,25 jours), v112 01/01 16:00 -> 04/01 05:00 (2,5 jours).
 - Retard TikTok (30/12) : aucun (Ayle t'encourage ep. 2 a l'heure, creneau reserve). File libre en avance de 3 jours.
 - Retard TikTok (29/12) : v108 30/12 -> 02/01 (3 jours), v109 30/12 -> 03/01 (3 jours) ; Liam ep. 9 a l'heure (creneau reserve).
 - Retard TikTok (28/12) : v106 29/12 -> 01/01 (3 jours), v107 29/12 -> 02/01 (3,5 jours). (28/12 13:00 USA, 31/12 20:00 Ayle t'encourage ep. 2, 01/01 05:00 Liam ep. 9 et 03/01 19:00 France restent reserves).

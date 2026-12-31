@@ -106,6 +106,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 
 - 30/12 14:55-15:10 (tache de production) : 3 envois programmes (quota du 30/12 utilise) : file B n°65 v105 Humour « moi le 24 vs le 28 » Ayle&Co 30/12 17:00 (publication 928f9b76 ; [fr] OK 27/12 ; passe avant n°33 car perime apres les fetes), Um cafe por favor (musique Pro, complete) TheOne 31/12 09:00 (publication ba135809 ; seule autre video disponible, aucun nouveau theme ce jour), Ayle t'encourage ep. 2 TheOne 31/12 20:00 (publication c25439eb ; [fr] OK 30/12). Creneau 31/12 03:00 non utilise (moins de 3 h avant Liam 05:55). Ids YouTube : v105 Ayle&Co AiDHfHb8Q5Q, Um cafe TheOne QcqjVteKTbE, Ayle ep2 TheOne a verifier au prochain run (submitted).
 
+- 31/12 15:20 (tache de production) : 3 envois programmes (quota du 31/12 utilise) : file B n°33 v75 Matthieu 11:28 Ayle&Co 31/12 17:00 (publication dd936929, bloc Ayle&Co ajoute ; [fr] OK 15/12), v111 Philippiens 1:6 TheOne 01/01 03:00 (publication faac134d ; [fr] OK 31/12), v112 Shoganai TheOne 01/01 09:00 (publication 6391ad1b ; [fr] OK 31/12). Ids YouTube a verifier au prochain run (submitted). « La vie, c'est quoi ca ? » (Pro) TheOne pas encore envoye (aucun envoi libre).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 (vide)
 
@@ -113,7 +115,6 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-- n°33 : v75 Biblique Matthieu 11:28 (post 4cd65f72, publication Ayle&Co dd936929-ce19-4379-9b11-075ec1a1aeb0 ; [fr] OK 15/12)
 - n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
 - n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
 - n°36 : v77 Biblique Habacuc 2:3 (post 1e7158fa, publication Ayle&Co 8b6b1cc1-3561-4a5a-8928-c2b8529d143e ; [fr] OK 16/12)
@@ -152,6 +153,8 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°73 : v109 Histoire Vraie evasion d'Alcatraz (post 497a777d, publication Ayle&Co 9c2de5b9-2e43-4793-96b5-d060e5ce7258 ; [fr] OK 29/12) - apres sa sortie TheOne
 - n°74 : v110 Liam ep9 (post 7083244a, publication Ayle&Co 0db3512f-174f-4ca5-ae91-c00035e20a42 ; [fr] OK 29/12) - apres sa sortie TheOne (31/12 05:55)
 - n°75 : Ayle t'encourage ep2 (post ae171a21, publication Ayle&Co c4cf2013-fbb2-4d83-acea-074be34e063e ; [fr] OK 30/12) - apres sa sortie TheOne (31/12 20:00)
+- n°76 : v111 Biblique Philippiens 1:6 (post 782d3c88, publication Ayle&Co b062958b-bcf3-4d72-9207-e68a4847dfbc ; [fr] OK 31/12 ; bloc Ayle&Co deja dans le texte) - apres sa sortie TheOne (01/01 03:00)
+- n°77 : v112 Shoganai (post 5940e2e4, publication Ayle&Co dd6c7691-cf3c-49a5-a97a-c2ed611d35e9 ; [fr] OK 31/12 ; bloc deja dans le texte) - apres sa sortie TheOne (01/01 09:00)
 
 ## PRIORITAIRE : « Je ne le savais pas » (Remix) SUR YOUTUBE (Leans, 30/12 17:07 : « tous sur Youtube Tiktok et Instagram, exceptionnellement »)
 EXCEPTION a la regle « en differe » : ces 5 envois TheOne sont RESERVES sur les 3 du jour, a faire par la tache de production, le jour indique (les videos du jour de TheOne d'abord ; si les 3 sont pris, le lendemain matin). Pour chacun : draft_update (publishAt futur) puis publish avec la NOUVELLE revision et UNIQUEMENT la publication TheOne. Ensuite Ayle&Co en file B.

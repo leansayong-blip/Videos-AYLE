@@ -734,3 +734,11 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - YouTube : jour sans nouvelle video TheOne hors creneau special -> 1 envoi file B (perime en premier) + 1 musique Pro complete (Um cafe, TheOne 31/12 09:00).
 - Credits au 30/12 15:10 : ElevenLabs 14 850 (seuil 15 jours x 890 = 13 350 : ca tient) ; Kling 412 (Liam 5 x 60 = 300 + Ayle t'encourage 2 x 50 = 100 jusqu'au 20/01 : marge ~12).
 - File B Ayle&Co : 42 videos (n°33 a 75, sans n°65 envoye).
+
+## NOTES DU 31/12 (tache de production)
+- Vendredi 01/01 : v111 Biblique Philippiens 1:6 (05:00) + v112 concept japonais shoganai (16:00). Concept japonais suivant : ma, le vendredi 08/01 (verifier la definition dans 2 sources).
+- Versets utilises en plus (regle des 60 jours) : Philippiens 1:6 (01/01/2027).
+- Connecteur Unsplash toujours en panne (503) : banque seule.
+- YouTube : 3 envois (Ayle&Co n°33 31/12 17:00, v111 TheOne 01/01 03:00, v112 TheOne 01/01 09:00). Les destinations Ayle&Co des nouvelles videos sont creees avec le bloc de liens deja dans le texte (desc_ayleco.py).
+- Credits au 31/12 15:20 : ElevenLabs ~14 379 (seuil 14 jours x 890 = 12 460 : ca tient) ; Kling 412 (non utilise).
+- File B Ayle&Co : 44 videos (n°34 a 77).
