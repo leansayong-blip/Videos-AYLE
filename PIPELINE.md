@@ -755,3 +755,9 @@ Ecrire les paroles, creer la chanson sur Suno, choisir la version, puis envoyer 
 - YouTube : 3 envois (Ayle&Co n°33 31/12 17:00, v111 TheOne 01/01 03:00, v112 TheOne 01/01 09:00). Les destinations Ayle&Co des nouvelles videos sont creees avec le bloc de liens deja dans le texte (desc_ayleco.py).
 - Credits au 31/12 15:20 : ElevenLabs ~14 379 (seuil 14 jours x 890 = 12 460 : ca tient) ; Kling 412 (non utilise).
 - File B Ayle&Co : 44 videos (n°34 a 77).
+
+## LIAM : RECAP DE 30 S A LA FIN DE CHAQUE CHAPITRE (Leans, 31/12 21:04)
+- Dernier episode de chaque chapitre (11, 22, 33, 44, 55, 66, 77) : ajouter ~30 s de recapitulatif facon bande-annonce, « Au chapitre X, ... », puis « On passe à l'épisode Y, le premier du chapitre Z ». Video de ~2 min ; l'episode lui-meme reste a 1 min 30.
+- Regles, calendrier et texte du chapitre 1 : series/liam/RECAP_CHAPITRES.md. A LIRE avant de produire un de ces episodes. Premier : ep. 11 (jeudi 07/01).
+- Aucun credit Kling (plans deja faits). Prevoir ~450 credits ElevenLabs de plus ce jour-la.
+- Des l'ep. 10 : garder les originaux Kling (clip + images) dans series/liam/originaux/epNN/ (liens Kling valables 24 h).

@@ -147,7 +147,7 @@ Un soir de pluie, Henri voit un chaton emporte dans un caniveau. Il glisse en l'
 Avant de produire l'ep. 11 : utiliser henri_portrait_pad, henri_chat_pad, moise_chat_pad. La copie n'apparait PAS avant l'ep. 12.
 
 ## IRENE VASSEUR (planche de Leans, 31/12 21:01 : planche_irene.jpg)
-Voyante, 60 ans, personnage invente, 1,64 m, cheveux gris courts, yeux gris-vert, manteau de laine gris, robe sombre, chaussures plates. References kling_ref/irene_*_pad.jpg. Ep. 10. Le manteau reste chez Helion : si elle revient, elle ne l'a plus.
+Voyante, 60 ans, personnage invente, 1,64 m, cheveux gris courts, yeux gris-vert, manteau de laine gris, robe sombre, chaussures plates. References kling_ref/irene_*_pad.jpg. Ep. 10. Le manteau reste chez Helion : si elle revient, elle ne l'a plus (valide par Leans, 31/12 21:05).
 
 ### Irene : elle revient (demande de Leans, 31/12 21:02 : « la faire intervenir encore », si c'est utile a l'histoire)
 Idee directrice : Liam a souri d'elle ; c'est elle qui comprend avant lui. Elle passe de « je lis dans les etoiles » a la foi. Un seul retour par chapitre au plus, toujours utile a la scene. Etapes PROPOSEES par Claude (modifiables par Leans) :
