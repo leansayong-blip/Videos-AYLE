@@ -24,6 +24,7 @@ Histoire -> Ce qui existe deja -> verset -> RECAP -> annonce. L'annonce du recap
 6. Musique : la nappe de l'episode qui monte jusqu'au silence, une seule note sur le carton final.
 Images : UNIQUEMENT des plans deja faits, 0 credit Kling. Verifie le 31/12 : les originaux des ep. 1 a 9 ne sont PAS dans le depot (seules les videos finies y sont). Methode pour eux : prendre la video finie et garder la bande propre, entre le logo et les sous-titres : `scale=1080:1920,crop=1080:900:0:260,pad=1080:1920:0:420:black`. Les bandes noires donnent en meme temps le cadre cinema. Eviter les plans avec un titre a l'ecran, et couper le son d'origine.
 A PARTIR DE L'EP. 10 : enregistrer les originaux Kling (clip + images, sans texte ni logo) dans series/liam/originaux/epNN/ juste apres la generation (les liens Kling expirent en 24 h). Sert aussi au futur film.
+CLARTE D'ABORD (Leans, 31/12 21:08 : reprendre images et videos des anciens episodes « pour permettre aux gens de comprendre ») : chaque phrase montre LE plan de l'episode ou la scene a eu lieu (clips en mouvement en priorite, puis images), jamais une photo generique. Quelqu'un qui n'a rien vu doit suivre l'histoire. Petit repere discret dans la bande noire du bas : « ÉPISODE 4 », etc.
 Texte : 65 a 85 mots, Liam (Bass). Des faits deja vus, aucune revelation nouvelle, aucune explication d'un mystere encore ouvert. Cout voix : ~450 credits ElevenLabs.
 
 ## Chapitre 1 (ep. 11, produit mercredi 06/01) : texte pret
