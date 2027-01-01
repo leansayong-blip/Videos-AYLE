@@ -781,3 +781,9 @@ Si un seul point manque, reecrire avant de produire. Modele : ep. 9.
 
 ## EJAY NEWTON : VIDEOS A REPOSTER (Leans, 31/12)
 - Style, langues, doublage gratuit et interdits : series/ejaynewton/README.md. N'utiliser que les videos envoyees par Leans. Rien publier avant son oui.
+
+## NOTES DU 01/01 (tache de production)
+- Samedi 02/01 : seule video = Histoire Vraie v113 (D.B. Cooper), Unsplash seul (banque). Connecteur Unsplash toujours en panne.
+- ElevenLabs facture maintenant ~1 credit par caractere (v113 : 807 credits pour ~800 caracteres), et non 0,5 : refaire les estimations. 13 572 restants au 01/01 15:20 (seuil 13 jours x 890 = 11 570 : ca tient). Liam ~1 500 + France ~1 300 samedi : prevoir ~2 800.
+- Anciennes descriptions Ayle&Co de la file B : contiennent souvent « Images en partie generees par IA » et #ia : check_mentions refuse, nettoyer avant chaque envoi.
+- Machines a ecrire : la banque m_x9ej4BeK4 porte la marque « Mercedes » : flouter la source (box 590,1600,1000,1780 sur 1620x2422) a chaque usage.

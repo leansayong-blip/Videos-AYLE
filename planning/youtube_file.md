@@ -111,15 +111,15 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 31/12 15:20 (tache de production) : 3 envois programmes (quota du 31/12 utilise) : file B n°33 v75 Matthieu 11:28 Ayle&Co 31/12 17:00 (publication dd936929, bloc Ayle&Co ajoute ; [fr] OK 15/12), v111 Philippiens 1:6 TheOne 01/01 03:00 (publication faac134d ; [fr] OK 31/12), v112 Shoganai TheOne 01/01 09:00 (publication 6391ad1b ; [fr] OK 31/12). Ids YouTube : v75 Ayle&Co fhMknZhYkSw, v111 TheOne Qhg4cm3Lfhg, v112 TheOne I37B_ishlpQ. « La vie, c'est quoi ca ? » (Pro) TheOne pas encore envoye (aucun envoi libre).
 
 - 01/01 09:15 : 2 envois TheOne programmes (Ejay Newton FR 02/01 14:00, EN 02/01 18:30). Il reste 1 envoi pour le 01/01.
+- 01/01 15:25 (tache de production) : 1 envoi (quota du 01/01 utilise) : file B n°34 v74 Liam ep5 Ayle&Co 01/01 17:00 (publication f9b98b0c ; texte nettoye : phrase IA et #ia retires, bloc Ayle&Co ajoute ; [fr] OK 15/12). v113 en tete de « A envoyer ». Samedi 02/01 : France n°5 (dim 19:00), Liam ep10 (lun 05:55), « Je ne le savais pas » complete (dim 21:00) = 3 envois dates ; v113 et Ayle&Co attendent le 03/01.
 
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
-(vide)
+- v113 Histoire Vraie D.B. Cooper (post 8e3967b7-c727-4530-97a3-ae35cd64630a, publication TheOne 7960c559-ca92-4333-8a59-f9f0fa8bc6a2, brouillon sans publishAt ; [fr] OK 01/01) - sortie Instagram 02/01 10:00
 
 ## File A : retard TheOne
 (vide)
 
 ## File B : Ayle&Co en differe (ordre de sortie sur TheOne)
-- n°34 : v74 Liam ep5 (post a220ce62, publication Ayle&Co f9b98b0c-3678-4580-848f-5bb7c3da1124 ; [fr] OK 15/12)
 - n°35 : v76 Histoire Vraie casse d'Anvers (post cda3690c, publication Ayle&Co 71e90663-812c-4127-96d1-fe54a20c07e1 ; [fr] OK 15/12) - apres sa sortie TheOne
 - n°36 : v77 Biblique Habacuc 2:3 (post 1e7158fa, publication Ayle&Co 8b6b1cc1-3561-4a5a-8928-c2b8529d143e ; [fr] OK 16/12)
 - n°37 : v78 Humour 1er vs 17 decembre (post 51e6bc12, publication Ayle&Co 78a8c49d-437e-4afc-a0e6-0a3db5f4fde7 ; [fr] OK 16/12) - apres sa sortie TheOne
