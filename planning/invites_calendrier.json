@@ -68,8 +68,8 @@
  {
   "quand": "2027-01-04T15:00:00+01:00",
   "cle": "ej02/es/s3",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "0b36b7e9-e970-467a-b768-f554777c57b9",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-04T17:15:00+01:00",
@@ -176,8 +176,8 @@
  {
   "quand": "2027-01-06T19:45:00+01:00",
   "cle": "ej03/en/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "b6cf84cb-1bad-4818-9a09-ec63a45f076a",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-06T22:15:00+01:00",
@@ -212,8 +212,8 @@
  {
   "quand": "2027-01-07T15:00:00+01:00",
   "cle": "ej02/es/s5",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "7df69d6f-2990-46a1-b8ff-ad47cfa3e319",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-07T17:15:00+01:00",
@@ -254,8 +254,8 @@
  {
   "quand": "2027-01-08T15:00:00+01:00",
   "cle": "ej02/es/s2",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "be0defd0-77fc-4691-a19a-7d6dcff55400",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-08T17:15:00+01:00",
@@ -266,8 +266,8 @@
  {
   "quand": "2027-01-08T22:15:00+01:00",
   "cle": "ej03/en/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "08b05dde-1a06-4596-a942-71fd5c57545b",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-08T23:15:00+01:00",
@@ -320,8 +320,8 @@
  {
   "quand": "2027-01-09T23:15:00+01:00",
   "cle": "ej02/es/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "eee52696-ed70-43a4-a542-4a5bfd4fa5ee",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-10T07:15:00+01:00",
@@ -356,8 +356,8 @@
  {
   "quand": "2027-01-10T22:15:00+01:00",
   "cle": "ej03/en/s2",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "e214e0b2-7961-4df0-bbc5-c62e7708e2b3",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-10T23:15:00+01:00",
@@ -386,8 +386,8 @@
  {
   "quand": "2027-01-11T15:00:00+01:00",
   "cle": "ej02/es/s4",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "aff9c4ac-cfe1-4bc6-93d9-e630c8f4392a",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-11T17:15:00+01:00",
