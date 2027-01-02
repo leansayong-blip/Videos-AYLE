@@ -3,7 +3,8 @@ Source : YouTube pskfDfTGIUM (chaine EJ Newton, 02/01/2027, 4:54). Le fichier re
 A faire ensuite : complete + 5 shorts, 6 langues (EN voix d'origine ; FR PT ZH ES JA doubles), style et regles de ../README.md. Montrer les rendus, attendre son oui, puis programmer.
 
 ## Coupes (temps de la source)
-- COMPLETE : 0:00 -> 0:10,1 puis 0:31,1 -> 4:48,4 (~4 min 27). RETIRER 0:10-0:31 : extrait du journal Global News (image et voix d'une chaine de television, l'accord d'Ejay ne le couvre pas). Retirer aussi le carton de fin.
+- COMPLETE : 0:00 -> 4:48,4 EN ENTIER, passage Global News (0:10-0:31) GARDE (decision de Leans, 02/01 18:23, apres avoir ete prevenu du risque de reclamation). Dans ce passage : plein cadre sans recadrage, credit de la chaine laisse visible, doubler aussi la voix de la journaliste. Retirer seulement le carton de fin.
+- SHORTS : ne JAMAIS y mettre le passage Global News (Leans, 18:23).
 - Recadrage : 0 -> ~8,9 s garder le haut au-dessus du titre incruste (y < 610) ; ensuite y < 770 (sous-titres incrustes vers y 800, hauteur 1280).
 
 ## Shorts (limites a affiner au mot pres)
