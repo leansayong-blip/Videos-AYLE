@@ -798,9 +798,10 @@ Si un seul point manque, reecrire avant de produire. Modele : ep. 9.
 - Credits au 02/01 15:40 : ElevenLabs 10 979 (seuil 12 jours x 890 = 10 680 : ca tient, de justesse ; USA dimanche ~1 300) ; Kling 348 (Liam ep11-14 4 x 64 = 256 + Ayle t'encourage ep3 10 + ep4 50 + covers ~20 = 336 : marge 12).
 - File B Ayle&Co : 46 videos (n°35 a 79, + v113/v114/v115 a ajouter) ; aucun envoi Ayle&Co le 02/01 (3 envois dates).
 
-## PERIODE VIDEOS INVITEES : BIBLIQUE 2 PAR SEMAINE, TIKTOK 4 PAR JOUR MAX (Guillaume, 02/01 20:20 a 20:24) - PRIME SUR LES REGLES PRECEDENTES
-- BIBLIQUE : 2 par semaine, MERCREDI et DIMANCHE 05:00, du 04/01 au 31/01 (partout : Instagram, YouTube, TikTok). NE PAS produire celles du mardi et du vendredi. Ne pas les remplacer par une autre video. v114 (dimanche 03/01) reste programmee.
-- RETOUR AU RYTHME NORMAL (4 par semaine : mardi, mercredi, vendredi, dimanche) a partir du mardi 02/02, une fois toutes les dates TikTok de planning/invites_calendrier.json passees. Si des invites restent a sortir a cette date, garder 2 par semaine jusqu'a la derniere.
-- TIKTOK : 4 videos par jour MAXIMUM, toutes videos comprises (base, musique, invites), jusqu'au 30/01 ; 3 par jour ensuite. Compter avec vidiq_social_post_list (TIKTOK, jour entier) avant chaque programmation, creneaux reserves compris. Raison : la rafale du 20/11 avait bloque les vues.
-- Invites sur TikTok : FR et EN seulement. Instagram : toutes les langues, jusqu'au 14/01.
+## PERIODE VIDEOS INVITEES : BIBLIQUE 2 PAR SEMAINE, TIKTOK 4 PAR JOUR MAX (Guillaume, 02/01 20:20 a 20:28) - PRIME SUR LES REGLES PRECEDENTES
+- BIBLIQUE : 2 par semaine, MERCREDI et DIMANCHE 05:00, du 04/01 au 10/02 (partout : Instagram, YouTube, TikTok). NE PAS produire celles du mardi et du vendredi. Ne pas les remplacer par une autre video. v114 (dimanche 03/01) reste programmee.
+- RETOUR AU RYTHME NORMAL (4 par semaine : mardi, mercredi, vendredi, dimanche) a partir du vendredi 12/02, une fois toutes les dates TikTok de planning/invites_calendrier.json passees. S'il en reste, garder 2 par semaine jusqu'a la derniere.
+- ORDRE DES LANGUES (toujours) : video COMPLETE en francais, anglais, portugais, espagnol, chinois, japonais ; ENSUITE les shorts, dans le meme ordre de langues. Ne jamais sortir un short avant la complete du meme message.
+- TIKTOK : 4 videos par jour MAXIMUM, toutes videos comprises (base, musique, invites), jusqu'au 10/02 ; 3 par jour ensuite. Compter avec vidiq_social_post_list (TIKTOK, jour entier) avant chaque programmation, creneaux reserves compris. Raison : la rafale du 20/11 avait bloque les vues.
+- Invites sur TikTok : FR, EN et PT. Instagram : toutes les langues, du 03/01 au 19/01 (creneaux exacts : champ « quand »).
 - La qualite et la voix des Biblique ne changent pas.
