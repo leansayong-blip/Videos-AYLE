@@ -6,3 +6,4 @@ TI={
 'full':dict(en="WHY DOES GOD ALLOW\n*SUFFERING?*",fr="POURQUOI DIEU PERMET\n*LA SOUFFRANCE ?*",pt="PORQUE É QUE DEUS PERMITE\n*O SOFRIMENTO?*",zh="神为什么允许\n*苦难？*",es="¿POR QUÉ DIOS PERMITE\n*EL SUFRIMIENTO?*",ja="なぜ神は\n*苦しみ*を許すのか"),
 's1':dict(en="YOUR PAIN HAS\n*A PURPOSE*",fr="TA DOULEUR A\n*UN BUT*",pt="A TUA DOR TEM\n*UM PROPÓSITO*",zh="你的痛苦\n*有意义*",es="TU DOLOR TIENE\n*UN PROPÓSITO*",ja="その痛みには\n*意味がある*"),
 's2':dict(en="GOD WON'T REMOVE IT\n*HERE'S WHY*",fr="DIEU NE L'ENLÈVE PAS\n*VOICI POURQUOI*",pt="DEUS NÃO O TIRA\n*EIS PORQUÊ*",zh="神没有挪去它\n*原因在这里*",es="DIOS NO LO QUITA\n*ESTA ES LA RAZÓN*",ja="神が取り去らない\n*その理由*")}
+CRO=40

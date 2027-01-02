@@ -44,8 +44,8 @@
  {
   "quand": "2027-01-05T12:15:00+01:00",
   "cle": "ph01/fr/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "c94c09b4-3ffb-424f-8ebc-86c25557c142",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-08T12:15:00+01:00"
  },
  {
@@ -79,15 +79,15 @@
  {
   "quand": "2027-01-06T07:15:00+01:00",
   "cle": "ej02/zh/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "1b0a45da-1bda-4b82-9c07-72056603e871",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-06T08:30:00+01:00",
   "cle": "ej02/ja/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "8ef41e84-110c-45b3-a34d-341115c19bd1",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -107,8 +107,8 @@
  {
   "quand": "2027-01-06T19:45:00+01:00",
   "cle": "ph01/en/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "1f3f8837-bfa0-437d-87e7-5819c75e9932",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-11T22:15:00+01:00"
  },
  {
@@ -149,8 +149,8 @@
  {
   "quand": "2027-01-07T17:15:00+01:00",
   "cle": "ph01/pt/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "83db204a-b4fd-4c21-9abb-4bea2f59c05f",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-15T17:15:00+01:00"
  },
  {
@@ -184,8 +184,8 @@
  {
   "quand": "2027-01-08T15:00:00+01:00",
   "cle": "ph01/es/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "ca82675b-b3c2-45f0-972f-9ef126c4d4cb",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -205,15 +205,15 @@
  {
   "quand": "2027-01-09T07:15:00+01:00",
   "cle": "ph01/zh/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "30f37c09-a3d7-4b61-b0d8-f27bc65b24ce",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-09T08:30:00+01:00",
   "cle": "ph01/ja/full",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "15efacf6-f03a-4ce3-a715-7dcc18dcc720",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -240,8 +240,8 @@
  {
   "quand": "2027-01-09T19:45:00+01:00",
   "cle": "ph01/fr/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "1209d790-d29b-40a4-b9d7-d59260f29fe0",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-29T12:15:00+01:00"
  },
  {
@@ -254,15 +254,15 @@
  {
   "quand": "2027-01-10T07:15:00+01:00",
   "cle": "ej02/zh/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "82e5df79-3caa-4fc4-87cd-9814ec47112d",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-10T08:30:00+01:00",
   "cle": "ej02/ja/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "e292a94e-7395-49eb-906e-39ece2d58a19",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -289,8 +289,8 @@
  {
   "quand": "2027-01-10T22:15:00+01:00",
   "cle": "ph01/en/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "65ddd1f7-ebd9-4773-b437-a014e5791144",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-30T22:15:00+01:00"
  },
  {
@@ -331,8 +331,8 @@
  {
   "quand": "2027-01-11T17:15:00+01:00",
   "cle": "ph01/pt/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "92bfcbfc-794e-47dd-8ea6-a5f782f8ac62",
+  "statut": "PROGRAMME",
   "tiktok": "2027-01-31T17:15:00+01:00"
  },
  {
@@ -380,8 +380,8 @@
  {
   "quand": "2027-01-12T15:00:00+01:00",
   "cle": "ph01/es/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "d51291f9-b2ea-439c-9da6-8549800d640d",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -401,22 +401,22 @@
  {
   "quand": "2027-01-13T07:15:00+01:00",
   "cle": "ej02/zh/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "5c3e60ff-9375-4ecc-8582-b8f8a264b780",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-13T08:30:00+01:00",
   "cle": "ej02/ja/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "e0254aed-3425-469a-abee-622d05c865d1",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-13T12:15:00+01:00",
   "cle": "ph01/fr/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "95f32c1f-2d5b-4d70-8e4a-b2cfa5f7c7ed",
+  "statut": "PROGRAMME",
   "tiktok": "2027-02-09T12:15:00+01:00"
  },
  {
@@ -436,22 +436,22 @@
  {
   "quand": "2027-01-13T22:15:00+01:00",
   "cle": "ph01/en/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "cc06cb3f-d0df-44d1-9bbf-a8187247243a",
+  "statut": "PROGRAMME",
   "tiktok": "2027-02-09T22:15:00+01:00"
  },
  {
   "quand": "2027-01-14T07:15:00+01:00",
   "cle": "ph01/zh/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "b699ded2-02d8-4df7-866f-6040f15a808e",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-14T08:30:00+01:00",
   "cle": "ph01/ja/s1",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "faccf8bd-abc2-4e08-9a16-5d4ab1d2e5cb",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -485,15 +485,15 @@
  {
   "quand": "2027-01-15T07:15:00+01:00",
   "cle": "ej02/zh/s3",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "4d38e646-b6d5-424d-b0ae-202a0770cf06",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-15T08:30:00+01:00",
   "cle": "ej02/ja/s3",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "ce59a64a-9f64-4989-9900-d562fea9c86f",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -506,8 +506,8 @@
  {
   "quand": "2027-01-15T17:15:00+01:00",
   "cle": "ph01/pt/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "50519ccd-14a4-4eec-9922-33597534ee61",
+  "statut": "PROGRAMME",
   "tiktok": "2027-02-10T17:15:00+01:00"
  },
  {
@@ -527,8 +527,8 @@
  {
   "quand": "2027-01-16T15:00:00+01:00",
   "cle": "ph01/es/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "8d8d0c07-8772-4c5c-9f92-e7e1d5d694e4",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -541,15 +541,15 @@
  {
   "quand": "2027-01-17T07:15:00+01:00",
   "cle": "ej02/zh/s4",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "673f9cfb-8fab-47b2-bcb9-79af90fb65f1",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-17T08:30:00+01:00",
   "cle": "ej02/ja/s4",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "8752b6aa-bfaa-4f0a-887a-53c3799ba10f",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
@@ -562,29 +562,29 @@
  {
   "quand": "2027-01-18T07:15:00+01:00",
   "cle": "ph01/zh/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "30c5f871-6f63-45ee-9710-a75476d6aceb",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-18T08:30:00+01:00",
   "cle": "ph01/ja/s2",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "ced33889-2448-45fb-90d6-72ea7d894b16",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-19T07:15:00+01:00",
   "cle": "ej02/zh/s5",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "018d8656-0833-449e-802e-4395a9a917e6",
+  "statut": "PROGRAMME",
   "tiktok": ""
  },
  {
   "quand": "2027-01-19T08:30:00+01:00",
   "cle": "ej02/ja/s5",
-  "postId": "",
-  "statut": "a programmer",
+  "postId": "cfe6b760-9fc9-4ba6-b65a-217fccc48725",
+  "statut": "PROGRAMME",
   "tiktok": ""
  }
 ]

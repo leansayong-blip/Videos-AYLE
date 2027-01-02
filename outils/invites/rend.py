@@ -20,7 +20,7 @@ if L=='en': snd=AUD
 else: snd=f'mix_{L}.wav'
 for o in OUTS:
     T[L]=(TI[o][L],LAB);dd=f'/tmp/pv_{PRE}_{L}_{o}';shutil.rmtree(dd,ignore_errors=True);os.makedirs(dd)
-    st=Image.new('RGBA',(W,H),(0,0,0,0));st.alpha_composite(logo,(36,90));st.alpha_composite(credits())
+    st=Image.new('RGBA',(W,H),(0,0,0,0));st.alpha_composite(logo,(36,90));_c=credits();_s=globals().get("CRO",0);st.alpha_composite(_c.transform(_c.size,Image.AFFINE,(1,0,0,0,1,-_s)) if _s else _c)
     it=st.copy();it.alpha_composite(title2(TI[o][L],TY,112 if CJK else 96))
     ct,cx,cy0,cw=COV[o]
     fr=subprocess.run(['ffmpeg','-v','error','-ss',str(ct),'-i','src.mp4','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE).stdout

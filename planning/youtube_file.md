@@ -173,12 +173,22 @@ Envois RESERVES sur les 3 du jour, UNIQUEMENT la publication TheOne indiquee, re
 |---|---|---|---|---|---|
 | FR | 6a2fa34b-869d-4dbf-bda2-0976a6cf2fb3 | 01/01 | sam 02/01 14:00 | 93b95ab1-b773-47cf-8ca4-8984c5e4808f | ENVOYE 01/01 09:15 |
 | EN | 92f1037d-336d-4702-a557-48e7ebf6c1f2 | 01/01 | sam 02/01 18:30 | c5d51818-7918-40b2-bcd6-fd8e24c87159 | ENVOYE 01/01 09:15 |
-| ES | 8a2099ae-c3e9-46fe-81a2-c49ff9d19d6e | 04 ou 05/01 | mer 06/01 14:00 | 12adcda0-62ea-4f58-aef2-1184bc15c8a1 | a envoyer |
-| PT | 7a42246e-1e48-4d2e-a4c1-5cee52b1f9b8 | 07/01 | ven 08/01 14:00 | 9dbed035-cfb5-437d-938e-38f60e43fb99 | a envoyer |
+| ES | 8a2099ae-c3e9-46fe-81a2-c49ff9d19d6e | 07/01 | ven 08/01 14:00 | 12adcda0-62ea-4f58-aef2-1184bc15c8a1 | a envoyer |
+| PT | 7a42246e-1e48-4d2e-a4c1-5cee52b1f9b8 | 04 ou 05/01 | mer 06/01 14:00 | 9dbed035-cfb5-437d-938e-38f60e43fb99 | a envoyer |
 | ZH | 6cd327de-5036-408b-b00b-e0fb931e7944 | 12/01 | mer 13/01 14:00 | 14c0a9d8-8d2c-4eff-9529-68559fb9b842 | a envoyer |
 | JA | 79d62b99-7957-40e9-a26b-bedbc78c933f | 14/01 | ven 15/01 14:00 | d8de0486-9170-44b4-8a17-c2a36fb8f0f1 | a envoyer |
 ATTENTION pour ES, PT, ZH, JA : quand une partie du post est deja programmee, l'heure YouTube s'efface (scheduledFor null, constate le 01/01) et la video sortirait TOUT DE SUITE. Toujours draft_get, puis draft_update de la destination YouTube TheOne (publishAt du tableau, privacyStatus public, titre, tags, containsSyntheticMedia true), verifier scheduledFor, PUIS publish avec la nouvelle revision.
 Ayle&Co en differe (bas de la file B) : destination a ajouter au post (vidiq_social_post_draft_update, titre et tags dans series/ejaynewton/01_prier_longtemps/textes.md, texte passe dans outils/desc_ayleco.py), apres la sortie TheOne ; containsSyntheticMedia true sauf EN.
+
+MAJ 02/01 21:00 : PT passe AVANT ES (ordre des langues voulu par Guillaume). Medias et descriptions des 4 remplaces (sans l'ancien compte credite) : ne pas remettre les anciens fichiers.
+
+## INVITES (Ejay 02 et 03, Sherridan Atkinson, Philip Mitchell) SUR YOUTUBE : EN DIFFERE, PRIORITE LA PLUS BASSE (02/01)
+84 videos, 3 envois YouTube par jour : n'envoyer un invite QUE s'il reste un envoi libre apres toutes les videos de base et les musiques datees. Au plus 1 par jour.
+- ORDRE : d'abord les COMPLETES en FR (ej02, ej03, sh01, ph01), puis EN, puis PT, puis ES, ZH, JA ; ENSUITE les shorts, meme ordre de langues. Jamais avant la sortie Instagram (champ « quand »).
+- postId : planning/invites_calendrier.json. Titre, texte et tags : outils/invites/tout.json (pour ph01 utiliser « texte_youtube »).
+- Procedure : vidiq_social_post_draft_update du post en AJOUTANT la destination YOUTUBE TheOne (title, text, tags, privacyStatus public, publishAt futur et libre, containsSyntheticMedia true, mais false pour EN), verifier scheduledFor, puis publish avec UNIQUEMENT cette publication. Ne JAMAIS publier en meme temps les brouillons TikTok sans date de ces posts (ES, ZH, JA).
+- Complete d'Ejay 02 = 4 min 48 : pas un Short, ne pas mettre #shorts.
+- Journal (cle, date) :
 
 ## PRIORITAIRE : « Je ne le savais pas » (Remix) SUR YOUTUBE (Leans, 30/12 17:07 : « tous sur Youtube Tiktok et Instagram, exceptionnellement »)
 EXCEPTION a la regle « en differe » : ces 5 envois TheOne sont RESERVES sur les 3 du jour, a faire par la tache de production, le jour indique (les videos du jour de TheOne d'abord ; si les 3 sont pris, le lendemain matin). Pour chacun : draft_update (publishAt futur) puis publish avec la NOUVELLE revision et UNIQUEMENT la publication TheOne. Ensuite Ayle&Co en file B.
