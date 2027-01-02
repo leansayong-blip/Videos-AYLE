@@ -2,8 +2,8 @@
  {
   "quand": "2027-01-03T07:15:00+01:00",
   "cle": "sh01/zh/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "21122cc6-7c5a-4a74-8e9e-db24ff3399f8",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-03T08:30:00+01:00",
@@ -14,8 +14,8 @@
  {
   "quand": "2027-01-03T12:15:00+01:00",
   "cle": "ej02/fr/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "b0bb0274-ae32-4da7-8239-78eb16431cc3",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-03T15:00:00+01:00",
@@ -26,20 +26,20 @@
  {
   "quand": "2027-01-03T17:15:00+01:00",
   "cle": "sh01/pt/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "5f1f98d3-1e48-420d-a6af-60df7d406ab2",
+  "statut": "PROGRAMME"
  },
  {
-  "quand": "2027-01-03T19:45:00+01:00",
+  "quand": "2027-01-03T20:00:00+01:00",
   "cle": "ej02/fr/s4",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "28e8f9dc-4f22-4303-8b45-8854770d8c27",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-03T22:15:00+01:00",
   "cle": "ej02/en/s3",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "0c5935de-31f2-4330-a7b5-914283ebe8c9",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-03T23:15:00+01:00",
@@ -60,7 +60,7 @@
   "statut": "a programmer"
  },
  {
-  "quand": "2027-01-04T12:15:00+01:00",
+  "quand": "2027-01-04T12:00:00+01:00",
   "cle": "ej03/fr/s2",
   "postId": "",
   "statut": "a programmer"
@@ -86,8 +86,8 @@
  {
   "quand": "2027-01-04T22:15:00+01:00",
   "cle": "sh01/en/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "85065635-91f3-42a0-8e40-10780239305e",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-04T23:15:00+01:00",
@@ -104,8 +104,8 @@
  {
   "quand": "2027-01-05T08:30:00+01:00",
   "cle": "sh01/ja/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "af862d65-82fc-4f95-9447-7adc58ebe2c6",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-05T12:15:00+01:00",
@@ -116,8 +116,8 @@
  {
   "quand": "2027-01-05T15:00:00+01:00",
   "cle": "sh01/es/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "a8a45bdd-b2ed-4821-9718-591deaa6068e",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-05T17:15:00+01:00",
@@ -134,8 +134,8 @@
  {
   "quand": "2027-01-05T22:15:00+01:00",
   "cle": "ej02/en/s4",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "f7a6fa07-1fbb-40ab-b2d9-452dd58ec1ec",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-05T23:15:00+01:00",
@@ -158,8 +158,8 @@
  {
   "quand": "2027-01-06T12:15:00+01:00",
   "cle": "sh01/fr/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "d6cf70e3-c967-4fa3-90d3-2b2809d76e84",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-06T15:00:00+01:00",
@@ -182,8 +182,8 @@
  {
   "quand": "2027-01-06T22:15:00+01:00",
   "cle": "sh01/en/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "ef78fa7c-e22c-432e-927f-4c458928cb22",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-06T23:15:00+01:00",
@@ -206,8 +206,8 @@
  {
   "quand": "2027-01-07T12:15:00+01:00",
   "cle": "ej02/fr/s3",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "4be8f29f-3392-45a3-8ad3-3906ee059fb4",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-07T15:00:00+01:00",
@@ -224,14 +224,14 @@
  {
   "quand": "2027-01-07T22:15:00+01:00",
   "cle": "ej02/en/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "80247247-741f-4379-8d1f-3d206f8a911a",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-07T23:15:00+01:00",
   "cle": "sh01/ja/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "024d257b-5aad-4b2e-90e0-a238b3cb2e0f",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-08T07:15:00+01:00",
@@ -248,8 +248,8 @@
  {
   "quand": "2027-01-08T12:15:00+01:00",
   "cle": "sh01/fr/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "1d746877-9836-4be5-98b5-48135f4819a1",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-08T15:00:00+01:00",
@@ -278,8 +278,8 @@
  {
   "quand": "2027-01-09T07:15:00+01:00",
   "cle": "sh01/zh/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "0f43ae2f-e85f-4953-87c1-2029c88d36fd",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-09T08:30:00+01:00",
@@ -290,8 +290,8 @@
  {
   "quand": "2027-01-09T12:15:00+01:00",
   "cle": "ej02/fr/full",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "1df827f7-fa84-4799-a278-e8d4133f98f3",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-09T15:00:00+01:00",
@@ -302,20 +302,20 @@
  {
   "quand": "2027-01-09T17:15:00+01:00",
   "cle": "sh01/pt/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "3ce60382-b5b1-444b-baa8-781caa899a08",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-09T19:45:00+01:00",
   "cle": "ej02/fr/s5",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "f3815f6c-ba5d-4e3a-b21b-414e6dfb55f7",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-09T22:15:00+01:00",
   "cle": "ej02/en/s2",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "4d8886ae-4616-4836-9883-8ac5d81e5284",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-09T23:15:00+01:00",
@@ -344,8 +344,8 @@
  {
   "quand": "2027-01-10T15:00:00+01:00",
   "cle": "sh01/es/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "6fb2f980-3579-45db-9e45-fe9692b7880f",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-10T17:15:00+01:00",
@@ -378,10 +378,10 @@
   "statut": "a programmer"
  },
  {
-  "quand": "2027-01-11T12:15:00+01:00",
+  "quand": "2027-01-11T12:00:00+01:00",
   "cle": "ej02/fr/s2",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "b80617ab-1e88-4563-85a4-12e261334477",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-11T15:00:00+01:00",
@@ -398,13 +398,13 @@
  {
   "quand": "2027-01-11T22:15:00+01:00",
   "cle": "ej02/en/s5",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "6fcae145-135b-4eeb-84ab-1019ccde6ab3",
+  "statut": "PROGRAMME"
  },
  {
   "quand": "2027-01-11T23:15:00+01:00",
   "cle": "ej02/en/s1",
-  "postId": "",
-  "statut": "a programmer"
+  "postId": "51d8c8b5-94e3-4431-ba4a-ac2d7c2d82a8",
+  "statut": "PROGRAMME"
  }
 ]

@@ -13,7 +13,7 @@ def title2(t,cy,cap):
     o=Image.new('RGBA',(W,H),(0,0,0,0))
     for i,x in enumerate(ls): o.alpha_composite(draw_block(toks(x,L),L,cy+(i-.5)*s*1.14,s,1060,1,lambda k,q:(Y if q[1] else (255,255,255))+(255,),7))
     return o
-TY=int(CROP[1]*1.5)+118;SY=max(1290,TY+310)
+TY=int(CROP[1]*1.5)+118;SY=max(1290,TY+280)
 NV=np.array([9,13,26],np.float32)
 # sources du fond
 if L=='en': snd=AUD
@@ -28,7 +28,7 @@ for o in OUTS:
     im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.12)).enhance(1.08).filter(ImageFilter.UnsharpMask(3,70,2))
     al=np.ones(H,np.float32);al[1158:]=0;al[938:1158]=np.linspace(1,0,220)**.8;full=np.zeros((H,W,3),np.float32);full[:1158]=np.asarray(im,np.float32)
     bg=Image.fromarray((NV*(1-al[:,None,None])+full*al[:,None,None]).clip(0,255).astype(np.uint8)).convert('RGBA')
-    bg.alpha_composite(title2(TI[o][L],1245,136 if CJK else 112));bg.alpha_composite(credits(1468));bg.alpha_composite(logo,((W-388)//2-10,1530));bg.convert('RGB').save(f'cover_{o}_{L}.jpg',quality=93)
+    bg.alpha_composite(title2(TI[o][L],1222 if CJK else 1245,132 if CJK else 112));bg.alpha_composite(credits(1468));bg.alpha_composite(logo,((W-388)//2-10,1530));bg.convert('RGB').save(f'cover_{o}_{L}.jpg',quality=93)
     # etats (debut sortie, cle, dessin)
     ev=[];off=0;A=AC.get(o,5)
     for sa,sb in SEG[o]:
