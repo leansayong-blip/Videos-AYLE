@@ -787,3 +787,13 @@ Si un seul point manque, reecrire avant de produire. Modele : ep. 9.
 - ElevenLabs facture maintenant ~1 credit par caractere (v113 : 807 credits pour ~800 caracteres), et non 0,5 : refaire les estimations. 13 572 restants au 01/01 15:20 (seuil 13 jours x 890 = 11 570 : ca tient). Liam ~1 500 + France ~1 300 samedi : prevoir ~2 800.
 - Anciennes descriptions Ayle&Co de la file B : contiennent souvent « Images en partie generees par IA » et #ia : check_mentions refuse, nettoyer avant chaque envoi.
 - Machines a ecrire : la banque m_x9ej4BeK4 porte la marque « Mercedes » : flouter la source (box 590,1600,1000,1780 sur 1620x2422) a chaque usage.
+
+## NOTES DU 02/01 (tache de production)
+- v114 Biblique Psaume 118:24 (03/01 05:00), v115 Motivation (03/01 16:00), v116 France n°5 (03/01 19:00), v117 Liam ep. 10 (04/01 05:55). Versets utilises en plus (regle des 60 jours) : Psaume 118:24 (03/01), Esaie 47:13 (Liam ep10, 04/01).
+- Liam : la voix Bass lit ~2,6 mots/s ; 122 mots = 47 s, pas 90 s. Ecrire ~170 a 190 mots pour un episode de 90 s (silences compris). Ep. 10 sauve par rubberband (tempo 0,88, naturel) + silences du script : 80 s au lieu de 90. Outil : scratchpad vo117.py (segments source -> destination, tempo) et seg.json lu par le cfg (fonction M(t)).
+- generic_build.py : nouveau parametre optionnel MUTE=[(debut, fin), ...] (temps de la video) pour couper la musique au moment cle, fondus de 0,6 s.
+- ElevenLabs : les textes longs (France 68 s) ne renvoient pas les temps des mots ; calage par silencedetect + alignement des phrases (scratchpad align.py, comme outils/align_phrases.py) puis verification ASR des fenetres douteuses.
+- vidIQ : le quota YouTube se remet a zero a minuit heure du Pacifique (09:00 Paris) : confirme.
+- Connecteur Unsplash toujours en panne (502) : banque seule (regle des 14 jours assouplie a 8-13 jours pour les photos France et Bible).
+- Credits au 02/01 15:40 : ElevenLabs 10 979 (seuil 12 jours x 890 = 10 680 : ca tient, de justesse ; USA dimanche ~1 300) ; Kling 348 (Liam ep11-14 4 x 64 = 256 + Ayle t'encourage ep3 10 + ep4 50 + covers ~20 = 336 : marge 12).
+- File B Ayle&Co : 46 videos (n°35 a 79, + v113/v114/v115 a ajouter) ; aucun envoi Ayle&Co le 02/01 (3 envois dates).

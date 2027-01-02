@@ -113,8 +113,12 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - 01/01 09:15 : 2 envois TheOne programmes (Ejay Newton FR 02/01 14:00, EN 02/01 18:30). Il reste 1 envoi pour le 01/01.
 - 01/01 15:25 (tache de production) : 1 envoi (quota du 01/01 utilise) : file B n°34 v74 Liam ep5 Ayle&Co 01/01 17:00 (oQCIEzVmR6E, publication f9b98b0c ; texte nettoye : phrase IA et #ia retires, bloc Ayle&Co ajoute ; [fr] OK 15/12). v113 en tete de « A envoyer ». Samedi 02/01 : France n°5 (dim 19:00), Liam ep10 (lun 05:55), « Je ne le savais pas » complete (dim 21:00) = 3 envois dates ; v113 et Ayle&Co attendent le 03/01.
 
+- 02/01 15:15-15:40 (tache de production) : 3 envois programmes (quota du 02/01 utilise) : « Je ne le savais pas » (Remix, complete) TheOne 03/01 21:00 (Pm4994EesxE, publication 9e1d3dc4), v116 France n°5 TheOne 03/01 19:00 (DvWcJT2vrNg, publication 842cfad5 ; [fr] OK 02/01), v117 Liam ep10 TheOne 04/01 05:55 (H-9E1Fpimbc, publication 3331bb20 ; [fr] OK 02/01). v113, v114, v115 en « A envoyer » ; Ayle&Co en attente (3 envois dates ce jour). Dimanche 03/01 (run de 14:47) : USA n°5 lundi 13:00 + 2 envois parmi v113 / v114 / v115 / Ayle&Co (1 reserve a Ayle&Co selon la regle du 31/12).
+
 ## A envoyer (envois faits par la tache de production de 14:47, voir PIPELINE.md « DECISION 15/12 »)
 - v113 Histoire Vraie D.B. Cooper (post 8e3967b7-c727-4530-97a3-ae35cd64630a, publication TheOne 7960c559-ca92-4333-8a59-f9f0fa8bc6a2, brouillon sans publishAt ; [fr] OK 01/01) - sortie Instagram 02/01 10:00
+- v114 Biblique Psaume 118:24 (post 88abcf00-7211-4602-b234-5b97a3abd567, publication TheOne a00d02f4-b84c-44ba-808d-79186363168f, brouillon sans publishAt ; [fr] OK 02/01) - sortie Instagram 03/01 05:00
+- v115 Motivation « Tu attends lundi ? » (post a76d633d-22ed-4fbd-8e1f-19aca442b288, publication TheOne 3b12b57f-6a4b-4822-b7ca-8cce8d54198a, brouillon sans publishAt ; [fr] OK 02/01) - sortie Instagram 03/01 16:00 ; sujet « lundi » : perime vite, a envoyer avant le 05/01 ou a laisser sans date
 
 ## File A : retard TheOne
 (vide)
@@ -159,6 +163,9 @@ Pour une destination YouTube absente d'un post vidIQ : l'ajouter avec vidiq_soci
 - n°75 : Ayle t'encourage ep2 (post ae171a21, publication Ayle&Co c4cf2013-fbb2-4d83-acea-074be34e063e ; [fr] OK 30/12) - apres sa sortie TheOne (31/12 20:00)
 - n°76 : v111 Biblique Philippiens 1:6 (post 782d3c88, publication Ayle&Co b062958b-bcf3-4d72-9207-e68a4847dfbc ; [fr] OK 31/12 ; bloc Ayle&Co deja dans le texte) - apres sa sortie TheOne (01/01 03:00)
 - n°77 : v112 Shoganai (post 5940e2e4, publication Ayle&Co dd6c7691-cf3c-49a5-a97a-c2ed611d35e9 ; [fr] OK 31/12 ; bloc deja dans le texte) - apres sa sortie TheOne (01/01 09:00)
+- n°78 : v116 France n°5 (post eab53f21, publication Ayle&Co 6e3f1cd8-709c-4ae0-a602-7b1feca794fd ; [fr] OK 02/01 ; bloc deja dans le texte) - apres sa sortie TheOne (03/01 19:00) ; perime apres janvier
+- n°79 : v117 Liam ep10 (post caa40c29, publication Ayle&Co 92643617-1a61-483a-9837-e536c054b520 ; [fr] OK 02/01 ; bloc deja dans le texte) - apres sa sortie TheOne (04/01 05:55)
+- (v113, v114 et v115 : Ayle&Co 7890ea97 / 49a285bf / d09e85b8, a ajouter ici apres leur sortie TheOne)
 
 ## PRIORITAIRE : EJAY NEWTON 01 (Leans, 31/12 ; accord d'Ejay Newton confirme par Leans a 23:01, publication validee)
 Envois RESERVES sur les 3 du jour, UNIQUEMENT la publication TheOne indiquee, revision courante. Instagram et TikTok deja programmes. FR et EN : envoyes le 01/01 vers 09:12 par la conversation principale ; si le tableau n'indique pas ENVOYE a 14:47, la tache les envoie (verifier d'abord vidiq_social_post_status, jamais deux fois).
@@ -177,7 +184,7 @@ Ayle&Co en differe (bas de la file B) : destination a ajouter au post (vidiq_soc
 EXCEPTION a la regle « en differe » : ces 5 envois TheOne sont RESERVES sur les 3 du jour, a faire par la tache de production, le jour indique (les videos du jour de TheOne d'abord ; si les 3 sont pris, le lendemain matin). Pour chacun : draft_update (publishAt futur) puis publish avec la NOUVELLE revision et UNIQUEMENT la publication TheOne. Ensuite Ayle&Co en file B.
 | Video | postId | Envoyer le | Public TheOne | TheOne | Ayle&Co (file B) |
 |---|---|---|---|---|---|
-| Complete 3:47 | 5e88aed2-9c22-488f-b41f-0676a0150e2d | 02/01 (au plus tard 03/01 matin) | dim 03/01 21:00 | 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |
+| Complete 3:47 | 5e88aed2-9c22-488f-b41f-0676a0150e2d | ENVOYE 02/01 15:15 (Pm4994EesxE) | dim 03/01 21:00 | 9e1d3dc4-571e-46f4-b024-e87e2e653fd5 | aee8c6cd-4f4c-4799-9555-ecbad3008647 |
 | Short maison de Dieu | 57510b92-735f-4cae-a883-13d79d1da351 | 05/01 | mar 05/01 21:00 | b9df4a76-2d47-4987-8dd7-e0f647b37981 | d665283f-5a9c-4964-91eb-cc2f44001532 |
 | Short nouvelle annee | 23f483ba-7916-4263-b4b0-38e2b50b93a1 | 06/01 | jeu 07/01 13:30 | 75490f63-7bb2-4c69-b435-42481ed55deb | 279cab42-d667-4da2-a632-f2c4627cf28b |
 | Short debut (une pierre sous la tete) | 49593a88-ba01-429f-a85d-4f4573557950 | 08/01 | sam 09/01 16:00 | e0aec55f-6f19-4b6b-9437-4b6bffa4068c | 4809d87e-86e2-48e9-a134-156a724d90d1 |

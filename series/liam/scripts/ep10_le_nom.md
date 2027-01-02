@@ -44,3 +44,7 @@ Images : 1 Irene et corps voiles ; 2 Victor pousse la feuille ; 3 tres gros plan
 - « Ma mère avait le même » deplace sur le manteau vide : la phrase arrive quand l'objet est seul a l'image. Avant, le manteau est montre sans un mot (insert, beat 2).
 - « Ce nom, Victor le connaissait déjà » retire : l'image le dit. La voix n'avoue que ce que Liam a cache : il l'avait deja entendu.
 - Fin en boucle avec le premier plan.
+
+## Production (02/01/2027)
+- v117 : voix Bass 47 s (122 mots), ralentie a 0,88 (fin a 0,94) + silences du script -> 80 s. Clip Kling 5 s (Irene marche entre les corps voiles, puis un drap qui respire) + 7 images Kling (cfg outils/modeles/cfg_2027-01-02/v117.py). Cartes locales : feuille « DATE : » barre « 3 h 33 », ecran de telephone (Lea : « Tout va bien ? » / « Oui. »).
+- Ecart au script : le beat 2 (insert du tissu de laine) est remplace par un recadrage de l'image 2 (table, feuille) ; les disjoncteurs par une piece sombre avec ecran ; le couloir a porte ouverte par un couloir de bureau vide. Irene marche vers la camera (pas de dos) dans le clip.
