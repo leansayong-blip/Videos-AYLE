@@ -180,6 +180,7 @@ Envois RESERVES sur les 3 du jour, UNIQUEMENT la publication TheOne indiquee, re
 ATTENTION pour ES, PT, ZH, JA : quand une partie du post est deja programmee, l'heure YouTube s'efface (scheduledFor null, constate le 01/01) et la video sortirait TOUT DE SUITE. Toujours draft_get, puis draft_update de la destination YouTube TheOne (publishAt du tableau, privacyStatus public, titre, tags, containsSyntheticMedia true), verifier scheduledFor, PUIS publish avec la nouvelle revision.
 Ayle&Co en differe (bas de la file B) : destination a ajouter au post (vidiq_social_post_draft_update, titre et tags dans series/ejaynewton/01_prier_longtemps/textes.md, texte passe dans outils/desc_ayleco.py), apres la sortie TheOne ; containsSyntheticMedia true sauf EN.
 
+TITRES : toujours avec le nom et le hashtag a la fin (« || EJ NEWTON #ejaynewton »), voir PIPELINE.md.
 MAJ 02/01 21:00 : PT passe AVANT ES (ordre des langues voulu par Guillaume). Medias et descriptions des 4 remplaces (sans l'ancien compte credite) : ne pas remettre les anciens fichiers.
 
 ## INVITES (Ejay 02 et 03, Sherridan Atkinson, Philip Mitchell) SUR YOUTUBE : EN DIFFERE, PRIORITE LA PLUS BASSE (02/01)

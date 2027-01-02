@@ -14,4 +14,6 @@ for L in open('textes.txt',encoding='utf-8'):
     if p=='ph01': out[k]['tiktok']=tx.replace('@philipamitchell @2819church','@philipanthonymitchell, 2819 Church');out[k]['texte_youtube']=tx.replace('@philipamitchell @2819church','Philip Anthony Mitchell, @2819church')
 e=json.load(open('/home/claude/videos-ayle/series/ejaynewton/02_nos_vies_en_dieu/textes.json'))
 for k,v in e.items(): out['ej02/'+k]=dict(titre=v['titre'],texte=v['yt_ig'],tags=v['tags'])
+SUF={'ej': ' || EJ NEWTON #ejaynewton', 'sh': ' || SHERRIDAN ATKINSON #sherridanatkinson', 'ph': ' || PHILIP ANTHONY MITCHELL #philipanthonymitchell'}
+for k,v in out.items(): v['titre']+=SUF[k[:2]]
 json.dump(out,open('tout.json','w'),ensure_ascii=False,indent=1);print(len(out))
