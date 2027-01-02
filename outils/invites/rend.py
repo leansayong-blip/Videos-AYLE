@@ -2,7 +2,7 @@ import sys,os,re,subprocess,shutil
 sys.path[:0]=['/home/claude/pv'];from rows import *;os.chdir(os.environ['JOB'])
 L=sys.argv[1];OUTS=sys.argv[2].split(',');TEST=len(sys.argv)>3
 src=open('/home/claude/gg/mk.py').read();a=src.index("W,H,Y=");b=src.index("TS={");T={}
-exec("import numpy as np,unicodedata\nfrom PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance\n"+src[a:src.index("L=sys.argv[1]")].replace(r"(\s*)(\S+)",r"( *)([^ ]+)")+src[src.index("logo=Image"):b].replace('@433church',ACC[1]).replace('@ejaynewton',ACC[0]))
+exec("import numpy as np,unicodedata\nfrom PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance\n"+src[a:src.index("L=sys.argv[1]")].replace(r"(\s*)(\S+)",r"( *)([^ ]+)")+src[src.index("logo=Image"):b].replace('.get(L)\n','.get(L);s="  ·  ".join(x for x in (s,globals().get("EXT",{}).get(L)) if x)\n').replace('@433church',ACC[1]).replace('@ejaynewton',ACC[0]))
 LAB={'en':'Message:','fr':'Message :','pt':'Mensagem:','zh':'信息：','es':'Mensaje:','ja':'メッセージ：'}[L]
 AC={o:9999 for o in SEG}
 CJK=L in('zh','ja')
@@ -13,7 +13,7 @@ def title2(t,cy,cap):
     o=Image.new('RGBA',(W,H),(0,0,0,0))
     for i,x in enumerate(ls): o.alpha_composite(draw_block(toks(x,L),L,cy+(i-.5)*s*1.14,s,1060,1,lambda k,q:(Y if q[1] else (255,255,255))+(255,),7))
     return o
-TY=int(CROP[1]*1.5)+118;SY=max(1290,TY+280)
+TY=int(CROP[1]*1.5)+globals().get("TYO",118);SY=max(1290,TY+272)
 NV=np.array([9,13,26],np.float32)
 # sources du fond
 if L=='en': snd=AUD
