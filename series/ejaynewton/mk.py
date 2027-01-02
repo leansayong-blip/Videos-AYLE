@@ -120,7 +120,7 @@ def credits(cy=1500):
     img=Image.new('RGBA',(W,H),(0,0,0,0));d=ImageDraw.Draw(img);f=FS(L,34);g=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf',34)
     a=T[L][1];b=' @ejaynewton';wa=d.textlength(a,font=f);wb=d.textlength(b,font=g);x=(W-wa-wb)/2
     d.text((x,cy),a,font=f,fill=(205,210,222,255),anchor='ls');d.text((x+wa,cy),b,font=g,fill=(255,255,255,255),anchor='ls')
-    d.text((W/2,cy+48),'@greatgrace  ·  @433church',font=g,fill=(255,255,255,255),anchor='ms')
+    d.text((W/2,cy+48),'@433church',font=g,fill=(255,255,255,255),anchor='ms')
     s={'fr':'Voix doublée en français','pt':'Voz dobrada em português','zh':'中文配音','es':'Voz doblada al español','ja':'日本語吹き替え'}.get(L)
     if s and not (cy==1468): d.text((W/2,cy+98),s,font=FS(L,28),fill=(255,214,51,235),anchor='ms')
     return img
