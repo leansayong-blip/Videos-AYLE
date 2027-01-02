@@ -153,6 +153,8 @@ if TRAP:
 ir_len = int(2.6*SR); ir = rng.normal(0, 1, ir_len)*np.exp(-np.arange(ir_len)/SR*2.4); ir = lp(ir, 5000); ir /= np.sqrt(np.sum(ir**2))
 mus = 0.75*mus + 0.4*fftconvolve(mus, ir)[:n]
 mus *= np.clip(tt/0.8, 0, 1)*np.clip((END-tt)/2.5, 0, 1)
+for a_, b_ in getattr(cfg, "MUTE", []):  # musique retiree (silence au moment cle), fondus de 0,6 s ; temps de la video
+    g_ = 1 - np.clip((tt-a_)/0.6, 0, 1)*np.clip((b_-tt)/0.6, 0, 1); mus *= g_
 mus = np.tanh(mus*1.1); mus /= np.max(np.abs(mus)); mus *= 0.85
 pcm = (np.clip(mus, -1, 1)*32767).astype(np.int16)
 with wave.open(f"{D}/music.wav", "wb") as w:
